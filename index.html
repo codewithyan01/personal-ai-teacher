@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Personal AI Teacher — Yan's Learning Space</title>
+<meta name="description" content="Yan's learning space, taught by Rias: papers, PyTorch, the December RAG artefact, journals and the full document library.">
+<link rel="stylesheet" href="assets/style.css">
+<script>
+  /* Theme: saved choice wins, else the OS preference. Set before paint. */
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem("pat-theme"); } catch (e) {}
+    var dark = saved ? saved === "dark"
+             : window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+  })();
+</script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <h1>Personal AI Teacher</h1>
+    <p class="sub">Yan's learning space, taught by Rias</p>
+    <p class="goal">The goal: <b>AI engineer in generative AI and LLMs</b>. The route:
+      research papers &rarr; an IIT research internship &rarr; PyTorch and Hugging Face
+      skills &rarr; top product companies.</p>
+    <span class="sync" id="sync-stamp">Last synced: —</span>
+  </div>
+</header>
+
+<nav class="top" aria-label="Sections">
+  <div class="wrap">
+    <a href="#papers">Papers</a>
+    <a href="#pytorch">PyTorch</a>
+    <a href="#rag">RAG Artefact</a>
+    <a href="#roadmap">Roadmap &amp; Milestones</a>
+    <a href="#system">Learning System</a>
+    <a href="#journals">Journals</a>
+    <a href="#library">Library</a>
+    <span class="spacer"></span>
+    <button id="theme-toggle" type="button" aria-label="Switch colour theme">🌙 Dark</button>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <!-- ======================= PAPERS ======================= -->
+  <section id="papers">
+    <h2 class="sec">Papers Track</h2>
+    <div id="papers-list"></div>
+  </section>
+
+  <!-- ======================= PYTORCH ======================= -->
+  <section id="pytorch">
+    <h2 class="sec">Current Skill — PyTorch, Lesson 1</h2>
+    <div class="progress-outer" role="progressbar" aria-label="Lesson 1 progress" id="progress-outer">
+      <div class="progress-inner" id="progress-inner" style="width:0%"></div>
+    </div>
+    <p class="progress-label" id="progress-label"></p>
+    <div id="concepts" style="margin-top:14px"></div>
+    <div id="open-check"></div>
+  </section>
+
+  <!-- ======================= RAG ======================= -->
+  <section id="rag">
+    <h2 class="sec">December Project — RAG Evaluation Artefact</h2>
+    <div class="card">
+      <p>A retrieval system built over Yan's own Operating Systems Module 1 notes,
+         and — the point of the exercise — <b>properly evaluated</b>: retrieval quality,
+         groundedness, and a no-retrieval baseline, rather than a demo that merely runs.</p>
+    </div>
+    <div id="rag-phases"></div>
+  </section>
+
+  <!-- ======================= ROADMAP ======================= -->
+  <section id="roadmap">
+    <h2 class="sec">Roadmap &amp; Milestones</h2>
+    <div class="card">
+      <h3 style="margin-top:0">Just in time — later, on purpose</h3>
+      <ul id="jit-list" style="margin-bottom:0"></ul>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">Milestones</h3>
+      <div id="milestones"></div>
+    </div>
+  </section>
+
+  <!-- ======================= SYSTEM ======================= -->
+  <section id="system">
+    <h2 class="sec">The Learning System</h2>
+    <div class="card">
+      <p><b>Evening lessons</b> run daily at about 6&nbsp;PM IST, in chat or WhatsApp —
+         one concept at a time, why before how, and a concept closes only when its
+         check questions are answered correctly.</p>
+      <p><b>Every doubt is recorded</b> in the subject's journal as textbook material —
+         question, correct explanation, definitions, examples, diagrams and references —
+         under the Academic Mentor &amp; Smart Learning Journal system. Journals compile
+         into per-subject textbook PDFs.</p>
+      <p style="margin-bottom:0"><b>Commands Yan can use any time:</b>
+         <span class="mono">&ldquo;Generate Final PDF&rdquo;</span> ·
+         <span class="mono">&ldquo;Show Learning Progress&rdquo;</span> ·
+         <span class="mono">&ldquo;Revise This Chapter&rdquo;</span></p>
+    </div>
+  </section>
+
+  <!-- ======================= JOURNALS ======================= -->
+  <section id="journals">
+    <h2 class="sec">Learning Journals</h2>
+    <div class="journal-grid">
+      <div class="card journal-card">
+        <h3>PyTorch <span class="badge current">Lesson 1 · 4 of 5</span></h3>
+        <p>Concepts 1–4 closed; Concept 5 (nn.Module) in progress — the final micro-check is open.</p>
+        <p><a href="view/journal-pytorch.html">Read the journal</a> · <a href="files/journal-pytorch.md" download>Download (.md)</a></p>
+      </div>
+      <div class="card journal-card">
+        <h3>Operating Systems <span class="badge ok">Module 1 recorded</span></h3>
+        <p>Module 1 notes received; corpus chunked into 20 passages and the 30-question evaluation set built for the RAG artefact.</p>
+        <p><a href="view/journal-operating-systems.html">Read the journal</a> · <a href="files/journal-operating-systems.md" download>Download (.md)</a></p>
+      </div>
+      <div class="card journal-card">
+        <h3>Data Structures &amp; Algorithms <span class="badge todo">Not started</span></h3>
+        <p>Drills alongside the main track, 45–60 minutes a day. Entries land here as drills and doubts come up.</p>
+        <p><a href="view/journal-dsa.html">Read the journal</a> · <a href="files/journal-dsa.md" download>Download (.md)</a></p>
+      </div>
+      <div class="card journal-card">
+        <h3>Research Papers <span class="badge ok">Paper 1 done</span></h3>
+        <p>&ldquo;Attention Is All You Need&rdquo; complete, all four concepts closed. GPT-3 is next in the sequence.</p>
+        <p><a href="view/journal-research-papers.html">Read the journal</a> · <a href="files/journal-research-papers.md" download>Download (.md)</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= LIBRARY ======================= -->
+  <section id="library">
+    <h2 class="sec">Library — Every File, Downloadable</h2>
+    <p>Every document in the learning system, with a readable view and the real file
+       to download. This library holds the files themselves — nothing here is a
+       catalogue-only entry.</p>
+    <div class="lib-controls">
+      <input type="search" id="lib-search" placeholder="Search the library…" aria-label="Search library titles">
+      <span id="lib-chips"></span>
+    </div>
+    <div id="lib-list"></div>
+    <p id="lib-empty">No documents match that search.</p>
+  </section>
+
+  <footer class="site">
+    <p>Personal AI Teacher — Yan's learning space, taught by Rias.
+       State last synced <span id="sync-stamp-2">—</span>.
+       Updates happen after lessons, or whenever Yan says so: edit the progress
+       data, refresh the files, republish.</p>
+  </footer>
+
+</main>
+
+<script src="data.js"></script>
+<script>
+(function () {
+  "use strict";
+  var P = window.PROGRESS, L = window.LIBRARY;
+  if (!P || !L) return;
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function badge(status) {
+    var map = {
+      closed:  ["ok", "Closed"],
+      done:    ["ok", "Done"],
+      current: ["current", "Current"],
+      waiting: ["wait", "Waiting"],
+      todo:    ["todo", "To do"]
+    };
+    var m = map[status] || ["todo", status];
+    return '<span class="badge ' + m[0] + '">' + m[1] + "</span>";
+  }
+
+  /* sync stamps */
+  var stamp = P.lastSynced + " · " + P.syncSource;
+  document.getElementById("sync-stamp").textContent = "Last synced: " + stamp;
+  document.getElementById("sync-stamp-2").textContent = P.lastSynced.toLowerCase();
+
+  /* papers */
+  document.getElementById("papers-list").innerHTML = P.papers.map(function (p) {
+    return '<div class="card"><h3 style="margin-top:0">Paper ' + p.n + " — " +
+      esc(p.title) + " " + badge(p.status) + "</h3><p>" + esc(p.note) + "</p></div>";
+  }).join("");
+
+  /* pytorch progress */
+  var concepts = P.skill.concepts;
+  var closedCount = concepts.filter(function (c) { return c.status === "closed"; }).length;
+  var pct = Math.round(closedCount / concepts.length * 100);
+  document.getElementById("progress-inner").style.width = pct + "%";
+  document.getElementById("progress-outer").setAttribute("aria-valuenow", pct);
+  document.getElementById("progress-label").textContent =
+    closedCount + " of " + concepts.length + " concepts closed (" + pct + "%) — " +
+    P.skill.name + ", " + P.skill.lesson;
+
+  document.getElementById("concepts").innerHTML = concepts.map(function (c) {
+    var owned = "";
+    if (c.owned && c.owned.length) {
+      owned = "<p><b>Owned so far:</b></p><ul>" +
+        c.owned.map(function (o) { return "<li>" + esc(o) + "</li>"; }).join("") + "</ul>";
+    }
+    return '<div class="concept ' + (c.status === "closed" ? "done" : c.status) + '">' +
+      "<h3>" + c.id + " — " + esc(c.title) + " " + badge(c.status) + "</h3>" +
+      "<p>" + esc(c.note) + "</p>" + owned + "</div>";
+  }).join("");
+
+  /* open check */
+  var oc = P.skill.openCheck;
+  if (oc) {
+    document.getElementById("open-check").innerHTML =
+      '<div class="waiting"><h3>⏳ Waiting on you</h3>' +
+      "<p><b>" + esc(oc.title) + ".</b></p>" +
+      "<p>" + esc(oc.question) + "</p>" +
+      "<p>" + esc(oc.whenClosed) + "</p></div>";
+  }
+
+  /* RAG phases */
+  document.getElementById("rag-phases").innerHTML = P.rag.phases.map(function (ph) {
+    return '<div class="phase ' + ph.status + '"><div class="dot"></div><div class="body">' +
+      "<p><b>" + esc(ph.name) + "</b> " + badge(ph.status) +
+      ' <span class="dates">' + esc(ph.dates) + "</span></p>" +
+      "<p>" + esc(ph.note) + "</p></div></div>";
+  }).join("");
+
+  /* just-in-time + milestones */
+  document.getElementById("jit-list").innerHTML = P.justInTime.map(function (j) {
+    return "<li>" + esc(j) + "</li>";
+  }).join("");
+  document.getElementById("milestones").innerHTML = P.milestones.map(function (m) {
+    return "<p><b>" + esc(m.date) + " —</b> " + esc(m.text) + "</p>";
+  }).join("");
+
+  /* library: filter chips + search */
+  var cats = ["All"];
+  L.forEach(function (item) { if (cats.indexOf(item.cat) === -1) cats.push(item.cat); });
+  var activeCat = "All";
+  var chipsEl = document.getElementById("lib-chips");
+  chipsEl.innerHTML = cats.map(function (c) {
+    return '<button type="button" class="chip" data-cat="' + esc(c) +
+      '" aria-pressed="' + (c === "All") + '">' + esc(c) + "</button>";
+  }).join(" ");
+
+  var listEl = document.getElementById("lib-list");
+  var emptyEl = document.getElementById("lib-empty");
+  var searchEl = document.getElementById("lib-search");
+
+  function renderLibrary() {
+    var q = (searchEl.value || "").toLowerCase();
+    var shown = L.filter(function (item) {
+      var catOk = activeCat === "All" || item.cat === activeCat;
+      var qOk = !q || item.title.toLowerCase().indexOf(q) !== -1 ||
+                item.desc.toLowerCase().indexOf(q) !== -1;
+      return catOk && qOk;
+    });
+    listEl.innerHTML = shown.map(function (item) {
+      var view = item.view
+        ? '<a href="' + item.view + '">Read online</a>' : "";
+      return '<div class="lib-item"><span class="cat">' + esc(item.cat) + "</span>" +
+        "<h3>" + esc(item.title) + "</h3><p>" + esc(item.desc) + "</p>" +
+        '<div class="links">' + view +
+        '<a href="' + item.file + '" download>Download the file</a></div></div>';
+    }).join("");
+    emptyEl.style.display = shown.length ? "none" : "block";
+  }
+  chipsEl.addEventListener("click", function (e) {
+    var btn = e.target.closest ? e.target.closest(".chip") : null;
+    if (!btn) return;
+    activeCat = btn.getAttribute("data-cat");
+    chipsEl.querySelectorAll(".chip").forEach(function (c) {
+      c.setAttribute("aria-pressed", c.getAttribute("data-cat") === activeCat ? "true" : "false");
+    });
+    renderLibrary();
+  });
+  searchEl.addEventListener("input", renderLibrary);
+  renderLibrary();
+
+  /* theme toggle */
+  var toggle = document.getElementById("theme-toggle");
+  function paintToggle() {
+    var dark = document.documentElement.getAttribute("data-theme") === "dark";
+    toggle.textContent = dark ? "☀️ Light" : "🌙 Dark";
+  }
+  toggle.addEventListener("click", function () {
+    var dark = document.documentElement.getAttribute("data-theme") === "dark";
+    var next = dark ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", next);
+    try { localStorage.setItem("pat-theme", next); } catch (e) {}
+    paintToggle();
+  });
+  paintToggle();
+})();
+</script>
+<noscript><p style="padding:0 16px">This page renders its progress sections with JavaScript — please enable it to see the current state.</p></noscript>
+</body>
+</html>
