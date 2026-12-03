@@ -138,7 +138,7 @@ var LIBRARY = [
   {
     title: "PyTorch Lesson 1 Reference (PDF)",
     cat: "References",
-    desc: "The keep-forever reference for PyTorch Lesson 1 — six pages, Concepts 1–4, with diagrams. Lesson 1 closed on 4 December 2026; the final update (Concept 5 + Q&A doubt-clearing section) is in preparation.",
+    desc: "The keep-forever reference for PyTorch Lesson 1 — ten pages, Concepts 1–5, with diagrams and the full Q&A doubt-clearing section. Final version, updated when Lesson 1 closed on 4 December 2026.",
     file: "files/PyTorch_Lesson1_Reference.pdf",
     view: null
   },
