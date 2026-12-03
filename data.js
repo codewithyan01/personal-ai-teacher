@@ -34,7 +34,7 @@ const PROGRESS = {
       n: 2,
       title: "GPT-3 — Language Models are Few-Shot Learners",
       status: "current",
-      note: "Next paper in the sequence, once PyTorch Lesson 1 closes."
+      note: "PyTorch Lesson 1 closed on 4 December 2026 — this is the current paper now."
     }
   ],
 
@@ -60,8 +60,8 @@ const PROGRESS = {
         note: "Closed on the night of 3–4 December 2026 — all three checks answered correctly in WhatsApp (chain-rule gradient, the update rule, zero_grad())."
       },
       {
-        id: "C5", title: "nn.Module — packaging the knobs", status: "current",
-        note: "The final concept of Lesson 1. In progress in WhatsApp.",
+        id: "C5", title: "nn.Module — packaging the knobs", status: "closed",
+        note: "Closed 4 December 2026 (~03:40 IST, WhatsApp) — the __init__-vs-forward distinction landed: creating the model builds the kitchen, calling it follows the recipe. Lesson 1 complete.",
         owned: [
           "nn.Linear computes out = x @ W + b",
           "W is a matrix of knobs — every output has its own weights for every input",
@@ -75,11 +75,7 @@ const PROGRESS = {
 
     /* The single open check, shown in the "waiting on you" card.
        Set to null when nothing is open. */
-    openCheck: {
-      title: "One micro-check is open — the last one in Lesson 1",
-      question: "model = MyModel() — which function ran, __init__ (building the kitchen) or forward (following the recipe)? And later, pred = model(x) — which one runs now?",
-      whenClosed: "When this lands, Lesson 1 is complete — and the PyTorch Lesson 1 reference PDF gets its final update, with nn.Module added and the Q&A doubt-clearing section included."
-    }
+    openCheck: null
   },
 
   /* ---------- December project: RAG evaluation artefact ---------- */
@@ -88,7 +84,7 @@ const PROGRESS = {
     phases: [
       {
         name: "Phase 0 — Corpus and evaluation set", dates: "1–3 Dec", status: "done",
-        note: "Done. Module 1 notes (61 pages, ~11,300 words) chunked into 20 passages along section boundaries; 30 evaluation questions with gold answers drafted — awaiting Yan's approval."
+        note: "Done. Module 1 notes (61 pages, ~11,300 words) chunked into 20 passages along section boundaries; 30 evaluation questions with gold answers — approved by Yan on 4 December 2026."
       },
       {
         name: "Phase 1 — Finish the foundations", dates: "4–11 Dec", status: "current",
@@ -115,11 +111,15 @@ const PROGRESS = {
     "Pandas and Matplotlib — on Yan's own RAG evaluation data, in December",
     "Probability and statistics — foundations from the data-science course sections",
     "Data structures and algorithms — 45–60 minutes a day, alongside the research track",
-    "Hugging Face Transformers — after PyTorch Lesson 1 closes"
+    "Hugging Face Transformers — arrives with the December RAG build (Phase 2)"
   ],
 
   /* ---------- Milestones ---------- */
   milestones: [
+    {
+      date: "4 Dec 2026",
+      text: "PyTorch Lesson 1 complete — all five concepts closed, the last one (nn.Module) in WhatsApp in the small hours of 4 December."
+    },
     {
       date: "27 Nov 2026",
       text: "\u201CAttention Is All You Need\u201D finished — recorded on GitHub (\u201CPapers I've Studied\u201D) and on the CV, with Yan's approval."
@@ -138,7 +138,7 @@ const LIBRARY = [
   {
     title: "PyTorch Lesson 1 Reference (PDF)",
     cat: "References",
-    desc: "The keep-forever reference for PyTorch Lesson 1 — six pages, Concepts 1–4, with diagrams. Final update (Concept 5 + Q&A section) lands when Lesson 1 closes.",
+    desc: "The keep-forever reference for PyTorch Lesson 1 — six pages, Concepts 1–4, with diagrams. Lesson 1 closed on 4 December 2026; the final update (Concept 5 + Q&A doubt-clearing section) is in preparation.",
     file: "files/PyTorch_Lesson1_Reference.pdf",
     view: null
   },
@@ -159,7 +159,7 @@ const LIBRARY = [
   {
     title: "RAG Module 1 — Evaluation Questions",
     cat: "RAG Artefact",
-    desc: "The 30 evaluation questions with gold answers and source sections, drafted from the OS Module 1 notes (Phase 0 output, awaiting approval).",
+    desc: "The 30 evaluation questions with gold answers and source sections, drafted from the OS Module 1 notes (Phase 0 output — approved by Yan on 4 December 2026).",
     file: "files/RAG-Module1-Eval-Questions.md",
     view: "view/rag-eval-questions.html"
   },
@@ -187,7 +187,7 @@ const LIBRARY = [
   {
     title: "Learning Journal — PyTorch",
     cat: "Journals",
-    desc: "The PyTorch doubt journal: Lesson 1, Concepts 1–4 closed, Concept 5 (nn.Module) in progress.",
+    desc: "The PyTorch doubt journal: Lesson 1 complete — all five concepts closed.",
     file: "files/journal-pytorch.md",
     view: "view/journal-pytorch.html"
   },
