@@ -15,7 +15,7 @@
    Status values used: "closed" | "current" | "waiting" | "todo" | "done"
    ===================================================================== */
 
-const PROGRESS = {
+var PROGRESS = {
 
   /* When this page was last synced with Yan's real lesson state,
      and from where that state was read. */
@@ -134,7 +134,7 @@ const PROGRESS = {
 /* ---------- Library catalogue ----------
    file: the real file under files/ (a working download).
    view: readable HTML view under view/ (generated from the same file). */
-const LIBRARY = [
+var LIBRARY = [
   {
     title: "PyTorch Lesson 1 Reference (PDF)",
     cat: "References",
