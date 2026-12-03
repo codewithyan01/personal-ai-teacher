@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub Papers Template — Personal AI Teacher</title>
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem("pat-theme"); } catch (e) {}
+    var dark = saved ? saved === "dark"
+             : window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+  })();
+</script>
+</head>
+<body>
+<nav class="top"><div class="wrap">
+  <a href="../index.html">&larr; Personal AI Teacher</a>
+  <a href="../index.html#library">Library</a>
+  <span class="spacer"></span>
+  <a href="../files/GitHub_Papers_Template.md" download>Download the original (.md)</a>
+</div></nav>
+<main class="wrap" style="padding-top:22px">
+  <div class="doc">
+<h1>GitHub README — Papers I've Studied (template)</h1>
+<p>Saved 28 Nov 2026 at Yan's request ("do not forget this, I need it fast").
+This section lives at the end of the profile README (github.com/codewithyan01, repo codewithyan01/codewithyan01). For each new paper completed, add one bullet under the heading in the same format.</p>
+<h2>📚 Papers I've Studied</h2>
+<ul>
+<li><strong>Attention Is All You Need</strong> (Vaswani et al., 2017) — self-attention, Q/K/V, positional encoding, encoder–decoder architecture, and why modern LLMs like GPT are decoder-only. <em>Completed Nov 2026.</em></li>
+</ul>
+<!-- Next paper (GPT-3) gets a bullet here when its checks are passed, e.g.:
+- **Language Models are Few-Shot Learners (GPT-3)** (Brown et al., 2020) — <one-line summary>. *Completed <Mon Year>.*
+-->
+  </div>
+  <footer class="site"><p>Personal AI Teacher — Yan's learning space, taught by Rias.
+  Source file: <span class="mono">files/GitHub_Papers_Template.md</span> · Last synced 4 December 2026.</p></footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAG Artefact Plan (December 2026) — Personal AI Teacher</title>
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem("pat-theme"); } catch (e) {}
+    var dark = saved ? saved === "dark"
+             : window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+  })();
+</script>
+</head>
+<body>
+<nav class="top"><div class="wrap">
+  <a href="../index.html">&larr; Personal AI Teacher</a>
+  <a href="../index.html#library">Library</a>
+  <span class="spacer"></span>
+  <a href="../files/RAG_Artefact_Plan_Dec2026.md" download>Download the original (.md)</a>
+</div></nav>
+<main class="wrap" style="padding-top:22px">
+  <div class="doc">
+<h1>December RAG Artefact — Plan (draft, 1 Dec 2026)</h1>
+<p><strong>Goal in one line:</strong> a small, honest RAG system that answers questions from Yan's own
+course notes, with a measured evaluation — built in December 2026, publishable as
+evidence for professor outreach in January 2027.</p>
+<p><strong>What "done" looks like</strong>
+- A GitHub repo with: retriever + generator code, the notes corpus (or a clear note
+  on why notes are not public), a question set with gold answers taken from the notes,
+  an evaluation table, and a README that states the limits plainly.
+- A measured result, not a claim: retrieval hit-rate, groundedness of answers,
+  and a no-retrieval baseline for the same questions, so the RAG step is shown to
+  help (or shown where it does not).
+- Nothing goes on the CV / LinkedIn until Yan approves it (Directive #33) — and
+  PyTorch / Hugging Face only land on the CV in Jan 2027, when this evidence exists.</p>
+<h2>Sequence — do not skip ahead</h2>
+<p>The build waits on the learning that is already in progress. The order in the
+Learning Progress Log is: PyTorch Lesson 1 (Concept 3 autograd in progress —
+checks unanswered, recap at the 6 PM lesson on 1 Dec), then GPT-3 paper, then the
+RAG paper. Only Phase 0 below can start before those close.</p>
+<h2>Phases</h2>
+<h3>Phase 0 — Corpus + questions (1–3 Dec, light work)</h3>
+<ul>
+<li>Pick <strong>one subject's notes</strong> as the corpus. Confirmed 3rd-semester subjects so
+  far: DDCO, Operating Systems, OOP with Java, Data Structures. The other two
+  subject names are unconfirmed — do not invent them.</li>
+<li>Collect the notes for that subject (his own notes / handouts he already has).
+  Do <strong>not</strong> depend on the college Subject Sphere site — access there is still
+  blocked (saved college password rejected twice).</li>
+<li>Write <strong>20–30 questions</strong> whose answers are actually in the notes, with the
+  gold answer + the note page/section it comes from. Mix: definition, "why",
+  and worked-example questions. These are the evaluation set — writing them
+  before building is what makes the evaluation honest.</li>
+<li>Decision needed from Yan: which subject, and whether 20 or 30 questions.</li>
+</ul>
+<h3>Phase 1 — Finish the foundations (4–11 Dec)</h3>
+<ul>
+<li>Close PyTorch Lesson 1 (autograd, then the training loop), GPT-3 paper,
+  RAG paper — one concept at a time, in the evening lessons, as already scheduled.</li>
+<li><strong>11 Dec, 4:00–5:00 PM IST — Amazon Student AI Bootcamp Webinar 3:</strong>
+  "Build Your Own AI Assistant: RAG with Amazon Bedrock Knowledge Bases".
+  This is a direct input to the build — but only if Step 2 profile completion
+  is done (CampusCrew's reminder, sent 1 Dec). If it is not done, the phase
+  still works from the RAG paper alone; do not treat the webinar as required.</li>
+</ul>
+<h3>Phase 2 — Minimal build (12–20 Dec)</h3>
+<ul>
+<li>Retriever: chunk the notes, embed with a free Hugging Face model, retrieve
+  top-k chunks per question. No paid embedding / API service (fee rule,
+  Directive #36).</li>
+<li>Generator: a small free Hugging Face model, run locally / in a free notebook.
+  If the Bootcamp gives AWS credits, Bedrock is an option to weigh then —
+  not a plan dependency now.</li>
+<li>Keep it minimal on purpose: one retriever, one generator, one prompt template.
+  No fine-tuning in December; that is a January decision if the evaluation
+  shows retrieval is already solid.</li>
+</ul>
+<h3>Phase 3 — Evaluate honestly (21–27 Dec)</h3>
+<ul>
+<li>Metrics: retrieval hit@3 / hit@5 (is a gold chunk in the top-k?), answer
+  groundedness (manual rubric: fully grounded / partly / hallucinated), and
+  the same questions answered <strong>without</strong> retrieval as a baseline.</li>
+<li>Keep a failure log: the 5 worst misses, with what went wrong (chunking?
+  retrieval? generation?). Those failures are the most useful part for a
+  professor reading the repo.</li>
+<li>Target to aim for, not a promise: hit@5 above 80% on the 20–30 questions,
+  with grounded answers on most. If it lands lower, the write-up says so.</li>
+</ul>
+<h3>Phase 4 — Write-up + publish (28–31 Dec)</h3>
+<ul>
+<li>README: what it does, how to run it, the evaluation table, the failure log,
+  and the limits. Then propose the CV / GitHub / LinkedIn wording to Yan —
+  nothing applied without his approval.</li>
+</ul>
+<h2>Guardrails</h2>
+<ul>
+<li><strong>College first, on survival mode:</strong> the triage stands — DDCO and low-value
+  work stay minimum-effort; this artefact is the ring-fenced real learning.</li>
+<li><strong>OpenCode '26 starts 13 Dec</strong> (AI track, registration still Yan's step):
+  keep it small — a few quality PRs, no leaderboard chase — so it does not
+  displace this artefact.</li>
+<li><strong>Outreach stays paused</strong> (Directive #34) until the artefact exists. The
+  professors it will matter most to are already shortlisted: Dr Sowmya Kamath
+  (NITK, ACL 2024 RAG paper) and Dr Hrishikesh Terdalkar (IIIT Hyderabad,
+  RAG / GraphRAG group) — no emails until the artefact phase is ready.</li>
+<li><strong>Hands / load:</strong> keep typing light; Muse drafts code and tables in chat,
+  Yan reviews and runs. No new paid tool, no college permission needed at
+  any step.</li>
+</ul>
+<h2>Open decisions (Yan's)</h2>
+<ol>
+<li>Which subject's notes form the corpus? — <strong>DECIDED 2 Dec 2026: Operating Systems notes.</strong></li>
+<li>20 or 30 evaluation questions?</li>
+<li>Generator route: small local HF model (default) or Bedrock if Bootcamp
+   credits materialise?</li>
+</ol>
+<p><em>Draft prepared 1 Dec 2026 by Muse. Sources: MEMORY.md (Dec artefact = RAG
+evaluation over course notes; PyTorch/HF on CV only Jan 2027), Learning
+Progress Log (sequence: PyTorch L1 → GPT-3 → RAG paper), Life Triage
+2026-11-26 (confirmed subjects), CampusCrew / Amazon Bootcamp message
+sent 1 Dec 2026 (Webinar 3, 11 Dec 4–5 PM IST).</em></p>
+  </div>
+  <footer class="site"><p>Personal AI Teacher — Yan's learning space, taught by Rias.
+  Source file: <span class="mono">files/RAG_Artefact_Plan_Dec2026.md</span> · Last synced 4 December 2026.</p></footer>
+</main>
+</body>
+</html>

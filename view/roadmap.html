@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roadmap to AI Engineer — Personal AI Teacher</title>
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem("pat-theme"); } catch (e) {}
+    var dark = saved ? saved === "dark"
+             : window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+  })();
+</script>
+</head>
+<body>
+<nav class="top"><div class="wrap">
+  <a href="../index.html">&larr; Personal AI Teacher</a>
+  <a href="../index.html#library">Library</a>
+  <span class="spacer"></span>
+  <a href="../files/Roadmap_To_AI_Engineer.md" download>Download the original (.md)</a>
+</div></nav>
+<main class="wrap" style="padding-top:22px">
+  <div class="doc">
+<h1>Yan's Roadmap — B.Tech Student → AI Engineer (Generative AI / LLMs)</h1>
+<p><em>Compiled 2 Dec 2026 from Yan's own decisions and directives. The destination and the route are his; Muse maintains this map and flags when reality diverges from it.</em></p>
+<h2>The goal (in Yan's terms)</h2>
+<p>Become an <strong>AI engineer in generative AI and LLMs</strong>, ending at a <strong>top product company (FAANG / MAANG class)</strong>. Stepping stone: <strong>research internships at IIT/NIT-tier institutes first</strong> — they build the profile, the skills and the recommendations that the product-company applications later stand on.</p>
+<p>Starting position (Dec 2026): 2nd year / Sem 3, B.Tech CSE, Cambridge Institute of Technology, Bengaluru. CGPA 8.53/10 (Sem 1: 8.05 → Sem 2: 9.00). Expected graduation 2029. College is a tier-3 safety net — the degree gets finished, on survival mode, but the real education runs on this route.</p>
+<h2>The main route (the spine)</h2>
+<p><strong>Papers → skills → proof artefact → professor outreach → research internship → product-company applications.</strong></p>
+<h3>Phase 1 — Foundations by paper and by hand (Nov–Dec 2026) — IN PROGRESS</h3>
+<ul>
+<li>Paper track (evening lessons, 3 evenings/week rhythm):</li>
+<li>✅ <em>Attention Is All You Need</em> — COMPLETE 27 Nov 2026 (all 4 concepts, checks passed; on GitHub README + CV)</li>
+<li>Next: <em>GPT-3 — Language Models are Few-Shot Learners</em></li>
+<li>Then: <em>RAG — Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks</em></li>
+<li>Skill track (taught in chat, directive #35 method):</li>
+<li>PyTorch Lesson 1: ✅ tensors &amp; shape, ✅ elementwise vs matmul, ✅ autograd — next: the training loop, then nn.Module</li>
+<li>Then: Hugging Face Transformers (pipelines, tokenizers, fine-tuning a small model)</li>
+<li>Supporting stack alongside: NumPy/Pandas/Matplotlib, Jupyter, LaTeX basics</li>
+<li><strong>Data stack (the "etc.") — slotted, not separate:</strong> NumPy (the maths under tensors — arrays, vectorised ops) is woven into the PyTorch lessons; <strong>Pandas</strong> (loading, cleaning and tabulating data — needed the moment the RAG evaluation produces results tables, Dec 2026) and <strong>Matplotlib</strong> (plotting those results for the write-up) are taught just-in-time during the artefact's evaluation phase; Jupyter is the notebook environment the artefact is built in; LaTeX basics arrive when the first paper-style write-up or professor-facing document needs them.</li>
+<li><strong>Maths — just-in-time, tied to concepts, never a separate theory semester:</strong></li>
+<li><em>Linear algebra</em> (vectors, matrices, dot products): already being learned through tensors and attention — formalised as the lessons need it.</li>
+<li><em>Calculus</em> (derivatives, chain rule): already intuitive via autograd; only the used parts get formal names.</li>
+<li><em>Probability &amp; statistics</em> (distributions, mean/variance, Bayes, evaluation thinking): from the Krish Naik course's statistics sections, selectively, in Dec 2026–Jan 2027 — it is also what makes evaluation metrics (hit@k, groundedness) meaningful rather than decorative.</li>
+<li>College maths subjects run in parallel on survival mode; where a college topic overlaps this list, it gets real effort, otherwise minimum viable.</li>
+<li>Krish Naik Udemy bootcamp: used selectively for statistics + classical ML foundations only (~25–30h of it); it does not cover the GenAI route and never displaces the paper/PyTorch track.</li>
+</ul>
+<h3>Phase 2 — The proof artefact (December 2026) — STARTED</h3>
+<ul>
+<li><strong>RAG evaluation over Operating Systems course notes</strong> (corpus decided 2 Dec 2026): chunked notes → retriever + small free HF generator → evaluated on 30 pre-written questions (hit@3/hit@5, groundedness, no-retrieval baseline, 5-worst-misses failure log) → GitHub repo + write-up by 31 Dec.</li>
+<li>Why it matters: the shortlisted RAG professors (IIIT-H LTRC's RAG/GraphRAG group; NITK's ACL 2024 RAG paper) make this artefact the attachment that turns a cold email into a credible one.</li>
+<li>OpenCode '26 (GeekHaven IIIT-A, 13 Dec–17 Jan): runs alongside, scoped SMALL — AI track, a few quality PRs, mentorship value; not a leaderboard chase, never displacing the artefact.</li>
+</ul>
+<h3>Phase 3 — Platforms catch up (January 2027)</h3>
+<ul>
+<li>With the artefact as evidence (directive #33, Yan's approval first): PyTorch + Hugging Face go on the CV skills line; artefact becomes a CV project + pinned GitHub repo; LinkedIn aligned.</li>
+<li>CV header/summary already drafted to the GenAI framing (awaiting Yan's yes since 28 Nov).</li>
+</ul>
+<h3>Phase 4 — Outreach unpauses (early 2027)</h3>
+<ul>
+<li>Directive #34: cold-mail professors ONLY when the learning/artefact phase is ready. Until then, daily professor research keeps running (Bengaluru first — IISc, IIIT Bangalore — then national).</li>
+<li>Priority targets already shortlisted: IIT Roorkee SPARK (verified eligible at CGPA 8.53 vs the 8.5 bar; ₹3,000/week; 5 faculty preferences — Raksha Sharma, Tapas Nayak, Gaurav Kumar Nayak, Sparsh Mittal among them); IIIT Hyderabad LTRC (Hrishikesh Terdalkar — openly invites undergrads; RAG/GraphRAG + LLM evaluation); NITK (Sowmya Kamath — RAG).</li>
+<li>Parallel free/remote Tier A: <strong>GSoC 2027</strong> and <strong>LFX Mentorship Spring 2027</strong> — no CGPA gate, no college permission needed.</li>
+</ul>
+<h3>Phase 5 — First research internship (Summer 2027)</h3>
+<ul>
+<li>Target: an IIT/NIT research internship (SPARK or cold-mail route) and/or GSoC/LFX. This is the first external proof point.</li>
+<li>NOT targets: SRFP 2027 (dropped by Yan, 26 Nov 2026 — closed); SURGE IIT Kanpur (needs 3rd year completed — moves to Summer 2028).</li>
+</ul>
+<h3>Phase 6 — The flip (3rd year, 2027–28)</h3>
+<ul>
+<li>Track B balance flips: DSA/coding-interview preparation takes the larger share (from ~40% to the majority), research continues at maintenance level.</li>
+<li>More papers, a second artefact or a publication-grade extension of the RAG work if the internship produces one.</li>
+</ul>
+<h3>Phase 7 — Product-company season (Summer 2028)</h3>
+<ul>
+<li>FAANG/MAANG internship applications with: research internship(s) on the CV, an evaluated RAG artefact, papers read and listed, PyTorch/HF skills with evidence, and professor recommendations behind them.</li>
+</ul>
+<h2>Standing guardrails (Yan's directives)</h2>
+<ul>
+<li><strong>Fee rule (#36):</strong> no pay-to-join internship/training above ₹3,000 — and even ≤₹3,000 only from an esteemed institution.</li>
+<li><strong>College survival mode:</strong> degree is the safety net; subjects triaged (real learning for AI-relevant ones, minimum viable effort elsewhere); no plan may depend on college professors' goodwill or college permission at application stage.</li>
+<li><strong>Learning method (#35):</strong> one concept at a time, why-before-how, in chat; only correct answers close a lesson.</li>
+<li><strong>Records + PDFs (#42):</strong> every lesson recorded; a compiled reference PDF with diagrams at the end of each full skill; teaching prepared from top online references and most-starred topic repos.</li>
+<li><strong>Milestones (#33):</strong> CV/GitHub/LinkedIn updated at major milestones, only with Yan's approval.</li>
+<li><strong>Daily rhythm:</strong> evening lesson 6 PM IST (+7/8 PM nudges); DSA 45–60 min/day in the weekly rhythm; professor research daily until first cold mail.</li>
+</ul>
+<h2>What success looks like at each checkpoint</h2>
+<table>
+<thead>
+<tr>
+<th>When</th>
+<th>Proof</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>31 Dec 2026</td>
+<td>RAG artefact repo live with evaluation results</td>
+</tr>
+<tr>
+<td>Jan 2027</td>
+<td>CV carries PyTorch/HF + artefact, all evidence-backed</td>
+</tr>
+<tr>
+<td>Early 2027</td>
+<td>First cold mails sent with artefact attached</td>
+</tr>
+<tr>
+<td>Summer 2027</td>
+<td>Research internship (IIT/NIT) or GSoC/LFX completed</td>
+</tr>
+<tr>
+<td>Summer 2028</td>
+<td>FAANG/MAANG internship applications from a position of proof</td>
+</tr>
+</tbody>
+</table>
+  </div>
+  <footer class="site"><p>Personal AI Teacher — Yan's learning space, taught by Rias.
+  Source file: <span class="mono">files/Roadmap_To_AI_Engineer.md</span> · Last synced 4 December 2026.</p></footer>
+</main>
+</body>
+</html>
