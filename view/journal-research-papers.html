@@ -30,13 +30,39 @@
 <li>COMPLETE 27 Nov 2026 — all 4 concepts closed with checks passed.</li>
 <li>Recorded on GitHub ("Papers I've Studied") and CV with Yan's approval (directive #33).</li>
 </ul>
+<h2>Paper 2 — GPT-3 ("Language Models are Few-Shot Learners", Brown et al., 2020)</h2>
+<ul>
+<li>STARTED 4 Dec 2026 (main chat). Concept map: (1) next-token prediction + scale; (2) in-context learning (zero/one/few-shot); (3) decoder-only architecture, autoregressive generation; (4) results and limits.</li>
+<li>Concept 1 CLOSED 4 Dec 2026 — all 3 checks correct (next-token job; more knobs = more patterns; it outputs the next token itself).</li>
+<li>Concept 2 CLOSED 4 Dec 2026 — in-context learning: knobs frozen, the prompt changes; zero-shot vs few-shot named correctly by Yan; fine-tuning identified as the method that needs backward() + optimizer.step().</li>
+<li>Concept 3 CLOSED 4 Dec 2026 — decoder-only stack (96 layers at 175B); autoregressive generation explained back correctly; context window 2,048 tokens as the cap on few-shot examples.</li>
+<li>Concept 4 CLOSED 4 Dec 2026 — results (few-shot matching fine-tuned models; human detection of its news articles ~52%) and limits (hallucination named and connected to the RAG artefact; ability scales with model size).</li>
+<li><strong>Paper 2 COMPLETE 4 Dec 2026</strong> — all 4 concepts closed with checks passed. Directive #33 milestone: GitHub README + CV wording proposed to Yan, approved and applied the same morning (commit c186f14; CV v3 Independent Study line added).</li>
+</ul>
+<h2>Paper 3 — RAG ("Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks", Lewis et al., 2020)</h2>
+<ul>
+<li>STARTED 4 Dec 2026. Concept map: (1) the closed-book problem — parametric vs non-parametric memory; (2) architecture — DPR retriever + BART generator, RAG-Sequence vs RAG-Token; (3) training — marginalisation over the top-K passages, question encoder + BART trained, document encoder + index frozen; (4) results and failure modes — the artefact's failure taxonomy.</li>
+<li>Concept 1 CLOSED 4 Dec 2026 — parametric memory (knowledge frozen in the weights at the training cutoff) vs non-parametric memory (an external passage index, ~21M Wikipedia passages in the paper); the fix for a changed fact is updating the index, not retraining.</li>
+<li>Concept 2 CLOSED 4 Dec 2026 — DPR retriever (question vector ≈ query, passage vectors ≈ keys, dot-product match over the pre-built index) + BART generator (encoder–decoder); flow: question → top-K passages → generator; RAG-Token may lean on a different passage per token, RAG-Sequence holds one passage set for the whole answer.</li>
+<li>Concept 3 CLOSED 4 Dec 2026 — retrieval is a discrete choice, so the paper treats the passage as a latent variable and marginalises: answer probability = sum over top-K passages of (retrieval probability × answer probability given that passage); the retriever learns from answer correctness alone, with no labelled "right passage".</li>
+<li>Concept 4 CLOSED 4 Dec 2026 — state of the art on open-domain QA (Natural Questions, TriviaQA, WebQuestions) and FEVER vs closed-book models; knowledge updatable by swapping the index without retraining; failure modes: (1) retrieval miss / answer absent from the documents, (2) generator ignoring correct context.</li>
+<li><strong>Paper 3 COMPLETE 4 Dec 2026</strong> — all 4 concepts closed with checks passed. Directive #33 milestone: GitHub README + CV wording approved by Yan and applied the same morning (commit 7e218c4; CV v3 Independent Study line added). Proof recorded in the Papers Learning Journal.</li>
+</ul>
+<h2>Hugging Face foundations block</h2>
+<ul>
+<li>STARTED 4 Dec 2026, pulled forward from the RAG build — the artefact build follows as soon as the block closes. Concept map: (1) what Hugging Face is — the Hub + the Transformers library; (2) pipelines; (3) tokenizers and embeddings; (4) loading a small generator, prompts and generation.</li>
+<li>Concept 1 CLOSED 4 Dec 2026 — the Hub stores pre-trained models (architecture + weights + tokenizer); the library holds the architecture code and loading machinery and assembles the model.</li>
+<li>Concept 2 CLOSED 4 Dec 2026 — a pipeline is one call: tokenizer → model → decoding; the task string picks the job, <code>model=</code> picks the weights; a welded pipeline cannot split a failure between retrieval and generation.</li>
+<li>Concept 3 CLOSED 4 Dec 2026 — tokenizers split words into subwords (tokens = words × 1.33); embeddings group similar meanings, dot-product scores rank passages; passage embeddings are computed once at build time and stored as the index.</li>
+<li>Concept 4 (the generator, up close) — TAUGHT 4 Dec 2026, 3 checks open: near-greedy vs sampling for a study helper; the three pieces stitched into the one prompt, in order; the 1,024-token budget (5 × 130 + 60 + 200 = 910, 114 to spare).</li>
+</ul>
 <h2>Next</h2>
 <ul>
-<li>Paper 2 — GPT-3 ("Language Models are Few-Shot Learners").</li>
+<li>Close the Hugging Face block (Concept 4 checks), then the RAG artefact build (Phase 2).</li>
 </ul>
   </div>
   <footer class="site"><p>Personal AI Teacher — Yan's learning space, taught by Rias.
-  Source file: <span class="mono">files/journal-research-papers.md</span> · Last synced 4 December 2026.</p></footer>
+  Source file: <span class="mono">files/journal-research-papers.md</span> · Last synced 5 December 2026.</p></footer>
 </main>
 </body>
 </html>
