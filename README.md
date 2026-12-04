@@ -38,6 +38,7 @@ project subpath (`user.github.io/repo/`) as well as a root domain.
 
 ## State
 
-Last synced: **4 December 2026**, from Yan's WhatsApp lesson progress —
-PyTorch Lesson 1 at 4 of 5 concepts closed, nn.Module in progress,
-one micro-check open; RAG artefact Phase 0 done.
+Last synced: **5 December 2026**, from the Learning Progress Log and the WhatsApp lesson thread —
+all three papers (Attention, GPT-3, RAG) complete; PyTorch Lesson 1 complete;
+Hugging Face foundations at 3 of 4 concepts closed, the generator's 3 checks open;
+RAG artefact Phase 0 done, Phase 1 in progress.

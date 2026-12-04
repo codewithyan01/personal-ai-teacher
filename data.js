@@ -19,8 +19,8 @@ var PROGRESS = {
 
   /* When this page was last synced with Yan's real lesson state,
      and from where that state was read. */
-  lastSynced: "4 December 2026",
-  syncSource: "WhatsApp lesson progress",
+  lastSynced: "5 December 2026",
+  syncSource: "Learning Progress Log and WhatsApp lesson thread",
 
   /* ---------- Papers track ---------- */
   papers: [
@@ -33,8 +33,14 @@ var PROGRESS = {
     {
       n: 2,
       title: "GPT-3 — Language Models are Few-Shot Learners",
-      status: "current",
-      note: "PyTorch Lesson 1 closed on 4 December 2026 — this is the current paper now."
+      status: "closed",
+      note: "Complete — all four concepts closed with checks passed on 4 December 2026 (next-token prediction at scale, in-context learning, decoder-only architecture, results and hallucination)."
+    },
+    {
+      n: 3,
+      title: "RAG — Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      status: "closed",
+      note: "Complete — all four concepts closed with checks passed on 4 December 2026 (the closed-book problem, DPR + BART architecture, marginalisation training, results and the two failure buckets — the artefact's failure taxonomy). Recorded on GitHub and the CV with Yan's approval."
     }
   ],
 
@@ -78,6 +84,40 @@ var PROGRESS = {
     openCheck: null
   },
 
+  /* ---------- Current skill block: Hugging Face foundations ----------
+     Pulled forward on 4 December 2026 — the RAG artefact build follows
+     as soon as this block closes. A reference PDF closes the block. */
+  hf: {
+    name: "Hugging Face Transformers",
+    block: "Foundations block",
+    concepts: [
+      {
+        id: "C1", title: "What Hugging Face is — the Hub and the library", status: "closed",
+        note: "Closed 4 December 2026. The Hub stores pre-trained models (architecture + weights + tokenizer); the library holds the architecture code and loading machinery and assembles the model."
+      },
+      {
+        id: "C2", title: "Pipelines", status: "closed",
+        note: "Closed 4 December 2026. One call — tokenizer → model → decoding; the task string picks the job, model= picks the weights."
+      },
+      {
+        id: "C3", title: "Tokenizers and embeddings", status: "closed",
+        note: "Closed 4 December 2026. Subword tokenizers (tokens = words × 1.33); embeddings group similar meanings, dot-product scores rank passages; passage embeddings are computed once at build time and stored as the index."
+      },
+      {
+        id: "C4", title: "The generator, up close", status: "current",
+        note: "Taught 4 December 2026 — 3 checks open (see below). Hand-loaded with AutoTokenizer + AutoModelForCausalLM (distilgpt2); near-greedy decoding for a study helper; one prompt built from instruction + top-K passages + question."
+      }
+    ],
+
+    /* The single open check, shown in the "waiting on you" card.
+       Set to null when nothing is open. */
+    openCheck: {
+      title: "Hugging Face Concept 4 — the generator, up close",
+      question: "Q1 — near-greedy or sampling for a study helper, and why? Q2 — the three pieces stitched into the one prompt, in order? Q3 — 5 × 130 + 60 + 200 out of a 1,024-token window: does it fit, and how many tokens to spare?",
+      whenClosed: "One correct round on all three closes the whole Hugging Face block — then the reference PDF, and the RAG artefact build begins."
+    }
+  },
+
   /* ---------- December project: RAG evaluation artefact ---------- */
   rag: {
     title: "December RAG artefact — evaluation over the Operating Systems Module 1 notes",
@@ -88,7 +128,7 @@ var PROGRESS = {
       },
       {
         name: "Phase 1 — Finish the foundations", dates: "4–11 Dec", status: "current",
-        note: "PyTorch foundations finish in the evening lessons."
+        note: "PyTorch Lesson 1 complete; the Hugging Face foundations block is in progress — Concepts 1–3 closed, Concept 4 (the generator) open with 3 checks. The build starts as soon as the block closes."
       },
       {
         name: "Phase 2 — Build", dates: "12–20 Dec", status: "todo",
@@ -110,12 +150,19 @@ var PROGRESS = {
     "NumPy — inside PyTorch, as it comes up",
     "Pandas and Matplotlib — on Yan's own RAG evaluation data, in December",
     "Probability and statistics — foundations from the data-science course sections",
-    "Data structures and algorithms — 45–60 minutes a day, alongside the research track",
-    "Hugging Face Transformers — arrives with the December RAG build (Phase 2)"
+    "Data structures and algorithms — 45–60 minutes a day, alongside the research track"
   ],
 
   /* ---------- Milestones ---------- */
   milestones: [
+    {
+      date: "4 Dec 2026",
+      text: "RAG paper complete — all four concepts closed with checks passed; the third paper on the track, and the theory behind the December artefact. Recorded on GitHub and the CV with Yan's approval."
+    },
+    {
+      date: "4 Dec 2026",
+      text: "GPT-3 paper complete — all four concepts closed with checks passed; the second paper on the track."
+    },
     {
       date: "4 Dec 2026",
       text: "PyTorch Lesson 1 complete — all five concepts closed, the last one (nn.Module) in WhatsApp in the small hours of 4 December."
@@ -140,6 +187,13 @@ var LIBRARY = [
     cat: "References",
     desc: "The keep-forever reference for PyTorch Lesson 1 — ten pages, Concepts 1–5, with diagrams and the full Q&A doubt-clearing section. Final version, updated when Lesson 1 closed on 4 December 2026.",
     file: "files/PyTorch_Lesson1_Reference.pdf",
+    view: null
+  },
+  {
+    title: "Papers Learning Journal (PDF)",
+    cat: "References",
+    desc: "The professional study record for the paper track — Attention, GPT-3 and RAG: paper summaries, key concepts, self-assessment questions and answers, doubts and resolutions, and a record-of-completion table. Completed 4 December 2026.",
+    file: "files/Papers_Learning_Journal.pdf",
     view: null
   },
   {
@@ -208,7 +262,7 @@ var LIBRARY = [
   {
     title: "Learning Journal — Research Papers",
     cat: "Journals",
-    desc: "Paper 1, \u201CAttention Is All You Need\u201D, complete. GPT-3 next.",
+    desc: "Papers 1\u20133 complete (\u201CAttention Is All You Need\u201D; GPT-3; RAG).",
     file: "files/journal-research-papers.md",
     view: "view/journal-research-papers.html"
   }

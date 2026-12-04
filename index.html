@@ -34,6 +34,7 @@
   <div class="wrap">
     <a href="#papers">Papers</a>
     <a href="#pytorch">PyTorch</a>
+    <a href="#huggingface">Hugging Face</a>
     <a href="#rag">RAG Artefact</a>
     <a href="#roadmap">Roadmap &amp; Milestones</a>
     <a href="#system">Learning System</a>
@@ -54,13 +55,24 @@
 
   <!-- ======================= PYTORCH ======================= -->
   <section id="pytorch">
-    <h2 class="sec">Current Skill — PyTorch, Lesson 1</h2>
+    <h2 class="sec">PyTorch, Lesson 1 — Complete</h2>
     <div class="progress-outer" role="progressbar" aria-label="Lesson 1 progress" id="progress-outer">
       <div class="progress-inner" id="progress-inner" style="width:0%"></div>
     </div>
     <p class="progress-label" id="progress-label"></p>
     <div id="concepts" style="margin-top:14px"></div>
     <div id="open-check"></div>
+  </section>
+
+  <!-- ======================= HUGGING FACE ======================= -->
+  <section id="huggingface">
+    <h2 class="sec">Current Skill — Hugging Face Foundations</h2>
+    <div class="progress-outer" role="progressbar" aria-label="Hugging Face foundations progress" id="hf-progress-outer">
+      <div class="progress-inner" id="hf-progress-inner" style="width:0%"></div>
+    </div>
+    <p class="progress-label" id="hf-progress-label"></p>
+    <div id="hf-concepts" style="margin-top:14px"></div>
+    <div id="hf-open-check"></div>
   </section>
 
   <!-- ======================= RAG ======================= -->
@@ -125,8 +137,8 @@
         <p><a href="view/journal-dsa.html">Read the journal</a> · <a href="files/journal-dsa.md" download>Download (.md)</a></p>
       </div>
       <div class="card journal-card">
-        <h3>Research Papers <span class="badge ok">Paper 1 done</span></h3>
-        <p>&ldquo;Attention Is All You Need&rdquo; complete, all four concepts closed. GPT-3 is next in the sequence.</p>
+        <h3>Research Papers <span class="badge ok">Papers 1–3 done</span></h3>
+        <p>&ldquo;Attention Is All You Need&rdquo;, GPT-3 and RAG complete — all four concepts closed on each. The Hugging Face foundations block is next in the sequence.</p>
         <p><a href="view/journal-research-papers.html">Read the journal</a> · <a href="files/journal-research-papers.md" download>Download (.md)</a></p>
       </div>
     </div>
@@ -219,6 +231,32 @@
       "<p><b>" + esc(oc.title) + ".</b></p>" +
       "<p>" + esc(oc.question) + "</p>" +
       "<p>" + esc(oc.whenClosed) + "</p></div>";
+  }
+
+  /* hugging face foundations */
+  var hf = P.hf;
+  if (hf) {
+    var hfConcepts = hf.concepts;
+    var hfClosed = hfConcepts.filter(function (c) { return c.status === "closed"; }).length;
+    var hfPct = Math.round(hfClosed / hfConcepts.length * 100);
+    document.getElementById("hf-progress-inner").style.width = hfPct + "%";
+    document.getElementById("hf-progress-outer").setAttribute("aria-valuenow", hfPct);
+    document.getElementById("hf-progress-label").textContent =
+      hfClosed + " of " + hfConcepts.length + " concepts closed (" + hfPct + "%) — " +
+      hf.name + ", " + hf.block;
+    document.getElementById("hf-concepts").innerHTML = hfConcepts.map(function (c) {
+      return '<div class="concept ' + (c.status === "closed" ? "done" : c.status) + '">' +
+        "<h3>" + c.id + " — " + esc(c.title) + " " + badge(c.status) + "</h3>" +
+        "<p>" + esc(c.note) + "</p></div>";
+    }).join("");
+    var hoc = hf.openCheck;
+    if (hoc) {
+      document.getElementById("hf-open-check").innerHTML =
+        '<div class="waiting"><h3>⏳ Waiting on you</h3>' +
+        "<p><b>" + esc(hoc.title) + ".</b></p>" +
+        "<p>" + esc(hoc.question) + "</p>" +
+        "<p>" + esc(hoc.whenClosed) + "</p></div>";
+    }
   }
 
   /* RAG phases */
