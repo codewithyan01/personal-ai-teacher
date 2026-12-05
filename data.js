@@ -19,7 +19,7 @@ var PROGRESS = {
 
   /* When this page was last synced with Yan's real lesson state,
      and from where that state was read. */
-  lastSynced: "5 December 2026",
+  lastSynced: "6 December 2026",
   syncSource: "Learning Progress Log and WhatsApp lesson thread",
 
   /* ---------- Papers track ---------- */
@@ -105,7 +105,7 @@ var PROGRESS = {
       },
       {
         id: "C4", title: "The generator, up close", status: "current",
-        note: "Taught 4 December 2026 — 3 checks open (see below). Hand-loaded with AutoTokenizer + AutoModelForCausalLM (distilgpt2); near-greedy decoding for a study helper; one prompt built from instruction + top-K passages + question."
+        note: "Taught 4 December 2026 and re-taught in plain, simple English on 5 December 2026 at Yan's request — 3 simplified checks open (see below). Hand-loaded with AutoTokenizer + AutoModelForCausalLM (distilgpt2); near-greedy decoding for a study helper; one prompt built from instruction + top-K passages + question."
       }
     ],
 
@@ -113,7 +113,7 @@ var PROGRESS = {
        Set to null when nothing is open. */
     openCheck: {
       title: "Hugging Face Concept 4 — the generator, up close",
-      question: "Q1 — near-greedy or sampling for a study helper, and why? Q2 — the three pieces stitched into the one prompt, in order? Q3 — 5 × 130 + 60 + 200 out of a 1,024-token window: does it fit, and how many tokens to spare?",
+      question: "Q1 — near-greedy or sampling for a study helper that must quote the notes the same way every time, and why in one line? Q2 — the three prompt pieces (question, instruction, passages) in the wrong order: put them right, and which piece goes last, and why? Q3 — token budget in steps: 5 × 130, + ~60, + 200 out of a 1,024-token window: does it fit, and how many tokens to spare?",
       whenClosed: "One correct round on all three closes the whole Hugging Face block — then the reference PDF, and the RAG artefact build begins."
     }
   },
