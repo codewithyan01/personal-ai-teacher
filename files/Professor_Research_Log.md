@@ -238,3 +238,21 @@ No message to Yan today: no newly announced window for a programme he is eligibl
 
 ### Rotation ahead
 IISER Tirupati → TIFR / JNCASR watch.
+
+## Entry 14 — 5 Dec 2026 — IISER Tirupati (no CS department; no NLP/GenAI faculty; no summer programme)
+
+### Programmes / routes
+- **No central IISER Tirupati Summer Research Programme found on the official site** (live check of iisertirupati.ac.in today, 5 Dec 2026, read-only). Site searches for "summer", "summer research programme", "summer internship", "internship", "visiting student" and "summer research fellowship" returned no programme page; the Announcements and Archive Announcements pages contain no summer-programme item, and the sitemap has no "Summer" entry. **No 2027 call, no past 2025/2026 cycle shown, no dates, eligibility, stipend/fee or application link published.** A secondary roundup (karanwxliaa/Research-for-UG-Students) does list a "Summer Research Programme" at IISER Tirupati, but with no link or dates — **not verified on any official page; do not treat as a confirmed route**. Internships at IISER Tirupati are therefore, at most, faculty-led/project-wise, and no such scheme is published either — the only visible route would be writing to an individual faculty member directly, which is not presented as a programme. Re-check the official site in early 2027 in case a call appears. Tracker row added as a watch item.
+- **One Year Professional Master's Programmes (DS-AI / BioDS)** — a paid one-year professional master's (2026–27 applications 1 May–15 Jun 2026, programme from 28 Jul 2026), coordinated by Dr Raghunath O. R. and Dr R. Lakshmi Lavanya. Not a summer programme and not for current UG students — noted only as context; not a route for Yan.
+
+### Faculty — no NLP/GenAI/LLM faculty on staff
+- **There is no Computer Science department at IISER Tirupati.** The institute-wide faculty directory (iisertirupati.ac.in/faculty/) lists only six departments: Biology, Chemistry, Mathematics, Physics, Earth and Climate Sciences, and HSS. The CS department exists only in recruitment advertisements (Advt. 08/2025, 22/2026, 27/2026 — all closed; priority areas included NLP and Generative AI) — **no appointees are listed on the institute site, so no named CS faculty member exists to shortlist. Re-check in early 2027** in case the new hires join and appear on the faculty pages.
+- **No faculty member anywhere in the institute states NLP, generative AI, LLMs or computer vision in their published research interests** (site-wide searches for those terms returned no faculty profile).
+- Watched, not shortlisted: **Arunima Banerjee** — Assoc Prof & Chair, Physics — Bayesian statistics and machine learning in galaxy astrophysics (arunima@iisertirupati.ac.in, official). ML-adjacent but astrophysics, not NLP/GenAI — no tracker row. **Ramesh Chandra Sau** — Asst Prof, Mathematics — deep learning methods for PDEs and scientific computing (rcsau@iisertirupati.ac.in, official). Scientific ML, not NLP/GenAI — no tracker row. Also checked and excluded: Shibdas Banerjee (Chemistry, mass-spectrometry imaging, no ML stated), Sreenivas Chavali (Biology, genomics, no ML stated), R. Lakshmi Lavanya (Mathematics, harmonic analysis; DS-AI master's coordinator, no data-science research stated), Suparna Biswas (Mathematics, statistical risk modelling, not ML).
+- IISER Tirupati value for Yan is therefore **nil for Summer 2027 on current evidence** — no GenAI/NLP host and no summer programme. The only watch item is whether the new CS hires (NLP/GenAI priority areas) join and appear on the faculty pages in 2027.
+
+### Message decision
+No message to Yan today: no newly announced window for a programme he is eligible for (no IISER Tirupati programme exists on the official site), no professor with an explicit public intern invitation in his exact area (no NLP/GenAI faculty on staff at all), and the RAG artefact milestone is not reached (Hugging Face Concept 4 checks still open; the artefact build starts when the HF block closes).
+
+### Rotation ahead
+IISER Thiruvananthapuram (School of Data Science — an actual data-science school with ML/DL faculty, surfaced in today's searches; not yet researched) → TIFR / JNCASR watch.
