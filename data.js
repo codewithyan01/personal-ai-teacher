@@ -19,7 +19,7 @@ var PROGRESS = {
 
   /* When this page was last synced with Yan's real lesson state,
      and from where that state was read. */
-  lastSynced: "6 December 2026",
+  lastSynced: "7 December 2026",
   syncSource: "Learning Progress Log and WhatsApp lesson thread",
 
   /* ---------- Papers track ---------- */
@@ -104,18 +104,14 @@ var PROGRESS = {
         note: "Closed 4 December 2026. Subword tokenizers (tokens = words × 1.33); embeddings group similar meanings, dot-product scores rank passages; passage embeddings are computed once at build time and stored as the index."
       },
       {
-        id: "C4", title: "The generator, up close", status: "current",
-        note: "Taught 4 December 2026 and re-taught in plain, simple English on 5 December 2026 at Yan's request — 3 simplified checks open (see below). Hand-loaded with AutoTokenizer + AutoModelForCausalLM (distilgpt2); near-greedy decoding for a study helper; one prompt built from instruction + top-K passages + question."
+        id: "C4", title: "The generator, up close", status: "closed",
+        note: "Closed 6 December 2026 — all three checks answered correctly: greedy (always pick the top word) over sampling for a study helper that must quote the notes the same way every time; prompt order rule → passages → question, question last because the model answers what comes last; token budget 500 of 512 — fits with 12 to spare. Hand-loaded with AutoTokenizer + AutoModelForCausalLM (distilgpt2); near-greedy decoding; one prompt built from instruction + top-K passages + question. Hugging Face foundations block complete."
       }
     ],
 
     /* The single open check, shown in the "waiting on you" card.
        Set to null when nothing is open. */
-    openCheck: {
-      title: "Hugging Face Concept 4 — the generator, up close",
-      question: "Q1 — near-greedy or sampling for a study helper that must quote the notes the same way every time, and why in one line? Q2 — the three prompt pieces (question, instruction, passages) in the wrong order: put them right, and which piece goes last, and why? Q3 — token budget in steps: 5 × 130, + ~60, + 200 out of a 1,024-token window: does it fit, and how many tokens to spare?",
-      whenClosed: "One correct round on all three closes the whole Hugging Face block — then the reference PDF, and the RAG artefact build begins."
-    }
+    openCheck: null
   },
 
   /* ---------- December project: RAG evaluation artefact ---------- */
@@ -128,7 +124,7 @@ var PROGRESS = {
       },
       {
         name: "Phase 1 — Finish the foundations", dates: "4–11 Dec", status: "current",
-        note: "PyTorch Lesson 1 complete; the Hugging Face foundations block is in progress — Concepts 1–3 closed, Concept 4 (the generator) open with 3 checks. The build starts as soon as the block closes."
+        note: "PyTorch Lesson 1 complete; the Hugging Face foundations block closed on 6 December 2026 — all four concepts closed with checks passed, reference PDF delivered. The artefact build setup is verified on the LOQ (torch 2.15.0+cpu, transformers 5.26.0, sentence-transformers 6.3.0; corpus in place); Build Step 1 issued to Yan, awaiting his report. The build itself starts as soon as Step 1 lands."
       },
       {
         name: "Phase 2 — Build", dates: "12–20 Dec", status: "todo",
@@ -155,6 +151,10 @@ var PROGRESS = {
 
   /* ---------- Milestones ---------- */
   milestones: [
+    {
+      date: "6 Dec 2026",
+      text: "Hugging Face foundations block complete — all four concepts closed with checks passed; the reference PDF closes the block, and the RAG artefact build setup is verified on the LOQ."
+    },
     {
       date: "4 Dec 2026",
       text: "RAG paper complete — all four concepts closed with checks passed; the third paper on the track, and the theory behind the December artefact. Recorded on GitHub and the CV with Yan's approval."
@@ -194,6 +194,13 @@ var LIBRARY = [
     cat: "References",
     desc: "The professional study record for the paper track — Attention, GPT-3 and RAG: paper summaries, key concepts, self-assessment questions and answers, doubts and resolutions, and a record-of-completion table. Completed 4 December 2026.",
     file: "files/Papers_Learning_Journal.pdf",
+    view: null
+  },
+  {
+    title: "Hugging Face Foundations Reference (PDF)",
+    cat: "References",
+    desc: "The keep-forever reference for the Hugging Face foundations block — eleven pages: the Hub and the library, pipelines, tokenizers and embeddings, and the generator up close, with diagrams and the full Q&A doubt-clearing section. Final version, delivered when the block closed on 6 December 2026.",
+    file: "files/HuggingFace_Foundations_Reference.pdf",
     view: null
   },
   {
