@@ -55,14 +55,16 @@
 <li>Concept 2 CLOSED 4 Dec 2026 — a pipeline is one call: tokenizer → model → decoding; the task string picks the job, <code>model=</code> picks the weights; a welded pipeline cannot split a failure between retrieval and generation.</li>
 <li>Concept 3 CLOSED 4 Dec 2026 — tokenizers split words into subwords (tokens = words × 1.33); embeddings group similar meanings, dot-product scores rank passages; passage embeddings are computed once at build time and stored as the index.</li>
 <li>Concept 4 (the generator, up close) — TAUGHT 4 Dec 2026, 3 checks open: near-greedy vs sampling for a study helper; the three pieces stitched into the one prompt, in order; the 1,024-token budget (5 × 130 + 60 + 200 = 910, 114 to spare).</li>
+<li>Concept 4 CLOSED 6 Dec 2026 — all 3 checks answered correctly after the plain-English re-teach: greedy = always pick the top word, sampling = a lottery among the top words, greedy chosen for a study helper that must quote the notes the same way every time; prompt order rule → passages → question, question last because the model answers what comes last; token budget 500 of 512 — fits with 12 to spare. Hand-loaded with AutoTokenizer + AutoModelForCausalLM (distilgpt2); near-greedy decoding; one prompt built from instruction + top-K passages + question.</li>
+<li><strong>Hugging Face foundations block COMPLETE 6 Dec 2026</strong> — all 4 concepts closed with checks passed. The reference PDF closes the block; the RAG artefact build follows — setup verified on the LOQ 6 Dec (torch 2.15.0+cpu, transformers 5.26.0, sentence-transformers 6.3.0; corpus in place), Build Step 1 issued, awaiting Yan's report.</li>
 </ul>
 <h2>Next</h2>
 <ul>
-<li>Close the Hugging Face block (Concept 4 checks), then the RAG artefact build (Phase 2).</li>
+<li>RAG artefact build — retriever first (embed the 20 passages, score the 30 questions, measure hit@5), then evaluation, write-up, and CV/GitHub wording with Yan's approval.</li>
 </ul>
   </div>
   <footer class="site"><p>Personal AI Teacher — Yan's learning space, taught by Rias.
-  Source file: <span class="mono">files/journal-research-papers.md</span> · Last synced 5 December 2026.</p></footer>
+  Source file: <span class="mono">files/journal-research-papers.md</span> · Last synced 7 December 2026.</p></footer>
 </main>
 </body>
 </html>
