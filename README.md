@@ -38,7 +38,9 @@ project subpath (`user.github.io/repo/`) as well as a root domain.
 
 ## State
 
-Last synced: **7 December 2026**, from the Learning Progress Log and the WhatsApp lesson thread —
+Last synced: **8 December 2026**, from the Learning Progress Log and the WhatsApp lesson thread —
 all three papers (Attention, GPT-3, RAG) complete; PyTorch Lesson 1 complete;
 Hugging Face foundations block complete (all four concepts closed 6 December 2026, reference PDF delivered);
-RAG artefact Phase 0 done, Phase 1 in progress — build setup verified on the LOQ, Build Step 1 issued, awaiting Yan's report.
+RAG artefact build complete v1 (7 December 2026) — retrieval Hit@1 19/30 (63%), Hit@5 25/30 (83%), above the 80% target;
+generation evaluation shows the bottleneck is the distilgpt2 generator, not the retriever; README draft awaiting Yan's review,
+understanding pass opens at the 8 Dec 6 PM lesson.

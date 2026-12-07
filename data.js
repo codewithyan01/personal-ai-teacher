@@ -19,7 +19,7 @@ var PROGRESS = {
 
   /* When this page was last synced with Yan's real lesson state,
      and from where that state was read. */
-  lastSynced: "7 December 2026",
+  lastSynced: "8 December 2026",
   syncSource: "Learning Progress Log and WhatsApp lesson thread",
 
   /* ---------- Papers track ---------- */
@@ -123,20 +123,20 @@ var PROGRESS = {
         note: "Done. Module 1 notes (61 pages, ~11,300 words) chunked into 20 passages along section boundaries; 30 evaluation questions with gold answers — approved by Yan on 4 December 2026."
       },
       {
-        name: "Phase 1 — Finish the foundations", dates: "4–11 Dec", status: "current",
-        note: "PyTorch Lesson 1 complete; the Hugging Face foundations block closed on 6 December 2026 — all four concepts closed with checks passed, reference PDF delivered. The artefact build setup is verified on the LOQ (torch 2.15.0+cpu, transformers 5.26.0, sentence-transformers 6.3.0; corpus in place); Build Step 1 issued to Yan, awaiting his report. The build itself starts as soon as Step 1 lands."
+        name: "Phase 1 — Finish the foundations", dates: "4–11 Dec", status: "done",
+        note: "Done. PyTorch Lesson 1 complete; the Hugging Face foundations block closed on 6 December 2026 — all four concepts closed with checks passed, reference PDF delivered. The artefact build setup is verified on the LOQ (torch 2.15.0+cpu, transformers 5.26.0, sentence-transformers 6.3.0; corpus in place)."
       },
       {
-        name: "Phase 2 — Build", dates: "12–20 Dec", status: "todo",
-        note: "Minimal retriever plus a small, free Hugging Face generator."
+        name: "Phase 2 — Build", dates: "12–20 Dec", status: "done",
+        note: "Done — build complete 7 December 2026, ahead of the 12–20 Dec window. Yan ran all five scripts on the LOQ: embed_passages.py (20 passages → (20, 384) embeddings), retrieve.py (Q1's top hit M1-C001 at 0.485), evaluate.py (Hit@1 19/30 = 63%, Hit@5 25/30 = 83%, above the 80% target), answer.py (distilgpt2, correct grounded answer for Q1) and gen_eval.py (all 30 questions, RAG vs no-retrieval baseline)."
       },
       {
-        name: "Phase 3 — Evaluation", dates: "21–27 Dec", status: "todo",
-        note: "Retrieval hit@3 and hit@5, groundedness, a no-retrieval baseline, and the five worst misses examined."
+        name: "Phase 3 — Evaluation", dates: "21–27 Dec", status: "done",
+        note: "Done 7 December 2026. Retrieval: Hit@1 19/30 (63%), Hit@5 25/30 (83%); the five misses (Q5, Q10, Q21, Q24, Q27) are definition/comparison questions whose vocabulary spreads across neighbouring chunks. Generation: RAG fully grounded 0/30, partly 3/30, failed 27/30; baseline 0/30 — the bottleneck is the generator (distilgpt2 greedy repetition loops), not the retriever. The generator improvement is a named January step."
       },
       {
-        name: "Phase 4 — Write-up", dates: "28–31 Dec", status: "todo",
-        note: "README and write-up; then the CV/GitHub wording proposal for Yan's approval."
+        name: "Phase 4 — Write-up", dates: "28–31 Dec", status: "current",
+        note: "README draft written 7 December 2026, awaiting Yan's review; nothing published anywhere. Next: the full code understanding pass (opens at the 8 Dec 6 PM lesson), then the GitHub repo + CV/LinkedIn wording, proposed by Muse and applied only with Yan's approval."
       }
     ]
   },
@@ -151,6 +151,10 @@ var PROGRESS = {
 
   /* ---------- Milestones ---------- */
   milestones: [
+    {
+      date: "7 Dec 2026",
+      text: "RAG artefact build complete (v1) — all five scripts written and run by Yan on the LOQ: retrieval Hit@1 19/30 (63%), Hit@5 25/30 (83%), above the 80% target; generation evaluation shows the bottleneck is the distilgpt2 generator, not the retriever. README draft awaiting his review; the understanding pass opens at the 8 Dec 6 PM lesson."
+    },
     {
       date: "6 Dec 2026",
       text: "Hugging Face foundations block complete — all four concepts closed with checks passed; the reference PDF closes the block, and the RAG artefact build setup is verified on the LOQ."
