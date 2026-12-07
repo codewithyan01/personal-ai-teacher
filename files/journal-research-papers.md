@@ -30,4 +30,4 @@
 - **Hugging Face foundations block COMPLETE 6 Dec 2026** — all 4 concepts closed with checks passed. The reference PDF closes the block; the RAG artefact build follows — setup verified on the LOQ 6 Dec (torch 2.15.0+cpu, transformers 5.26.0, sentence-transformers 6.3.0; corpus in place), Build Step 1 issued, awaiting Yan's report.
 
 ## Next
-- RAG artefact build — retriever first (embed the 20 passages, score the 30 questions, measure hit@5), then evaluation, write-up, and CV/GitHub wording with Yan's approval.
+- RAG artefact build — COMPLETE (v1) 7 Dec 2026: retriever verified (Hit@1 63%, Hit@5 83%), generator evaluated (0/30 fully grounded — distilgpt2 greedy repetition loops are the bottleneck, not retrieval), README draft written and awaiting Yan's review. Next: the full code understanding pass (opens at the 8 Dec 6 PM lesson), then GitHub repo + CV/LinkedIn wording with Yan's approval.
