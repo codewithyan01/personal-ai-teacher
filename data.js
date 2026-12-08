@@ -19,7 +19,7 @@ var PROGRESS = {
 
   /* When this page was last synced with Yan's real lesson state,
      and from where that state was read. */
-  lastSynced: "8 December 2026",
+  lastSynced: "9 December 2026",
   syncSource: "Learning Progress Log and WhatsApp lesson thread",
 
   /* ---------- Papers track ---------- */
@@ -136,7 +136,7 @@ var PROGRESS = {
       },
       {
         name: "Phase 4 — Write-up", dates: "28–31 Dec", status: "current",
-        note: "README draft written 7 December 2026, awaiting Yan's review; nothing published anywhere. Next: the full code understanding pass (opens at the 8 Dec 6 PM lesson), then the GitHub repo + CV/LinkedIn wording, proposed by Muse and applied only with Yan's approval."
+        note: "README draft written 7 December 2026, awaiting Yan's review; nothing published anywhere. Code understanding pass under way: embed_passages.py closed 8 December 2026 (WhatsApp); retrieve.py Parts 1–2 taught, three checks open — the [1] micro-check and two scoring dry-runs — no advance to evaluate.py until they close. Then the GitHub repo + CV/LinkedIn wording, proposed by Muse and applied only with Yan's approval."
       }
     ]
   },
@@ -151,6 +151,10 @@ var PROGRESS = {
 
   /* ---------- Milestones ---------- */
   milestones: [
+    {
+      date: "8 Dec 2026",
+      text: "Code understanding pass under way — embed_passages.py closed in WhatsApp (8 Dec); retrieve.py Parts 1–2 taught with three checks still open (the [1] micro-check and two scoring dry-runs). No advance to evaluate.py until they close."
+    },
     {
       date: "7 Dec 2026",
       text: "RAG artefact build complete (v1) — all five scripts written and run by Yan on the LOQ: retrieval Hit@1 19/30 (63%), Hit@5 25/30 (83%), above the 80% target; generation evaluation shows the bottleneck is the distilgpt2 generator, not the retriever. README draft awaiting his review; the understanding pass opens at the 8 Dec 6 PM lesson."
