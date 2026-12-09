@@ -19,7 +19,7 @@ var PROGRESS = {
 
   /* When this page was last synced with Yan's real lesson state,
      and from where that state was read. */
-  lastSynced: "9 December 2026",
+  lastSynced: "10 December 2026",
   syncSource: "Learning Progress Log and WhatsApp lesson thread",
 
   /* ---------- Papers track ---------- */
@@ -111,7 +111,11 @@ var PROGRESS = {
 
     /* The single open check, shown in the "waiting on you" card.
        Set to null when nothing is open. */
-    openCheck: null
+    openCheck: {
+      title: "Generator-upgrade teaching pass — guard + Qwen swap lines",
+      question: "Three checks from the 9 December 2026 evening lesson: (1) did the repetition guard make the model smarter, or just remove an accident? (2) what fixed the looping — the guard or the Qwen swap (Qwen's unaided repeated-trigram 0.025 vs distilgpt2's 0.63)? (3) why did Q1 stop at 32 tokens with a 150-token budget?",
+      whenClosed: "One correct round on all three closes the teaching pass — then the paper/DSA rotation resumes."
+    }
   },
 
   /* ---------- December project: RAG evaluation artefact ---------- */
@@ -132,11 +136,11 @@ var PROGRESS = {
       },
       {
         name: "Phase 3 — Evaluation", dates: "21–27 Dec", status: "done",
-        note: "Done 7 December 2026. Retrieval: Hit@1 19/30 (63%), Hit@5 25/30 (83%); the five misses (Q5, Q10, Q21, Q24, Q27) are definition/comparison questions whose vocabulary spreads across neighbouring chunks. Generation: RAG fully grounded 0/30, partly 3/30, failed 27/30; baseline 0/30 — the bottleneck is the generator (distilgpt2 greedy repetition loops), not the retriever. The generator improvement is a named January step."
+        note: "Done 7 December 2026. Retrieval: Hit@1 19/30 (63%), Hit@5 25/30 (83%); the five misses (Q5, Q10, Q21, Q24, Q27) are definition/comparison questions whose vocabulary spreads across neighbouring chunks. Generation (distilgpt2): RAG fully grounded 0/30, partly 3/30, failed 27/30; baseline 0/30 — the bottleneck is the generator (greedy repetition loops), not the retriever. The generator upgrade was pulled forward from January at Yan's word and completed 9 December 2026: the repetition-guard experiment killed the loops in all 60 answers but groundedness fell 3/30 to 0/30; the Qwen2.5-0.5B-Instruct swap fixed it — grounded answers 3/30 to 17/30, with the first fully-grounded answers (Q1, Q22); the guard on Qwen is mildly harmful (fully grounded 2 to 0); an abstention instruction was ignored 0/5 at 0.5B. Working build (study_helper.py, 150-token budget) verified the same day."
       },
       {
         name: "Phase 4 — Write-up", dates: "28–31 Dec", status: "current",
-        note: "README draft written 7 December 2026, awaiting Yan's review; nothing published anywhere. Code understanding pass under way: embed_passages.py closed 8 December 2026 (WhatsApp); retrieve.py Parts 1–2 taught, three checks open — the [1] micro-check and two scoring dry-runs — no advance to evaluate.py until they close. Then the GitHub repo + CV/LinkedIn wording, proposed by Muse and applied only with Yan's approval."
+        note: "Final README published with the repo 9 December 2026 — repo live, public and pinned; profile README Mission 003; LinkedIn project + skills; CV v3 updated. Code understanding pass COMPLETE 9 December 2026 — Yan can explain all five scripts end to end. Teaching pass over the new generator lines (repetition guard + Qwen swap + study_helper.py) open — 3 checks asked 9 December 2026, awaiting answers; one correct round closes it."
       }
     ]
   },
@@ -151,6 +155,18 @@ var PROGRESS = {
 
   /* ---------- Milestones ---------- */
   milestones: [
+    {
+      date: "9 Dec 2026",
+      text: "RAG artefact published — repo live and pinned; profile README Mission 003; LinkedIn project + skills; CV v3 updated (RAG project entry + PyTorch / Hugging Face / Sentence-Transformers skills line, ahead of the January plan). First cold mails went out the same day — the directive #34 gate is met."
+    },
+    {
+      date: "9 Dec 2026",
+      text: "Code understanding pass complete — Yan can explain all five RAG scripts end to end (embed_passages, retrieve, evaluate, answer, gen_eval)."
+    },
+    {
+      date: "9 Dec 2026",
+      text: "Generator upgrade — Qwen2.5-0.5B-Instruct swap: grounded answers 3/30 to 17/30, with the first fully-grounded answers (Q1, Q22). Repetition guard tested and set aside: it killed the loops but not the ignorance. Abstention instruction had no effect at 0.5B. Working study_helper.py verified."
+    },
     {
       date: "8 Dec 2026",
       text: "Code understanding pass under way — embed_passages.py closed in WhatsApp (8 Dec); retrieve.py Parts 1–2 taught with three checks still open (the [1] micro-check and two scoring dry-runs). No advance to evaluate.py until they close."
@@ -178,10 +194,6 @@ var PROGRESS = {
     {
       date: "27 Nov 2026",
       text: "\u201CAttention Is All You Need\u201D finished — recorded on GitHub (\u201CPapers I've Studied\u201D) and on the CV, with Yan's approval."
-    },
-    {
-      date: "Jan 2027",
-      text: "PyTorch goes on the CV only when the RAG artefact exists as evidence — not before."
     }
   ]
 };
@@ -249,7 +261,7 @@ var LIBRARY = [
   {
     title: "Professor Research Log",
     cat: "Logs",
-    desc: "Daily research on professors who publicly invite interns. Outreach is paused until the RAG artefact exists.",
+    desc: "Daily research on professors who publicly invite interns. Research phase complete 9 December 2026 — first cold mails sent (Pruthi, Saha, Mittal; Terdalkar form submitted); follow-ups due 23 December 2026 if silent.",
     file: "files/Professor_Research_Log.md",
     view: "view/professor-research-log.html"
   },
