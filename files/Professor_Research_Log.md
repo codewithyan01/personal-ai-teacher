@@ -320,3 +320,21 @@ JNCASR (Bengaluru — verify SRFP 2027 call + eligibility + 15 Jan 2027 deadline
 
 ### Rotation ahead
 Rotation of first-pass institutions is now complete (IISc, IIITB, NITK, IITM, IIIT-H, IITH, IITB, IITD, NIT Trichy, IISER Pune/Bhopal/Mohali/Kolkata/Tirupati/TVM, TIFR, JNCASR). From here: **re-check cycle** — 2027 calls for SPARK (expect Feb–Mar), SURE (Feb–Mar), SRIP (Mar–Apr), IISER Pune (Feb), IISER Bhopal (Mar), IIT Delhi SRFP (Mar), IIT Madras SFP (Feb), IISER Mohali/Tirupati/TVM new Data Science/CS/NLP hires, VSRP suspension status, IISER Kolkata Summer Research Programme return. Next live deadlines: ICTS 15 Dec 2026, JNCASR SRFP 15 Jan 2027.
+## Entry 18 — 9 Dec 2026 — STOP CONDITION MET — daily research phase over
+
+### What happened
+- **First cold mails SENT today, 9 Dec 2026** (all from the college email, CV v3 attached, verified in Sent):
+  - **Danish Pruthi** (IISc, CDS / NLP Lab) — 11:04 IST. Draft 001.
+  - **Tulika Saha** (IIIT Bangalore, DSAI) — 11:45 IST. Draft 003.
+  - **Sparsh Mittal** (IIT Roorkee, CANDLE Lab) — 11:46 IST. Draft 004.
+- **Hrishikesh Terdalkar form SUBMITTED 9 Dec 2026** (~11:37 IST) — Saṁbhāṣaṇa group application form, CV v3 PDF attached.
+- All four are rows marked "research phase" in `Professor_Outreach_Tracker.csv` with a status now showing an email/form sent.
+
+### Stop condition (directive #34)
+- The tracker's stop condition fired: **the research phase is over. No further daily research was done in this run, and none is needed.** This job (`daily-professor-research`) can be switched off.
+- The first-pass institution rotation was already complete (Entry 17, 8 Dec 2026); the re-check cycle for 2027 calls is therefore also stood down with the job — the programme watchlist below stays filed in the tracker for any future round.
+
+### Standing state carried forward (no action in this run)
+- **Follow-ups:** if Pruthi / Saha / Mittal are silent by **23 Dec 2026**, prepare one short follow-up per professor for Yan's approval in the cold-email side chat only — no auto-send. If Saha replies, study TrustMod-SM with Yan before any in-depth response (paper-study-after-reply rule).
+- **Programme watchlist (unchanged):** SPARK, SURE, SRIP and IISER 2027 calls expected Feb–Mar 2027; ICTS-TIFR S. N. Bhatt Fellowship deadline **15 Dec 2026**; JNCASR SRFP deadline **15 Jan 2027** (Yan's Class X 92.4% / Class XII 81.4% clear its 65% bar — verified 8 Dec).
+- **Remaining shortlist professors** (Anirban Chakraborty, Venkatesh Babu, Srinath Srinivasa, Sowmya Kamath, Khapra, Dandapat, Desarkar, Jyothi, Ramakrishnan, Chakraborty/Bedathur, Oswald, Santhanavijayan, Anil, Patro, Ghosh, Roy, Srivastava and others) stay filed with their papers and emails for any future outreach round Yan approves.
