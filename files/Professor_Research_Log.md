@@ -338,3 +338,16 @@ Rotation of first-pass institutions is now complete (IISc, IIITB, NITK, IITM, II
 - **Follow-ups:** if Pruthi / Saha / Mittal are silent by **23 Dec 2026**, prepare one short follow-up per professor for Yan's approval in the cold-email side chat only — no auto-send. If Saha replies, study TrustMod-SM with Yan before any in-depth response (paper-study-after-reply rule).
 - **Programme watchlist (unchanged):** SPARK, SURE, SRIP and IISER 2027 calls expected Feb–Mar 2027; ICTS-TIFR S. N. Bhatt Fellowship deadline **15 Dec 2026**; JNCASR SRFP deadline **15 Jan 2027** (Yan's Class X 92.4% / Class XII 81.4% clear its 65% bar — verified 8 Dec).
 - **Remaining shortlist professors** (Anirban Chakraborty, Venkatesh Babu, Srinath Srinivasa, Sowmya Kamath, Khapra, Dandapat, Desarkar, Jyothi, Ramakrishnan, Chakraborty/Bedathur, Oswald, Santhanavijayan, Anil, Patro, Ghosh, Roy, Srivastava and others) stay filed with their papers and emails for any future outreach round Yan approves.
+
+## Entry 19 — 10 Dec 2026 — Re-check: IIT Roorkee SPARK 2027 (no announcement yet)
+
+### What was checked
+- **SPARK 2027 (official, spark.iitr.ac.in): NO 2027 call announced.** The official page still shows the standing programme description only — ₹3,000/week, 2+ semesters completed, CGPA ≥ 8.5 for other institutes, 250-word research statement, 1–2 page resume, five faculty preferences, NOC on joining — with **no 2027 dates, no open/closed status and no application link state**. The fetched copy is a crawl from 28 Oct 2026, so it is not a same-day live read; corroborating secondary sources checked within the last 2 days (entri.app, talentd.in, aspirova.org, apjraise.org — the last updated ~30 Nov 2026) all agree the next round is expected **Feb–Mar 2027** and still show the 2026 cycle (deadline 8 Mar 2026) as the last one. One source (apjraise.org, 30 Nov 2026) noted the SPARK site showed an expired security certificate at that check — worth a live re-check when the Feb–Mar window approaches. Tracker row unchanged: still "ELIGIBLE — not open yet, expect Feb–Mar 2027". No fee — stipend-paying, passes directive #36.
+- **Live deadlines unchanged:** ICTS-TIFR Bhatt Fellowship closes **15 Dec 2026** (5 days away; messaged to Yan 7 Dec); JNCASR SRFP closes **15 Jan 2027** (messaged 8 Dec). No new announcement on either today — no re-message.
+- **Cold-mail watch:** Pruthi / Saha / Mittal / Kamath / Dandapat / Nayak mails all sent 9 Dec 2026; follow-up prep date is **23 Dec 2026** in the cold-email side chat only. No replies checked in this run — replies are watched by the evening mail check, not this job.
+
+### Message decision
+No message to Yan today: no newly announced window for a programme he is eligible for (SPARK 2027 not announced — expected Feb–Mar 2027), no professor/lab in his exact area with a newly published intern invitation, and no change to the two live deadlines already messaged.
+
+### Rotation ahead
+Re-check cycle continues: SURE (expect Feb–Mar), SRIP (Mar–Apr), IISER Pune (Feb), IISER Bhopal (Mar), IIT Delhi SRFP (Mar), IIT Madras SFP (Feb), IISER Mohali/Tirupati/TVM new Data Science/CS/NLP hires, VSRP suspension status, IISER Kolkata Summer Research Programme return. Next live deadlines: ICTS 15 Dec 2026, JNCASR SRFP 15 Jan 2027.
