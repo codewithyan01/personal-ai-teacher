@@ -19,7 +19,7 @@ var PROGRESS = {
 
   /* When this page was last synced with Yan's real lesson state,
      and from where that state was read. */
-  lastSynced: "10 December 2026",
+  lastSynced: "11 December 2026",
   syncSource: "Learning Progress Log and WhatsApp lesson thread",
 
   /* ---------- Papers track ---------- */
@@ -113,7 +113,7 @@ var PROGRESS = {
        Set to null when nothing is open. */
     openCheck: {
       title: "Generator-upgrade teaching pass — guard + Qwen swap lines",
-      question: "Three checks from the 9 December 2026 evening lesson: (1) did the repetition guard make the model smarter, or just remove an accident? (2) what fixed the looping — the guard or the Qwen swap (Qwen's unaided repeated-trigram 0.025 vs distilgpt2's 0.63)? (3) why did Q1 stop at 32 tokens with a 150-token budget?",
+      question: "Three checks from the 9 December 2026 evening lesson, re-asked one notch simpler on 10 December 2026 (still awaiting answers): (1) did the repetition guard make the model smarter, or just remove an accident? (2) what fixed the looping — the guard or the Qwen swap (Qwen's unaided repeated-trigram 0.025 vs distilgpt2's 0.63)? (3) why did Q1 stop at 32 tokens with a 150-token budget?",
       whenClosed: "One correct round on all three closes the teaching pass — then the paper/DSA rotation resumes."
     }
   },
@@ -140,7 +140,7 @@ var PROGRESS = {
       },
       {
         name: "Phase 4 — Write-up", dates: "28–31 Dec", status: "current",
-        note: "Final README published with the repo 9 December 2026 — repo live, public and pinned; profile README Mission 003; LinkedIn project + skills; CV v3 updated. Code understanding pass COMPLETE 9 December 2026 — Yan can explain all five scripts end to end. Teaching pass over the new generator lines (repetition guard + Qwen swap + study_helper.py) open — 3 checks asked 9 December 2026, awaiting answers; one correct round closes it."
+        note: "Final README published with the repo 9 December 2026 — repo live, public and pinned; profile README Mission 003; LinkedIn project + skills; CV v3 updated. Code understanding pass COMPLETE 9 December 2026 — Yan can explain all five scripts end to end. Teaching pass over the new generator lines (repetition guard + Qwen swap + study_helper.py) open — 3 checks asked 9 December 2026 and re-asked 10 December 2026, awaiting answers; one correct round closes it."
       }
     ]
   },
