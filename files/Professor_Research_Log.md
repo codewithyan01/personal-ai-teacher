@@ -365,3 +365,16 @@ No message to Yan today: no newly announced window for a programme he is eligibl
 
 ### Rotation ahead
 Re-check cycle continues: SRIP (expect Mar–Apr), IISER Pune (Feb), IISER Bhopal (Mar), IIT Delhi SRFP (Mar), IIT Madras SFP (Feb), IISER Mohali/Tirupati/TVM new Data Science/CS/NLP hires, VSRP suspension status, IISER Kolkata Summer Research Programme return. Next live deadlines: ICTS 15 Dec 2026, JNCASR SRFP 15 Jan 2027.
+
+## Entry 21 — 12 Dec 2026 — Re-check: IIIT Bangalore SRIP 2027 (no announcement yet)
+
+### What was checked
+- **SRIP 2027 (IIIT Bangalore, official iiitb.ac.in/summer-internship): NO 2027 call announced.** Live read of the official page today (12 Dec 2026, page crawled same day) still shows only the **SRIP 2025** call — 8 weeks between 15 May–31 Jul 2025, hybrid (mandatory 4 weeks on campus), ~30 positions, last date was 30 Apr 2025. No 2026 or 2027 edition is posted. Eligibility on the standing page is unchanged: students who have completed (or are completing) 2nd year BE/BTech/Integrated MTech, open to other institutions — Yan qualifies. Hostel food+accommodation ₹5,000 adjusted against stipend; no application fee — passes directive #36. A corroborating search today found only aggregator recaps of the 2025 cycle (30 April deadline) and seasonal-window listings (Feb–Apr) — no 2027 announcement. Tracker row unchanged: still "2027 call not yet announced", expect Mar–Apr 2027, deadline late Apr.
+- **Live deadlines unchanged:** ICTS-TIFR Bhatt Fellowship closes **15 Dec 2026, 5:00 PM IST** (3 days away; Yan said yes 10 Dec, pack prepared, referees pending/at risk per tracker note — handled outside this job); JNCASR SRFP closes **15 Jan 2027**. No new announcement on either today — no re-message.
+- **Cold-mail watch:** follow-up prep date remains **23 Dec 2026** in the cold-email side chat only. No replies checked in this run.
+
+### Message decision
+No message to Yan today: no newly announced window for a programme he is eligible for (SRIP 2027 not announced — expected Mar–Apr 2027), no professor/lab in his exact area with a newly published intern invitation, and no change to the two live deadlines already messaged.
+
+### Rotation ahead
+Re-check cycle continues: IISER Pune (Feb), IISER Bhopal (Mar), IIT Delhi SRFP (Mar), IIT Madras SFP (Feb), IISER Mohali/Tirupati/TVM new Data Science/CS/NLP hires, VSRP suspension status, IISER Kolkata Summer Research Programme return. Next live deadlines: ICTS 15 Dec 2026, JNCASR SRFP 15 Jan 2027.
