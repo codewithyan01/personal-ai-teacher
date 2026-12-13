@@ -378,3 +378,16 @@ No message to Yan today: no newly announced window for a programme he is eligibl
 
 ### Rotation ahead
 Re-check cycle continues: IISER Pune (Feb), IISER Bhopal (Mar), IIT Delhi SRFP (Mar), IIT Madras SFP (Feb), IISER Mohali/Tirupati/TVM new Data Science/CS/NLP hires, VSRP suspension status, IISER Kolkata Summer Research Programme return. Next live deadlines: ICTS 15 Dec 2026, JNCASR SRFP 15 Jan 2027.
+
+## Entry 22 — 13 Dec 2026 — Re-check: IISER Pune Summer Student Programme 2027 (no announcement yet)
+
+### What was checked
+- **IISER Pune Summer Student Programme 2027 (official, iiserpune.ac.in/SummerStudentProgrammes): NO 2027 call announced.** Live read of the official page today (13 Dec 2026, page crawled same day) shows only the standing programme description — research-oriented students from other institutions, projects across Biology, Chemistry, Data Science, Earth and Climate Science, Mathematics, Humanities, Physics and Earth Sciences; form meant for non-IISER Pune students and not for IASc/JNCASR fellows placed at IISER Pune — with **no 2027 dates, no application window and no project list for a new cycle**. Corroborating roundups checked today agree: masaischool.com (last updated 3 Dec 2026, crawled today) lists IISER Pune SSP 2027 as "Not announced", with the 2026 project listings having closed 20 Feb 2026 and the 2026 announcement since taken down; psigenei.com (checked 14 Nov 2026) likewise lists only the 2026 cycle (applications 2–20 Feb 2026, 4–8 weeks, 15 May–21 Jul 2026) and expects the 2027 call around Feb 2027. Eligibility on the standing terms is unchanged: 2nd/3rd/4th-year BSc/BTech/BE (or 1st-year MSc/MTech), min 60% overall — Yan qualifies; apply to at most 2 listed projects only, unlisted faculty must not be contacted. No stipend; free hostel room; mess ~₹6,000/month paid by the student; no application fee — passes directive #36 (mess is a living cost, logged transparently). Tracker row unchanged: still "2027 call not yet announced", expect Feb 2027, deadline ~20 Feb.
+- **Live deadlines unchanged:** ICTS-TIFR Bhatt Fellowship closes **15 Dec 2026, 5:00 PM IST** (2 days away; Yan said yes 10 Dec, pack prepared, referees pending/at risk per tracker note — handled outside this job); JNCASR SRFP closes **15 Jan 2027**. No new announcement on either today — no re-message.
+- **Cold-mail watch:** follow-up prep date remains **23 Dec 2026** in the cold-email side chat only. No replies checked in this run.
+
+### Message decision
+No message to Yan today: no newly announced window for a programme he is eligible for (IISER Pune SSP 2027 not announced — expected Feb 2027), no professor/lab in his exact area with a newly published intern invitation, and no change to the two live deadlines already messaged.
+
+### Rotation ahead
+Re-check cycle continues: IISER Bhopal (Mar), IIT Delhi SRFP (Mar), IIT Madras SFP (Feb), IISER Mohali/Tirupati/TVM new Data Science/CS/NLP hires, VSRP suspension status, IISER Kolkata Summer Research Programme return. Next live deadlines: ICTS 15 Dec 2026, JNCASR SRFP 15 Jan 2027.
