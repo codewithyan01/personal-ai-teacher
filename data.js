@@ -19,8 +19,8 @@ var PROGRESS = {
 
   /* When this page was last synced with Yan's real lesson state,
      and from where that state was read. */
-  lastSynced: "15 December 2026",
-  syncSource: "Learning Progress Log and WhatsApp lesson thread",
+  lastSynced: "16 December 2026",
+  syncSource: "Learning Progress Log and the AI STUDY / WhatsApp lesson threads",
 
   /* ---------- Papers track ---------- */
   papers: [
@@ -41,6 +41,12 @@ var PROGRESS = {
       title: "RAG — Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
       status: "closed",
       note: "Complete — all four concepts closed with checks passed on 4 December 2026 (the closed-book problem, DPR + BART architecture, marginalisation training, results and the two failure buckets — the artefact's failure taxonomy). Recorded on GitHub and the CV with Yan's approval."
+    },
+    {
+      n: 4,
+      title: "LoRA — Low-Rank Adaptation of Large Language Models",
+      status: "current",
+      note: "Started 15 December 2026 (Hu et al., 2021) — Concept 1 taught: full fine-tuning trains every weight, while LoRA freezes the pretrained weights W and trains only a low-rank update ΔW = B×A (W 4096×4096 = 16.7M numbers vs an r=8 adapter of 65,536). The paper track continues in parallel with the fine-tuning block Yan chose the same evening. Three Concept 1 checks awaiting answers."
     }
   ],
 
@@ -112,9 +118,9 @@ var PROGRESS = {
     /* The single open check, shown in the "waiting on you" card.
        Set to null when nothing is open. */
     openCheck: {
-      title: "Generator-upgrade teaching pass — guard + Qwen swap lines",
-      question: "Three checks from the 9 December 2026 evening lesson, re-asked one notch simpler on 10 December 2026, in forced-choice form on 11 December 2026, in smaller steps with options shuffled on 12 December 2026, in smallest word-pick form on 13 December 2026, and in pick-plus-because form on 14 December 2026 (still awaiting answers — no reply by the 14 December 8 PM final check): (1) did the repetition guard make the model smarter, or just remove an accident? (2) what fixed the looping — the guard or the Qwen swap (Qwen's unaided repeated-trigram 0.025 vs distilgpt2's 0.63)? (3) why did Q1 stop at 32 tokens with a 150-token budget?",
-      whenClosed: "One correct round on all three closes the teaching pass — then the paper/DSA rotation resumes."
+      title: "LoRA paper, Concept 1 — checks from 15 December 2026",
+      question: "The generator-upgrade teaching pass closed on 15 December 2026 (guard removed the looping accident, true grounded score 0; the Qwen swap fixed looping, 0.025 vs 0.63 unguarded; Q1 stopped at 32 of 150 tokens on its end-of-turn token). Now open, from the LoRA paper's Concept 1: (1) arithmetic, number itself — W is 1024×1024: full fine-tuning trains how many numbers, and with LoRA rank r=4, A and B together train how many? (2) if the change a task truly needs is not low-rank, what happens when r stays small? (3) applied to his Qwen RAG tool — what stays frozen, what trains, and how is the fine-tuning undone completely?",
+      whenClosed: "Correct answers close Concept 1; the fine-tuning block (with PyTorch Lesson 2 woven in) starts at the 16 December evening lesson, paper track in parallel."
     }
   },
 
@@ -139,8 +145,8 @@ var PROGRESS = {
         note: "Done 7 December 2026. Retrieval: Hit@1 19/30 (63%), Hit@5 25/30 (83%); the five misses (Q5, Q10, Q21, Q24, Q27) are definition/comparison questions whose vocabulary spreads across neighbouring chunks. Generation (distilgpt2): RAG fully grounded 0/30, partly 3/30, failed 27/30; baseline 0/30 — the bottleneck is the generator (greedy repetition loops), not the retriever. The generator upgrade was pulled forward from January at Yan's word and completed 9 December 2026: the repetition-guard experiment killed the loops in all 60 answers but groundedness fell 3/30 to 0/30; the Qwen2.5-0.5B-Instruct swap fixed it — grounded answers 3/30 to 17/30, with the first fully-grounded answers (Q1, Q22); the guard on Qwen is mildly harmful (fully grounded 2 to 0); an abstention instruction was ignored 0/5 at 0.5B. Working build (study_helper.py, 150-token budget) verified the same day."
       },
       {
-        name: "Phase 4 — Write-up", dates: "28–31 Dec", status: "current",
-        note: "Final README published with the repo 9 December 2026 — repo live, public and pinned; profile README Mission 003; LinkedIn project + skills; CV v3 updated. Code understanding pass COMPLETE 9 December 2026 — Yan can explain all five scripts end to end. Teaching pass over the new generator lines (repetition guard + Qwen swap + study_helper.py) open — 3 checks asked 9 December 2026, re-asked 10 December 2026, in forced-choice form 11 December 2026, in smaller steps 12 December 2026, in smallest word-pick form 13 December 2026, and in pick-plus-because form 14 December 2026, awaiting answers (no reply by the 14 December 8 PM final check); one correct round closes it."
+        name: "Phase 4 — Write-up", dates: "28–31 Dec", status: "done",
+        note: "Done. Final README published with the repo 9 December 2026 — repo live, public and pinned; profile README Mission 003; LinkedIn project + skills; CV v3 updated. Code understanding pass complete 9 December 2026 — Yan can explain all five scripts end to end. Teaching pass over the new generator lines (repetition guard + Qwen swap + study_helper.py) COMPLETE 15 December 2026 — all three checks closed in AI STUDY (guard removed the looping accident and the true grounded score 0 showed; the swap to Qwen fixed looping, 0.025 vs 0.63 unguarded; Q1 stopped at 32 of 150 tokens on its end-of-turn token), plus his own follow-up: guard on Qwen drops fully grounded answers 2 to 0 because the penalty taxes passage words. Next block chosen the same evening: fine-tuning (LoRA) with PyTorch Lesson 2 woven in, starting 16 December; LoRA paper started in parallel."
       }
     ]
   },
@@ -155,6 +161,10 @@ var PROGRESS = {
 
   /* ---------- Milestones ---------- */
   milestones: [
+    {
+      date: "15 Dec 2026",
+      text: "Generator-upgrade teaching pass complete — all three checks closed (guard removed the looping accident, true grounded score 0; Qwen swap fixed looping; end-of-turn token). Yan chose the fine-tuning block next (LoRA, PyTorch Lesson 2 woven in, before/after evaluation) over RAG failure analysis and RAG v2, kept the paper track open in parallel, and started the LoRA paper the same night — Concept 1 taught, checks open."
+    },
     {
       date: "9 Dec 2026",
       text: "RAG artefact published — repo live and pinned; profile README Mission 003; LinkedIn project + skills; CV v3 updated (RAG project entry + PyTorch / Hugging Face / Sentence-Transformers skills line, ahead of the January plan). First cold mails went out the same day — the directive #34 gate is met."
@@ -261,7 +271,7 @@ var LIBRARY = [
   {
     title: "Professor Research Log",
     cat: "Logs",
-    desc: "Daily research on professors who publicly invite interns. Research phase complete 9 December 2026 — first cold mails sent (Pruthi, Saha, Mittal; Terdalkar form submitted); follow-ups due 23 December 2026 if silent.",
+    desc: "Daily research on professors who publicly invite interns. First cold mails sent 9 December 2026 (Pruthi, Saha, Mittal, Kamath, Dandapat, Nayak; Terdalkar form submitted); follow-ups due 23 December 2026 if silent. ICTS Bhatt Fellowship dropped 14 December 2026 — no referee-requiring programmes for now.",
     file: "files/Professor_Research_Log.md",
     view: "view/professor-research-log.html"
   },
@@ -289,7 +299,7 @@ var LIBRARY = [
   {
     title: "Learning Journal — Research Papers",
     cat: "Journals",
-    desc: "Papers 1\u20133 complete (\u201CAttention Is All You Need\u201D; GPT-3; RAG).",
+    desc: "Papers 1\u20133 complete (\u201CAttention Is All You Need\u201D; GPT-3; RAG); Paper 4, LoRA, started 15 December 2026.",
     file: "files/journal-research-papers.md",
     view: "view/journal-research-papers.html"
   }
