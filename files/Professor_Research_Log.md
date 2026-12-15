@@ -404,3 +404,16 @@ No message to Yan today: no newly announced window for a programme he is eligibl
 
 ### Rotation ahead
 Re-check cycle continues: IIT Delhi SRFP (Mar), IIT Madras SFP (Feb), IISER Mohali/Tirupati/TVM new Data Science/CS/NLP hires, VSRP suspension status, IISER Kolkata Summer Research Programme return. Next live deadlines: ICTS 15 Dec 2026, JNCASR SRFP 15 Jan 2027.
+
+## Entry 24 — 15 Dec 2026 — Re-check: IIT Delhi Summer Research Fellowship Programme 2027 (no announcement yet)
+
+### What was checked
+- **IIT Delhi SRFP 2027 (official, srfp.iitd.ac.in): NO 2027 call announced.** The official guidelines document fetched today (15 Dec 2026, crawled same day) is still headed "Summer Research Fellowship Programme 2026" — no 2027 notice, dates, or application window. Corroborating roundups checked today agree: masaischool.com (last updated 3 Dec 2026, crawled within the last hour) lists IIT Delhi SRF 2027 as "Not announced" (2026 portal 16 Mar–3 Apr 2026, fellowship 13 May–13 Jul 2026, 8 weeks, ₹2,000/week, hostel boarding/lodging and sleeper-class travel covered); apjraise.org (checked 30 Nov 2026) likewise gives only the 2026 dates and expects the 2027 notice around Mar 2027. Eligibility on the standing terms is unchanged: external engineering UG students who have completed at least 2 years AND rank in the top ten of their programme/branch (rank certificate is a required upload, alongside NOC and marksheet/gradesheet) — Yan will have completed 2 years by then, but his class rank is still unverified and must be confirmed with the college office before this counts as an eligible route. No registration fee — stipend-paying, passes directive #36. Tracker row unchanged: still "2027 call not yet announced", expect Mar 2027, deadline early Apr.
+- **Live deadlines — superseded by Yan's 14 Dec rule:** ICTS-TIFR Bhatt Fellowship closes today, **15 Dec 2026, 5:00 PM IST**, but Yan DROPPED it on 14 Dec 2026 (referees unavailable) and set a standing rule to avoid referee-requiring internships/programmes for now; JNCASR SRFP (closes 15 Jan 2027) is held under the same rule. Neither is to be nudged or re-messaged; packs stay saved for reuse if Yan lifts the rule.
+- **Cold-mail watch:** follow-up prep date remains **23 Dec 2026** in the cold-email side chat only. No replies checked in this run.
+
+### Message decision
+No message to Yan today: no newly announced window for a programme he is eligible for (IIT Delhi SRFP 2027 not announced — expected Mar 2027, and its top-10-in-branch rule still needs his class rank verified), no professor/lab in his exact area with a newly published intern invitation, and the ICTS/JNCASR deadlines are closed/held under Yan's own 14 Dec no-referees rule.
+
+### Rotation ahead
+Re-check cycle continues: IIT Madras SFP (Feb), IISER Mohali/Tirupati/TVM new Data Science/CS/NLP hires, VSRP suspension status, IISER Kolkata Summer Research Programme return, then the Feb–Mar 2027 window re-checks (SPARK, SURE, SRIP, IISER Pune/Bhopal, IIT Delhi SRFP).
