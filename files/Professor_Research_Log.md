@@ -446,3 +446,18 @@ No message to Yan today: no newly announced window for a programme he is eligibl
 
 ### Rotation ahead
 Re-check cycle continues: IISER Tirupati/TVM new Data Science/CS/NLP hires, VSRP suspension status, IISER Kolkata Summer Research Programme return, then the Feb–Mar 2027 window re-checks (SPARK, SURE, SRIP, IISER Pune/Bhopal/Mohali, IIT Delhi SRFP, IIT Madras SFP).
+
+## Entry 27 — 17 Dec 2026 — Re-check: IISER Kolkata Summer Research Programme return + ISKool 2027 (no announcement yet)
+
+### What was checked
+- **ISKool 2027 (official, iiserkol.ac.in/~iskool/index.html): NO 2027 call announced.** Live read today (17 Dec 2026, page crawled same day) still carries only the standing programme description framed as "Starting from Summer 2026" — multiple specialised schools, 4–6 weeks in June–July, 25–35 participants per school, including a Computational and Data Sciences school (machine learning for scientific applications, HPC, scientific programming). **No 2027 dates, application window, deadline, or per-school call is published.** Eligibility on the standing terms is unchanged and Yan qualifies: open to students pursuing B.Sc./B.S./B.Tech. or equivalent; selection on academic background/performance and statement of purpose, recommendation letters **optional** — so Yan's 14 Dec no-referees rule is not a barrier here. **Fee/support still not stated anywhere on the official page** — neither a fee nor a fellowship; this must be verified in the 2027 call before applying (directive #36: log/report only if fee ≤₹3,000 at an esteemed institution — IISER Kolkata passes the institution test, fee unknown). Tracker row unchanged: still "2027 call not yet announced", expect early 2027.
+- **IISER Kolkata Summer Research Programme (60-day placement): no 2027 return announced.** Corroborating guides checked today agree: iiserconnect.com (updated ~20 Nov 2026, crawled 2 days ago) states the portal's front page says the programme **will not be conducted in Summer 2026**, still shows the 2025 cycle's dates (applications Feb–Apr 2025), and names no 2027 call; masaischool.com roundup (updated 2 days ago, organiser pages read 1 Dec 2026) likewise lists ISKool/SRP 2027 as not announced and advises checking again in January. The portal reports online applications closed. Tracker row unchanged: still "Not held in Summer 2026; 2027 call not yet announced", watch Feb–Apr 2027.
+- **No exact-area intern invitation found:** nothing new from the logged CDS faculty (Ghosh — NLP/IR/LLMs/RAG; Roy — IR/RAG); no new professors added for outreach (research phase closed).
+- **Live deadlines — superseded by Yan's 14 Dec rule:** ICTS-TIFR Bhatt Fellowship closed 15 Dec 2026 and was dropped by Yan on 14 Dec (referees unavailable); JNCASR SRFP (closes 15 Jan 2027) is held under the same no-referees rule. Neither is to be nudged or re-messaged.
+- **Cold-mail watch:** follow-ups are handled separately in the cold-email side chat only. No replies checked in this run.
+
+### Message decision
+No message to Yan today: no newly announced window for a programme he is eligible for (ISKool 2027 and the IISER Kolkata Summer Research Programme return are both unannounced — re-check in January/Feb–Apr 2027), no professor/lab in his exact area with a newly published intern invitation, and the ICTS/JNCASR deadlines are closed/held under Yan's own 14 Dec no-referees rule.
+
+### Rotation ahead
+Re-check cycle continues: IISER Tirupati/TVM new Data Science/CS/NLP hires, VSRP suspension status, then the Jan–Apr 2027 window re-checks (ISKool, SPARK, SURE, SRIP, IISER Pune/Bhopal/Mohali/Kolkata, IIT Delhi SRFP, IIT Madras SFP).
