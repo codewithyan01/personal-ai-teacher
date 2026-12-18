@@ -19,7 +19,7 @@ var PROGRESS = {
 
   /* When this page was last synced with Yan's real lesson state,
      and from where that state was read. */
-  lastSynced: "18 December 2026",
+  lastSynced: "19 December 2026",
   syncSource: "Learning Progress Log and the AI STUDY / WhatsApp lesson threads",
 
   /* ---------- Papers track ---------- */
@@ -46,7 +46,7 @@ var PROGRESS = {
       n: 4,
       title: "LoRA — Low-Rank Adaptation of Large Language Models",
       status: "current",
-      note: "Started 15 December 2026 (Hu et al., 2021) — Concept 1 taught: full fine-tuning trains every weight, while LoRA freezes the pretrained weights W and trains only a low-rank update ΔW = B×A (W 4096×4096 = 16.7M numbers vs an r=8 adapter of 65,536). The paper track continues in parallel with the fine-tuning block Yan chose the same evening. Three Concept 1 checks awaiting answers — re-asked at the 16 and 17 December evening lessons (recap, no new topic); no reply by the 8 PM final check on 17 December, so the same three wait at the 18 December lesson."
+      note: "Started 15 December 2026 (Hu et al., 2021) — Concept 1 taught: full fine-tuning trains every weight, while LoRA freezes the pretrained weights W and trains only a low-rank update ΔW = B×A (W 4096×4096 = 16.7M numbers vs an r=8 adapter of 65,536). The paper track continues in parallel with the fine-tuning block Yan chose the same evening. Three Concept 1 checks awaiting answers — re-asked at the 16, 17 and 18 December evening lessons (recap, no new topic, one notch smaller on 18 December); no reply by the 8 PM final check on 18 December, so the same three wait at the 19 December lesson."
     }
   ],
 
@@ -120,7 +120,7 @@ var PROGRESS = {
     openCheck: {
       title: "LoRA paper, Concept 1 — checks from 15 December 2026",
       question: "The generator-upgrade teaching pass closed on 15 December 2026 (guard removed the looping accident, true grounded score 0; the Qwen swap fixed looping, 0.025 vs 0.63 unguarded; Q1 stopped at 32 of 150 tokens on its end-of-turn token). Now open, from the LoRA paper's Concept 1: (1) arithmetic, number itself — W is 1024×1024: full fine-tuning trains how many numbers, and with LoRA rank r=4, A and B together train how many? (2) if the change a task truly needs is not low-rank, what happens when r stays small? (3) applied to his Qwen RAG tool — what stays frozen, what trains, and how is the fine-tuning undone completely?",
-      whenClosed: "Correct answers close Concept 1 and open the fine-tuning block proper (PyTorch Lesson 2 woven in), paper track in parallel. Re-asked 16 and 17 December with no reply by 8 PM either evening; the same three checks wait at the 18 December evening lesson — no pile-up."
+      whenClosed: "Correct answers close Concept 1 and open the fine-tuning block proper (PyTorch Lesson 2 woven in), paper track in parallel. Re-asked 16, 17 and 18 December with no reply by 8 PM on any of those evenings; the same three checks wait at the 19 December evening lesson — no pile-up."
     }
   },
 
@@ -271,7 +271,7 @@ var LIBRARY = [
   {
     title: "Professor Research Log",
     cat: "Logs",
-    desc: "Daily research on professors who publicly invite interns. First cold mails sent 9 December 2026 (Pruthi, Saha, Mittal, Kamath, Dandapat, Nayak; Terdalkar form submitted); follow-ups due 23 December 2026 if silent. ICTS Bhatt Fellowship dropped 14 December 2026 — no referee-requiring programmes for now. 16 December re-checks: no 2027 call yet for the IIT Madras Summer Fellowship (expected Feb 2027; 3rd-year rule makes it a Summer 2028 target) or the IISER Mohali Summer Research Program (expected Feb–Apr 2027). 17 December re-check: no 2027 call yet for ISKool or the IISER Kolkata Summer Research Programme return.",
+    desc: "Daily research on professors who publicly invite interns. First cold mails sent 9 December 2026 (Pruthi, Saha, Mittal, Kamath, Dandapat, Nayak; Terdalkar form submitted); follow-ups due 23 December 2026 if silent. ICTS Bhatt Fellowship dropped 14 December 2026 — no referee-requiring programmes for now. 16 December re-checks: no 2027 call yet for the IIT Madras Summer Fellowship (expected Feb 2027; 3rd-year rule makes it a Summer 2028 target) or the IISER Mohali Summer Research Program (expected Feb–Apr 2027). 17 December re-check: no 2027 call yet for ISKool or the IISER Kolkata Summer Research Programme return. 18 December re-check: TIFR-Mumbai VSRP still suspended until further notice, no 2027 call.",
     file: "files/Professor_Research_Log.md",
     view: "view/professor-research-log.html"
   },
