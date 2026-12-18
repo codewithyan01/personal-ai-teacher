@@ -461,3 +461,17 @@ No message to Yan today: no newly announced window for a programme he is eligibl
 
 ### Rotation ahead
 Re-check cycle continues: IISER Tirupati/TVM new Data Science/CS/NLP hires, VSRP suspension status, then the Jan–Apr 2027 window re-checks (ISKool, SPARK, SURE, SRIP, IISER Pune/Bhopal/Mohali/Kolkata, IIT Delhi SRFP, IIT Madras SFP).
+
+## Entry 28 — 18 Dec 2026 — Re-check: TIFR-Mumbai VSRP suspension status (still suspended)
+
+### What was checked
+- **TIFR-Mumbai Visiting Student's Research Program (VSRP) (official, tifr.res.in/academics/summer_program.php): STILL SUSPENDED.** Live read today (18 Dec 2026, page crawled same day) carries the unchanged notice: "The Visiting Student's Research Program (VSRP) in the TIFR-Mumbai campus is suspended until further notice." No 2027 call, dates, deadline, or application link is published for the Mumbai campus, and no lifting of the suspension is announced. Corroborating roundups checked today agree: beincareer.com (updated 11 days ago, crawled 1 day ago) and iiserconnect.com (crawled 3 days ago) both state Mumbai VSRP remains suspended; a stale aggregator expectation of Jan–Mar 2027 applications is contradicted by the official page and was disregarded. Tracker row unchanged: still "NOT OPEN - suspended", re-check in early 2027. No fee question arises while suspended (directive #36).
+- **No exact-area intern invitation found** in this check; no new professors added for outreach (research phase closed).
+- **Live deadlines — superseded by Yan's 14 Dec rule:** ICTS-TIFR Bhatt Fellowship closed 15 Dec 2026 and was dropped by Yan on 14 Dec (referees unavailable); JNCASR SRFP (closes 15 Jan 2027) is held under the same no-referees rule. Neither is to be nudged or re-messaged.
+- **Cold-mail watch:** follow-ups are handled separately in the cold-email side chat only. No replies checked in this run.
+
+### Message decision
+No message to Yan today: no newly announced window for a programme he is eligible for (TIFR-Mumbai VSRP remains suspended with no 2027 call), no professor/lab in his exact area with a newly published intern invitation, and the ICTS/JNCASR deadlines are closed/held under Yan's own 14 Dec no-referees rule.
+
+### Rotation ahead
+Re-check cycle continues: IISER Tirupati/TVM new Data Science/CS/NLP hires, then the Jan–Apr 2027 window re-checks (ISKool, SPARK, SURE, SRIP, IISER Pune/Bhopal/Mohali/Kolkata, IIT Delhi SRFP, IIT Madras SFP, TIFR VSRP suspension).
