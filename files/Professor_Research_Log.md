@@ -475,3 +475,17 @@ No message to Yan today: no newly announced window for a programme he is eligibl
 
 ### Rotation ahead
 Re-check cycle continues: IISER Tirupati/TVM new Data Science/CS/NLP hires, then the Jan–Apr 2027 window re-checks (ISKool, SPARK, SURE, SRIP, IISER Pune/Bhopal/Mohali/Kolkata, IIT Delhi SRFP, IIT Madras SFP, TIFR VSRP suspension).
+
+## Entry 29 — 19 Dec 2026 — Re-check: IISER Tirupati new CS/NLP hires + summer programme (no announcement yet)
+
+### What was checked
+- **IISER Tirupati CS/NLP faculty hires: no new named appointees found.** Searches today (19 Dec 2026) still return only the already-logged closed recruitment calls — Advt. 08/2025, Advt. 22/2026 (regular faculty, closed 28 May 2026) and Advt. 27/2026 (contract Assistant Professor Grade II in Computer Science / Economics & Statistics, closed 30 Apr 2026), whose CS priority areas included NLP and Generative AI. No source checked today names appointees from those calls, and no exact-area (GenAI/NLP/LLM) professor with a public intern invitation was found. No new professors added for outreach (research phase closed).
+- **IISER Tirupati summer programme: no 2027 call announced.** A roundup updated today (19 Dec 2026, masaischool.com) states no IISER has published a 2027 summer internship notice as of 19 Dec 2026; nothing in today's searches shows a Tirupati-specific 2027 summer call, dates, eligibility, or application link on the official site. The secondary "faculty-led, no central form" description of Tirupati internships remains unconfirmed as a formal route, as logged 5 Dec 2026. Tracker row unchanged: still "No 2027 call; no central programme page found", re-check in early 2027.
+- **Live deadlines — superseded by Yan's 14 Dec rule:** ICTS-TIFR Bhatt Fellowship closed 15 Dec 2026 and was dropped by Yan on 14 Dec (referees unavailable); JNCASR SRFP (closes 15 Jan 2027) is held under the same no-referees rule. Neither is to be nudged or re-messaged.
+- **Cold-mail watch:** follow-ups are handled separately in the cold-email side chat only. No replies checked in this run.
+
+### Message decision
+No message to Yan today: no newly announced window for a programme he is eligible for (IISER Tirupati has no 2027 summer call and no named new CS/NLP hires), no professor/lab in his exact area with a newly published intern invitation, and the ICTS/JNCASR deadlines are closed/held under Yan's own 14 Dec no-referees rule.
+
+### Rotation ahead
+Re-check cycle continues: IISER TVM new Data Science/CS/NLP hires, then the Jan–Apr 2027 window re-checks (ISKool, SPARK, SURE, SRIP, IISER Pune/Bhopal/Mohali/Kolkata, IIT Delhi SRFP, IIT Madras SFP, TIFR VSRP suspension).
