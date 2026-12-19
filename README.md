@@ -38,7 +38,7 @@ project subpath (`user.github.io/repo/`) as well as a root domain.
 
 ## State
 
-Last synced: **19 December 2026**, from the Learning Progress Log and the AI STUDY / WhatsApp lesson threads —
+Last synced: **20 December 2026**, from the Learning Progress Log and the AI STUDY / WhatsApp lesson threads —
 all three papers (Attention, GPT-3, RAG) complete; PyTorch Lesson 1 complete;
 Hugging Face foundations block complete (all four concepts closed 6 December 2026, reference PDF delivered);
 RAG artefact build complete v1 (7 December 2026) — retrieval Hit@1 19/30 (63%), Hit@5 25/30 (83%), above the 80% target;
@@ -48,4 +48,4 @@ repo live, public and pinned 9 December 2026, profile README Mission 003, Linked
 first cold mails sent 9 December 2026;
 teaching pass over the new generator lines COMPLETE 15 December 2026 — all three checks closed;
 fine-tuning block chosen next (LoRA + PyTorch Lesson 2, from 16 Dec), paper track kept open in parallel,
-LoRA paper (Hu et al., 2021) started 15 Dec — Concept 1 taught, three checks re-asked 16, 17 and 18 Dec, no reply by 8 PM on 18 Dec; same three wait at the 19 Dec lesson.
+LoRA paper (Hu et al., 2021) started 15 Dec — Concept 1 taught, three checks re-asked 16, 17, 18 and 19 Dec, no reply by 8 PM on 19 Dec; same three wait at the 20 Dec lesson.
