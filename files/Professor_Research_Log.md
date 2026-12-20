@@ -489,3 +489,18 @@ No message to Yan today: no newly announced window for a programme he is eligibl
 
 ### Rotation ahead
 Re-check cycle continues: IISER TVM new Data Science/CS/NLP hires, then the Jan–Apr 2027 window re-checks (ISKool, SPARK, SURE, SRIP, IISER Pune/Bhopal/Mohali/Kolkata, IIT Delhi SRFP, IIT Madras SFP, TIFR VSRP suspension).
+
+## Entry 30 — 20 Dec 2026 — Re-check: IISER Thiruvananthapuram NLP hire + SVP 2027 (no announcement yet)
+
+### What was checked
+- **IISER TVM NLP faculty hire: no new named appointee found.** The rolling faculty advertisement (Advt. IISERTVM/DoFA/REC/02/2025, official page crawled within the last day) still lists Natural Language Processing as a preferred area for School of Data Science AI/ML posts (Assistant Professor Grade I and II), with no appointee named. A secondary status summary checked today reports both application portals temporarily closed while applications received up to 15 Feb 2026 are processed, with no reopening date announced. The School of Data Science people pages checked today show no new exact-area (GenAI/NLP/LLM) professor with a public intern invitation; the only LLM mention found remains a medical-imaging context (already logged 6 Dec 2026 as CV/medical imaging, not NLP core). No new professors added for outreach (research phase closed).
+- **Summer Visiting Students Programme (SVP) 2027: no call announced.** Guides checked today (iiserconnect.com, crawled within the last day; masaischool.com IISER roundup updated 19 Dec 2026) agree the official SVP page still shows the cancelled 2020 programme, no call for 2021 or later has been found, and no IISER had published a 2027 summer internship notice as of 19 Dec 2026. Tracker row unchanged: still "No call since 2020 (cancelled)", re-check in early 2027.
+- **Excluded on fee/area grounds:** a cryptography lab page at IISER TVM mentioning fee-paying internships was not logged as a route — cryptography is outside Yan's exact GenAI/NLP/LLM area and any applicant fee would need to pass directive #36 (≤₹3,000 at an esteemed institution); no fee figure is stated.
+- **Live deadlines — superseded by Yan's 14 Dec rule:** ICTS-TIFR Bhatt Fellowship closed 15 Dec 2026 and was dropped by Yan on 14 Dec (referees unavailable); JNCASR SRFP (closes 15 Jan 2027) is held under the same no-referees rule. Neither is to be nudged or re-messaged.
+- **Cold-mail watch:** follow-ups are handled separately in the cold-email side chat only. No replies checked in this run.
+
+### Message decision
+No message to Yan today: no newly announced window for a programme he is eligible for (IISER TVM SVP remains dormant since 2020 with no 2027 call), no professor/lab in his exact area with a newly published intern invitation, and the ICTS/JNCASR deadlines are closed/held under Yan's own 14 Dec no-referees rule.
+
+### Rotation ahead
+Re-check cycle continues with the Jan–Apr 2027 window re-checks (ISKool, SPARK, SURE, SRIP, IISER Pune/Bhopal/Mohali/Kolkata, IIT Delhi SRFP, IIT Madras SFP, TIFR VSRP suspension).
