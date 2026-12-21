@@ -504,3 +504,17 @@ No message to Yan today: no newly announced window for a programme he is eligibl
 
 ### Rotation ahead
 Re-check cycle continues with the Jan–Apr 2027 window re-checks (ISKool, SPARK, SURE, SRIP, IISER Pune/Bhopal/Mohali/Kolkata, IIT Delhi SRFP, IIT Madras SFP, TIFR VSRP suspension).
+
+## Entry 31 — 21 Dec 2026 — Re-check: LFX Mentorship 2027 Term 1 (CNCF dates announced)
+
+### What was checked
+- **LFX Mentorship 2027 Term 1 (CNCF track): exact dates now announced.** CNCF's December 2026 newsletter (contribute.cncf.io, published 14 Dec 2026, read live 21 Dec 2026) gives: project proposals 6–27 Jan 2027 (18:00 UTC), **mentee applications 3–16 Feb 2027**, selection notifications 3–5 Mar 2027, **term 8 Mar–28 May 2027**. This replaces the tracker's earlier "applications expected late Jan–Feb 2027" estimate; tracker row updated with the exact window.
+- **Eligibility / fit caveats:** fully remote, 18+ gate, no application fee, stipend-paying — passes directive #36. However the term (8 Mar–28 May 2027) sits inside Yan's 4th semester (3rd semester ends 15 Feb 2027; 4th-semester exams over Aug 2027), and projects/hours are not listed until proposals close 27 Jan 2027 — so this is an announced window for an eligible programme, **not yet a verified fit**: only apply to projects whose full-time/part-time hours fit term time. Other LFX tracks run their own calendars (e.g. RISC-V Spring 2027 applications 8 Jan–8 Feb 2027, per its official timeline); OpenSSF Winter–Spring 2027 applications closed 17 Dec 2026 and are security-focused, outside Yan's exact area — not logged as a route.
+- **Live deadlines — superseded by Yan's 14 Dec rule:** ICTS-TIFR Bhatt Fellowship closed 15 Dec 2026 and was dropped by Yan on 14 Dec (referees unavailable); JNCASR SRFP (closes 15 Jan 2027) is held under the same no-referees rule. Neither is to be nudged or re-messaged.
+- **Cold-mail watch:** follow-ups are handled separately in the cold-email side chat only. No replies checked in this run.
+
+### Message decision
+**MESSAGE TRIGGER MET (with caveat):** a new application window/deadline has been announced for a programme Yan is eligible for — LFX Mentorship 2027 Term 1 (CNCF) mentee applications 3–16 Feb 2027. Message must carry the caveat that the 8 Mar–28 May 2027 term overlaps his 4th semester and project hours are unknown until late January, so fit is unverified.
+
+### Rotation ahead
+Re-check cycle continues with the Jan–Apr 2027 window re-checks (ISKool, SPARK, SURE, SRIP, IISER Pune/Bhopal/Mohali/Kolkata, IIT Delhi SRFP, IIT Madras SFP, TIFR VSRP suspension, LFX project list late Jan).
