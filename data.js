@@ -19,7 +19,7 @@ var PROGRESS = {
 
   /* When this page was last synced with Yan's real lesson state,
      and from where that state was read. */
-  lastSynced: "22 December 2026",
+  lastSynced: "23 December 2026",
   syncSource: "Learning Progress Log and the AI STUDY / WhatsApp lesson threads",
 
   /* ---------- Papers track ---------- */
@@ -45,8 +45,8 @@ var PROGRESS = {
     {
       n: 4,
       title: "LoRA — Low-Rank Adaptation of Large Language Models",
-      status: "current",
-      note: "Started 15 December 2026 (Hu et al., 2021) — Concept 1 taught: full fine-tuning trains every weight, while LoRA freezes the pretrained weights W and trains only a low-rank update ΔW = B×A (W 4096×4096 = 16.7M numbers vs an r=8 adapter of 65,536). The paper track continues in parallel with the fine-tuning block Yan chose the same evening. Three Concept 1 checks awaiting answers — re-asked at the 16, 17, 18, 19, 20 and 21 December evening lessons (recap, no new topic; copy-and-fill form on 19, 20 and 21 December, with a tiny 2×3 worked example on 20 December and a split-multiplication hint on 21 December); no reply by the 8 PM final check on 21 December, so the same three wait at the 22 December lesson."
+      status: "closed",
+      note: "Complete — all four concepts closed with checks passed on 22 December 2026, Concepts 1–4 in one sitting (freeze W and train a low-rank A+B adapter; B starts at zero so training begins from the untouched base model; α/r scaling and merging; Wq/Wv placement, ~10,000× fewer trainable numbers, checkpoint 350 GB → 35 MB, quality matched full fine-tuning). GitHub README and CV lines proposed to Yan, awaiting his approval. Next: the fine-tuning block practical — small dataset, training loop with PyTorch Lesson 2 woven in, before/after evaluation on held-out questions."
     }
   ],
 
@@ -118,9 +118,9 @@ var PROGRESS = {
     /* The single open check, shown in the "waiting on you" card.
        Set to null when nothing is open. */
     openCheck: {
-      title: "LoRA paper, Concept 1 — checks from 15 December 2026",
-      question: "The generator-upgrade teaching pass closed on 15 December 2026 (guard removed the looping accident, true grounded score 0; the Qwen swap fixed looping, 0.025 vs 0.63 unguarded; Q1 stopped at 32 of 150 tokens on its end-of-turn token). Now open, from the LoRA paper's Concept 1: (1) arithmetic, number itself — W is 1024×1024: full fine-tuning trains how many numbers, and with LoRA rank r=4, A and B together train how many? (2) if the change a task truly needs is not low-rank, what happens when r stays small? (3) applied to his Qwen RAG tool — what stays frozen, what trains, and how is the fine-tuning undone completely?",
-      whenClosed: "Correct answers close Concept 1 and open the fine-tuning block proper (PyTorch Lesson 2 woven in), paper track in parallel. Re-asked 16, 17, 18, 19, 20 and 21 December with no reply by 8 PM on any of those evenings; the same three checks wait at the 22 December evening lesson — no pile-up."
+      title: "Fine-tuning practical, Concept 1 — the dataset and an honest test (22 December 2026)",
+      question: "Taught at the 22 December evening lesson after the LoRA paper closed at midday: one training example is a prompt (rule + passage + question, the same shape the RAG builds) paired with the ideal answer (passage facts only, or 'not in the notes'), so fine-tuning teaches behaviour, not facts; an 80/20 train/held-out split keeps an unseen exam locked away, before/after is measured on the same held-out set, the existing 30 evaluation questions stay test-only so the 17/30 grounded result stays comparable, and overfitting is memorising the practice set until new questions get worse. Three checks open: (1) train and test on the same 30, grounded 17 to 28 — why can that 28 not be trusted? (2) train on all 100, skip the held-out set — what is lost? (3) no 'not in the notes' examples in training — what will the model probably do when the answer is absent, and why?",
+      whenClosed: "Correct answers close Concept 1 and open the practical build (dataset construction, then the training loop with PyTorch Lesson 2 woven in, Yan typing on his LOQ). No reply by the 8 PM final check on 22 December; the same three checks wait at the 23 December evening lesson — no pile-up."
     }
   },
 
@@ -161,6 +161,10 @@ var PROGRESS = {
 
   /* ---------- Milestones ---------- */
   milestones: [
+    {
+      date: "22 Dec 2026",
+      text: "LoRA paper complete — all four concepts closed with checks passed in one sitting, the fourth paper on the track. GitHub README and CV lines proposed, awaiting Yan's approval. The fine-tuning block practical opened the same evening: Concept 1, the dataset and an honest test, three checks awaiting answers."
+    },
     {
       date: "15 Dec 2026",
       text: "Generator-upgrade teaching pass complete — all three checks closed (guard removed the looping accident, true grounded score 0; Qwen swap fixed looping; end-of-turn token). Yan chose the fine-tuning block next (LoRA, PyTorch Lesson 2 woven in, before/after evaluation) over RAG failure analysis and RAG v2, kept the paper track open in parallel, and started the LoRA paper the same night — Concept 1 taught, checks open."
@@ -271,7 +275,7 @@ var LIBRARY = [
   {
     title: "Professor Research Log",
     cat: "Logs",
-    desc: "Daily research on professors who publicly invite interns. First cold mails sent 9 December 2026 (Pruthi, Saha, Mittal, Kamath, Dandapat, Nayak; Terdalkar form submitted); follow-ups due 23 December 2026 if silent. ICTS Bhatt Fellowship dropped 14 December 2026 — no referee-requiring programmes for now. 16 December re-checks: no 2027 call yet for the IIT Madras Summer Fellowship (expected Feb 2027; 3rd-year rule makes it a Summer 2028 target) or the IISER Mohali Summer Research Program (expected Feb–Apr 2027). 17 December re-check: no 2027 call yet for ISKool or the IISER Kolkata Summer Research Programme return. 18 December re-check: TIFR-Mumbai VSRP still suspended until further notice, no 2027 call. 19 December re-check: IISER Tirupati — no named new CS/NLP hires and no 2027 summer programme call announced. 20 December re-check: IISER Thiruvananthapuram — no new named NLP appointee and no SVP 2027 call announced (dormant since 2020). 21 December re-check: LFX Mentorship 2027 Term 1 (CNCF) dates announced — mentee applications 3–16 February 2027, term 8 March–28 May 2027; term overlaps the 4th semester and project hours are unknown until late January, so fit is unverified.",
+    desc: "Daily research on professors who publicly invite interns. First cold mails sent 9 December 2026 (Pruthi, Saha, Mittal, Kamath, Dandapat, Nayak; Terdalkar form submitted); follow-ups due 23 December 2026 if silent. ICTS Bhatt Fellowship dropped 14 December 2026 — no referee-requiring programmes for now. 16 December re-checks: no 2027 call yet for the IIT Madras Summer Fellowship (expected Feb 2027; 3rd-year rule makes it a Summer 2028 target) or the IISER Mohali Summer Research Program (expected Feb–Apr 2027). 17 December re-check: no 2027 call yet for ISKool or the IISER Kolkata Summer Research Programme return. 18 December re-check: TIFR-Mumbai VSRP still suspended until further notice, no 2027 call. 19 December re-check: IISER Tirupati — no named new CS/NLP hires and no 2027 summer programme call announced. 20 December re-check: IISER Thiruvananthapuram — no new named NLP appointee and no SVP 2027 call announced (dormant since 2020). 21 December re-check: LFX Mentorship 2027 Term 1 (CNCF) dates announced — mentee applications 3–16 February 2027, term 8 March–28 May 2027; term overlaps the 4th semester and project hours are unknown until late January, so fit is unverified. 22 December re-check: Google Summer of Code 2027 exact timeline announced — contributor applications 15–30 March 2027, accepted organisations published 18 February 2027; coding from 24 May 2027 overlaps the 4th-semester term, so project fit is unverified until February.",
     file: "files/Professor_Research_Log.md",
     view: "view/professor-research-log.html"
   },
@@ -299,7 +303,7 @@ var LIBRARY = [
   {
     title: "Learning Journal — Research Papers",
     cat: "Journals",
-    desc: "Papers 1\u20133 complete (\u201CAttention Is All You Need\u201D; GPT-3; RAG); Paper 4, LoRA, started 15 December 2026.",
+    desc: "Papers 1–4 complete (Attention Is All You Need; GPT-3; RAG; LoRA, closed 22 December 2026). Next: the fine-tuning block practical.",
     file: "files/journal-research-papers.md",
     view: "view/journal-research-papers.html"
   }
