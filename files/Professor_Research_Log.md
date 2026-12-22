@@ -518,3 +518,17 @@ Re-check cycle continues with the Jan–Apr 2027 window re-checks (ISKool, SPARK
 
 ### Rotation ahead
 Re-check cycle continues with the Jan–Apr 2027 window re-checks (ISKool, SPARK, SURE, SRIP, IISER Pune/Bhopal/Mohali/Kolkata, IIT Delhi SRFP, IIT Madras SFP, TIFR VSRP suspension, LFX project list late Jan).
+
+## Entry 32 — 22 Dec 2026 — Re-check: Google Summer of Code 2027 (exact timeline announced)
+
+### What was checked
+- **GSoC 2027: exact dates now announced.** Google announced the 23rd edition on 9 Dec 2026; the official timeline (developers.google.com/open-source/gsoc/timeline, read live 22 Dec 2026) gives: mentoring organisations apply 18 Jan–2 Feb 2027, **accepted organisations published 18 Feb 2027**, contributors discuss ideas 18 Feb–14 Mar, **contributor applications 15–30 Mar 2027 (18:00 UTC)**, accepted projects announced 29 Apr, community bonding 29 Apr–23 May, **coding begins 24 May 2027**, standard final submission 16–23 Aug 2027. This replaces the tracker's earlier "~16–31 Mar 2027" estimate; tracker row updated with the exact window.
+- **Eligibility / fit caveats:** official 2027 rules (summerofcode.withgoogle.com/rules, read live 22 Dec 2026) require a contributor to be 18+, eligible to work in their country of residence, and a student or beginner to open source; max 2 proposals, only 1 accepted; ineligible if previously a GSoC contributor 2+ times. Yan passes the stated gates on known facts (21, student). Fully remote, no application fee, stipend-paying — passes directive #36. **However** the coding period (24 May–23 Aug 2027 standard) overlaps his 4th-semester term (May–July 2027 is term/exam time, exams over Aug 2027), and accepted organisations/projects/hours are unknown until 18 Feb 2027 — so this is an announced window for an eligible programme, **not yet a verified fit**: only apply to projects whose size/hours fit term time.
+- **Live deadlines — superseded by Yan's 14 Dec rule:** ICTS-TIFR Bhatt Fellowship closed 15 Dec 2026 and was dropped by Yan on 14 Dec (referees unavailable); JNCASR SRFP (closes 15 Jan 2027) is held under the same no-referees rule. Neither is to be nudged or re-messaged.
+- **Cold-mail watch:** follow-ups are handled separately in the cold-email side chat only. No replies checked in this run.
+
+### Message decision
+**MESSAGE TRIGGER MET (with caveat):** a new application window/deadline has been announced for a programme Yan is eligible for — GSoC 2027 contributor applications 15–30 Mar 2027, organisations published 18 Feb 2027. Message must carry the caveat that coding (24 May–Aug 2027) overlaps his 4th-semester term/exams and project hours are unknown until February, so fit is unverified.
+
+### Rotation ahead
+Re-check cycle continues with the Jan–Apr 2027 window re-checks (ISKool, SPARK, SURE, SRIP, IISER Pune/Bhopal/Mohali/Kolkata, IIT Delhi SRFP, IIT Madras SFP, TIFR VSRP suspension, LFX project list late Jan, GSoC organisations 18 Feb).
