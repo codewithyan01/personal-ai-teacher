@@ -532,3 +532,18 @@ Re-check cycle continues with the Jan–Apr 2027 window re-checks (ISKool, SPARK
 
 ### Rotation ahead
 Re-check cycle continues with the Jan–Apr 2027 window re-checks (ISKool, SPARK, SURE, SRIP, IISER Pune/Bhopal/Mohali/Kolkata, IIT Delhi SRFP, IIT Madras SFP, TIFR VSRP suspension, LFX project list late Jan, GSoC organisations 18 Feb).
+
+## Entry 33 — 23 Dec 2026 — Re-check: IIT Roorkee SPARK 2027 (no announcement found; portal certificate expired)
+
+### What was checked
+- **SPARK 2027: no newly announced application window/deadline found.** IIT Roorkee's official Careers page (iitr.ac.in/Careers, read live 23 Dec 2026) carries a "Summer Internship Programme at IIT Roorkee" item inviting applications for institute-funded SPARK fellowships and project-funded summer internships, but shows **no dates, deadline or 2027 cycle wording**. Recent secondary checks agree no 2027 dates are published: one read the official site on 19 Dec 2026 and found no 2027 call (last reported cycle closed 8 Mar 2026, internships from 18 May 2026); another checked 22 Dec 2026 and lists SPARK as "upcoming announcement — early 2027; exact dates not published". Expect the call Feb–Mar 2027, as logged.
+- **Portal gap:** the official portal spark.iitr.ac.in could not be read live today — it presented a certificate warning (NET::ERR_CERT_DATE_INVALID; the certificate reportedly expired 1 Nov 2026) and was not bypassed, so the portal itself could not be verified for a 2027 notice. The "no announcement" finding therefore rests on the accessible official Careers page plus the 19/22 Dec secondary reads, not on the portal. Re-check the portal once IIT Roorkee renews the certificate, and in any case in Feb 2027.
+- **Stipend discrepancy to settle when the call opens:** the official Careers page today states ₹2,500/week for institute-funded SPARK fellowships, while the tracker (verified 22 Nov 2026) records ₹3,000/week. Tracker left unchanged (no newly announced window); verify the stipend and the 8.5 CGPA bar for other-institute students (Yan: 8.53) against the 2027 notice itself before applying. No fee — passes directive #36.
+- **Live deadlines — superseded by Yan's 14 Dec rule:** ICTS-TIFR Bhatt Fellowship closed 15 Dec 2026 and was dropped by Yan on 14 Dec (referees unavailable); JNCASR SRFP (closes 15 Jan 2027) is held under the same no-referees rule. Neither is to be nudged or re-messaged.
+- **Cold-mail watch:** follow-ups are handled separately in the cold-email side chat only. No replies checked in this run.
+
+### Message decision
+No message to Yan today: no newly announced window/deadline for an eligible programme was found (SPARK 2027 still unannounced on every accessible source; portal unreadable due to its expired certificate), and no exact-area professor/lab newly inviting interns was checked in this rotation item.
+
+### Rotation ahead
+Re-check cycle continues: SURE (IIT Hyderabad) next, then SRIP, IISER Pune/Bhopal/Mohali/Kolkata, IIT Delhi SRFP, IIT Madras SFP, TIFR VSRP suspension, LFX project list late Jan, GSoC organisations 18 Feb; SPARK portal again once its certificate is renewed / Feb 2027.
