@@ -547,3 +547,17 @@ No message to Yan today: no newly announced window/deadline for an eligible prog
 
 ### Rotation ahead
 Re-check cycle continues: SURE (IIT Hyderabad) next, then SRIP, IISER Pune/Bhopal/Mohali/Kolkata, IIT Delhi SRFP, IIT Madras SFP, TIFR VSRP suspension, LFX project list late Jan, GSoC organisations 18 Feb; SPARK portal again once its certificate is renewed / Feb 2027.
+
+## Entry 34 — 24 Dec 2026 — Re-check: IIT Hyderabad SURE 2027 (no announcement yet)
+
+### What was checked
+- **SURE 2027: no newly announced application window/deadline.** The official SURE portal (iith.ac.in/research/SURE, read live 24 Dec 2026) still shows only the 2026 cycle's results notice — candidates had to confirm joining by 05 May 2026 — with no 2027 call, dates or application form. The official IIT Hyderabad EE Research Positions page (ee.iith.ac.in, read live 24 Dec 2026) likewise describes SURE generically (application call Feb–March; 1–2 months over May–July; fellowship ₹7,500/month; hostel accommodation, mess borne by the intern) and explicitly frames eligibility as "as set by the institute for the 2026 cycle" (2nd/3rd-year BTech/BDes, top 20% of class across all previous years, full-time for at least one month), noting criteria might change in the next edition.
+- **Corroboration:** recent secondary checks agree no 2027 dates are published — one checked 22 Dec 2026 and lists SURE as "watch for 2027 institute call; prior cycle Feb–Mar; not a confirmed 2027 date"; another (30 Oct 2026 status) notes every call so far has come out in February (2023–2026), so expect the 2027 call in February 2027, deadline late February–March. Tracker row left unchanged (no newly announced window): still "Not open yet", expected Feb–Mar 2027, top-20% class condition to verify with the college office. No fee — stipend-paying, passes directive #36.
+- **Live deadlines — superseded by Yan's 14 Dec rule:** ICTS-TIFR Bhatt Fellowship closed 15 Dec 2026 and was dropped by Yan on 14 Dec (referees unavailable); JNCASR SRFP (closes 15 Jan 2027) is held under the same no-referees rule. Neither is to be nudged or re-messaged.
+- **Cold-mail watch:** follow-ups are handled separately in the cold-email side chat only. No replies checked in this run.
+
+### Message decision
+No message to Yan today: no newly announced window/deadline for an eligible programme (SURE 2027 still unannounced on the official portal and EE page), and no exact-area professor/lab newly inviting interns was checked in this rotation item.
+
+### Rotation ahead
+Re-check cycle continues: SRIP (IIIT Bangalore) next, then IISER Pune/Bhopal/Mohali/Kolkata, IIT Delhi SRFP, IIT Madras SFP, TIFR VSRP suspension, LFX project list late Jan, GSoC organisations 18 Feb; SPARK portal again once its certificate is renewed / Feb 2027.
