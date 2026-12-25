@@ -561,3 +561,17 @@ No message to Yan today: no newly announced window/deadline for an eligible prog
 
 ### Rotation ahead
 Re-check cycle continues: SRIP (IIIT Bangalore) next, then IISER Pune/Bhopal/Mohali/Kolkata, IIT Delhi SRFP, IIT Madras SFP, TIFR VSRP suspension, LFX project list late Jan, GSoC organisations 18 Feb; SPARK portal again once its certificate is renewed / Feb 2027.
+
+## Entry 35 — 25 Dec 2026 — Re-check: IIIT Bangalore SRIP 2027 (no announcement yet)
+
+### What was checked
+- **SRIP 2027 (IIIT Bangalore, official iiitb.ac.in/summer-internship): NO 2027 call announced.** Live read of the official page today (25 Dec 2026, page crawled same day) still shows only the **SRIP 2025** call — 8 weeks between 15 May–31 Jul 2025, hybrid (mandatory 4 weeks on campus between 15 May–30 Jun, remaining 4 weeks remote), ~30 positions, last date was 30 Apr 2025, 3:00 PM. No 2026 or 2027 edition is posted. A site-restricted search today likewise returned only the 2023/2024/2025 calls. Eligibility on the standing page is unchanged: students who have completed (or are completing) 2nd year BE/BTech/Integrated MTech, open to IIIT-B students and students from other institutions — Yan meets the year/institution gates on known facts. Hostel food+accommodation ₹5,000 adjusted against stipend where available; no application fee stated — passes directive #36. Tracker row left unchanged (no newly announced window): still "2027 call not yet announced", expect Mar–Apr 2027, deadline late Apr.
+- **Calendar caveat to carry into the 2027 call:** on the 2025 pattern the internship runs mid-May to end-July with 4 mandatory on-campus weeks, which would fall inside Yan's 4th-semester term (May–July 2027 is term/exam time, exams over Aug 2027). Year-eligibility alone does not make it a verified fit — leave/NOC feasibility and exact 2027 dates must be checked when the call opens before applying.
+- **Live deadlines — superseded by Yan's 14 Dec rule:** ICTS-TIFR Bhatt Fellowship closed 15 Dec 2026 and was dropped by Yan on 14 Dec (referees unavailable); JNCASR SRFP (closes 15 Jan 2027) is held under the same no-referees rule. Neither is to be nudged or re-messaged.
+- **Cold-mail watch:** follow-ups are handled separately in the cold-email side chat only. No replies checked in this run.
+
+### Message decision
+No message to Yan today: no newly announced window/deadline for an eligible programme (SRIP 2027 still unannounced on the official page), and no exact-area professor/lab newly inviting interns was checked in this rotation item.
+
+### Rotation ahead
+Re-check cycle continues: IISER Pune next, then IISER Bhopal/Mohali/Kolkata, IIT Delhi SRFP, IIT Madras SFP, TIFR VSRP suspension, LFX project list late Jan, GSoC organisations 18 Feb; SPARK portal again once its certificate is renewed / Feb 2027.
