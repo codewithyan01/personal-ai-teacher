@@ -8,11 +8,16 @@ online view and a working download.
 ## Structure
 
 ```
-index.html          Dashboard + library (one page, anchor navigation)
-data.js             ALL variable learning state (the "backend")
+index.html          One organised page: Now -> Fine-tuning/LoRA -> Papers ->
+                    RAG artefact -> Skills -> Roadmap -> Journals -> Library
+                    (grouped + filterable) -> Learning System. Sticky nav
+                    with active-section highlight, light/dark toggle.
+data.js             ALL variable learning state (the "backend") — var PROGRESS /
+                    var LIBRARY, never const (index.html reads window.*)
 assets/style.css    Navy/teal study-space styling, light + dark, print rules
 files/              The real documents (PDF + Markdown), linked directly
 view/               Readable HTML views generated from the files/ Markdown
+vercel.json         Static, no-build config so Vercel can serve it as-is
 ```
 
 ## How updates are made
@@ -30,22 +35,28 @@ The site is updated after lessons, or whenever Yan says so:
 3. **Commit and push** — GitHub Pages redeploys automatically. No build
    step, no dependencies.
 
-## Hosting (later)
+## Hosting
 
-Push this folder as a repository (or repo subfolder) and enable
-GitHub Pages. Everything is relative-path based, so it works from a
-project subpath (`user.github.io/repo/`) as well as a root domain.
+Live on GitHub Pages: https://codewithyan01.github.io/personal-ai-teacher/
+(repo `codewithyan01/personal-ai-teacher`, main branch, root). Everything is
+relative-path based, so it works from a project subpath as well as a root domain.
+
+### Optional: Vercel (Yan's own account, 3 steps)
+
+The site is static with no build step, and `vercel.json` is already in place:
+
+1. Go to vercel.com and sign in (Continue with GitHub).
+2. "Add New… -> Project", import `codewithyan01/personal-ai-teacher`.
+3. Framework preset: **Other**; leave Build Command and Output Directory
+   empty/default, then Deploy. Every future push to `main` redeploys
+   automatically, same as GitHub Pages.
 
 ## State
 
-Last synced: **22 December 2026**, from the Learning Progress Log and the AI STUDY / WhatsApp lesson threads —
-all three papers (Attention, GPT-3, RAG) complete; PyTorch Lesson 1 complete;
-Hugging Face foundations block complete (all four concepts closed 6 December 2026, reference PDF delivered);
-RAG artefact build complete v1 (7 December 2026) — retrieval Hit@1 19/30 (63%), Hit@5 25/30 (83%), above the 80% target;
-code understanding pass complete 9 December 2026 (Yan can explain all five scripts end to end);
-generator upgrade complete 9 December 2026 — Qwen2.5-0.5B-Instruct swap, grounded answers 3/30 to 17/30;
-repo live, public and pinned 9 December 2026, profile README Mission 003, LinkedIn project + skills, CV v3 updated;
-first cold mails sent 9 December 2026;
-teaching pass over the new generator lines COMPLETE 15 December 2026 — all three checks closed;
-fine-tuning block chosen next (LoRA + PyTorch Lesson 2, from 16 Dec), paper track kept open in parallel,
-LoRA paper (Hu et al., 2021) started 15 Dec — Concept 1 taught, three checks re-asked 16, 17, 18, 19, 20 and 21 Dec, no reply by 8 PM on 21 Dec; same three wait at the 22 Dec lesson.
+Last synced: **26 December 2026**, from the Learning Progress Log and the AI STUDY / WhatsApp lesson threads —
+four papers complete (Attention, GPT-3, RAG, LoRA — LoRA Concepts 1–4 closed 22 December 2026, recorded on
+CV/GitHub/LinkedIn 24 December); PyTorch Lesson 1 and Hugging Face foundations complete;
+RAG artefact evaluated (Hit@5 83%, grounded 3/30 to 17/30 after the Qwen2.5-0.5B-Instruct swap);
+fine-tuning Concepts 1–3 closed 26 December 2026 and the hands-on LoRA build started on the LOQ
+(peft 0.22, 80/20 dataset clear of the 30 evaluation questions, before-baseline: plain Qwen refused 0/4);
+LoRA training and the after-evaluation are next, adapter kept separate, not merged.

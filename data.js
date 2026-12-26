@@ -22,6 +22,45 @@ var PROGRESS = {
   lastSynced: "26 December 2026",
   syncSource: "Learning Progress Log and the AI STUDY / WhatsApp lesson threads",
 
+  /* ---------- NOW: current focus (shown first on the page) ---------- */
+  now: {
+    date: "26 December 2026",
+    headline: "Fine-tuning practical — LoRA build under way on the LOQ",
+    items: [
+      "Fine-tuning Concepts 1–3 closed on 26 December 2026 in AI STUDY: the honest held-out test, the dataset, and how training works (loss, gradients, only A and B train, overfitting).",
+      "Hands-on build started the same day: peft 0.22 installed on the LOQ; dataset built as 80 train / 20 held-out, deliberately avoiding the 30 evaluation questions so the 17/30 grounded result stays comparable.",
+      "Baseline measured BEFORE LoRA on the held-out set: plain Qwen2.5-0.5B-Instruct refused 0 of 4 refusal cases — it made up answers instead of saying the answer is not in the notes. That is exactly the behaviour the adapter is meant to fix.",
+      "Next: LoRA training (the r and \u03b1 knobs), then the after-evaluation on the same held-out set. The adapter stays separate from Qwen, not merged, so it can be swapped or retrained."
+    ],
+    stats: [
+      { value: "4", label: "papers complete" },
+      { value: "83%", label: "RAG Hit@5 (25/30)" },
+      { value: "17/30", label: "grounded answers (Qwen)" },
+      { value: "0/4", label: "refusals before LoRA" }
+    ]
+  },
+
+  /* ---------- Fine-tuning practical (current block) ---------- */
+  fineTuning: {
+    name: "Fine-tuning practical",
+    block: "LoRA on Qwen2.5-0.5B-Instruct, Yan typing on the LOQ",
+    concepts: [
+      {
+        id: "C1", title: "The dataset and an honest test", status: "closed",
+        note: "Closed 26 December 2026. One training example is a prompt (rule + passage + question, the same shape the RAG builds) paired with the ideal answer — passage facts only, or 'not in the notes' — so fine-tuning teaches behaviour, not facts. An 80/20 train/held-out split keeps an unseen exam locked away; before/after is measured on the same held-out set; the existing 30 evaluation questions stay test-only; overfitting is memorising the practice set until new questions get worse."
+      },
+      {
+        id: "C2", title: "Building the dataset", status: "closed",
+        note: "Closed 26 December 2026. 100 examples in total, about 20 of them refusals ('not in the notes'), split 80 train / 20 held-out and kept clear of the 30 evaluation questions."
+      },
+      {
+        id: "C3", title: "How training works", status: "closed",
+        note: "Closed 26 December 2026. Loss measures wrongness, gradients say which way to turn each knob, and with LoRA only the A and B adapter matrices train while the base model stays frozen. Too many passes over a small dataset overfits."
+      }
+    ],
+    next: "LoRA training next — choosing r and \u03b1, running the training loop (PyTorch Lesson 2 woven in), then measuring the after-score on the same held-out 20 against the 0/4 refusal baseline. Adapter kept separate from Qwen, not merged."
+  },
+
   /* ---------- Papers track ---------- */
   papers: [
     {
@@ -117,11 +156,7 @@ var PROGRESS = {
 
     /* The single open check, shown in the "waiting on you" card.
        Set to null when nothing is open. */
-    openCheck: {
-      title: "Fine-tuning practical, Concept 1 — the dataset and an honest test (22 December 2026)",
-      question: "Taught at the 22 December evening lesson after the LoRA paper closed at midday: one training example is a prompt (rule + passage + question, the same shape the RAG builds) paired with the ideal answer (passage facts only, or 'not in the notes'), so fine-tuning teaches behaviour, not facts; an 80/20 train/held-out split keeps an unseen exam locked away, before/after is measured on the same held-out set, the existing 30 evaluation questions stay test-only so the 17/30 grounded result stays comparable, and overfitting is memorising the practice set until new questions get worse. Three checks open: (1) train and test on the same 30, grounded 17 to 28 — why can that 28 not be trusted? (2) train on all 100, skip the held-out set — what is lost? (3) no 'not in the notes' examples in training — what will the model probably do when the answer is absent, and why?",
-      whenClosed: "Correct answers close Concept 1 and open the practical build (dataset construction, then the training loop with PyTorch Lesson 2 woven in, Yan typing on his LOQ). No answers by the 8 PM final check on 25 December (recap re-asked that evening with a last-year's-paper picture, as forced choices: memorised vs handles new questions; really learnt vs saw 100 examples; refuse by itself vs make up an answer); the same three checks wait at the 26 December evening lesson — no pile-up."
-    }
+    openCheck: null
   },
 
   /* ---------- December project: RAG evaluation artefact ---------- */
@@ -161,6 +196,10 @@ var PROGRESS = {
 
   /* ---------- Milestones ---------- */
   milestones: [
+    {
+      date: "26 Dec 2026",
+      text: "Fine-tuning Concepts 1\u20133 closed in AI STUDY and the hands-on LoRA build started on the LOQ: peft 0.22 installed, 80/20 dataset built clear of the 30 evaluation questions, and the before-baseline measured on the held-out set \u2014 plain Qwen2.5-0.5B-Instruct refused 0 of 4 refusal cases. LoRA training (r and \u03b1) and the after-evaluation are next; the adapter stays separate, not merged."
+    },
     {
       date: "24 Dec 2026",
       text: "LoRA recorded everywhere — Yan approved the GitHub README and CV lines, and CV, GitHub and LinkedIn were all updated the same evening to tell the same story: four papers complete, RAG Hit@5 83%, grounded answers 3/30 to 17/30 after the Qwen2.5-0.5B-Instruct swap. Fine-tuning practical Concept 1 checks re-asked as smaller forced choices; still awaiting answers, same three wait on 25 December — no pile-up."

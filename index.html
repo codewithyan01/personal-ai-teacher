@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Personal AI Teacher — Yan's Learning Space</title>
-<meta name="description" content="Yan's learning space, taught by Rias: papers, PyTorch, the December RAG artefact, journals and the full document library.">
+<meta name="description" content="Yan's learning space, taught by Rias: current fine-tuning/LoRA build, papers, PyTorch, Hugging Face, the RAG artefact, journals and the full document library.">
 <link rel="stylesheet" href="assets/style.css">
 <script>
   /* Theme: saved choice wins, else the OS preference. Set before paint. */
@@ -24,7 +24,7 @@
     <h1>Personal AI Teacher</h1>
     <p class="sub">Yan's learning space, taught by Rias</p>
     <p class="goal">The goal: <b>AI engineer in generative AI and LLMs</b>. The route:
-      research papers &rarr; an IIT research internship &rarr; PyTorch and Hugging Face
+      research papers &rarr; a research internship &rarr; PyTorch and Hugging Face
       skills &rarr; top product companies.</p>
     <span class="sync" id="sync-stamp">Last synced: —</span>
   </div>
@@ -32,12 +32,12 @@
 
 <nav class="top" aria-label="Sections">
   <div class="wrap">
+    <a href="#now">Now</a>
+    <a href="#finetuning">Fine-tuning / LoRA</a>
     <a href="#papers">Papers</a>
-    <a href="#pytorch">PyTorch</a>
-    <a href="#huggingface">Hugging Face</a>
     <a href="#rag">RAG Artefact</a>
-    <a href="#roadmap">Roadmap &amp; Milestones</a>
-    <a href="#system">Learning System</a>
+    <a href="#skills">Skills</a>
+    <a href="#roadmap">Roadmap</a>
     <a href="#journals">Journals</a>
     <a href="#library">Library</a>
     <span class="spacer"></span>
@@ -47,43 +47,65 @@
 
 <main class="wrap">
 
+  <!-- ======================= NOW ======================= -->
+  <section id="now">
+    <h2 class="sec">Now — Current Focus</h2>
+    <div class="card now-card">
+      <h3 id="now-headline" style="margin-top:0"></h3>
+      <div class="stat-grid" id="now-stats"></div>
+      <ul id="now-items"></ul>
+    </div>
+  </section>
+
+  <!-- ======================= FINE-TUNING / LoRA ======================= -->
+  <section id="finetuning">
+    <h2 class="sec">Fine-tuning Practical — LoRA Build</h2>
+    <div class="progress-outer" role="progressbar" aria-label="Fine-tuning practical progress" id="ft-progress-outer">
+      <div class="progress-inner" id="ft-progress-inner" style="width:0%"></div>
+    </div>
+    <p class="progress-label" id="ft-progress-label"></p>
+    <div id="ft-concepts" style="margin-top:14px"></div>
+    <div class="card" id="ft-next"></div>
+  </section>
+
   <!-- ======================= PAPERS ======================= -->
   <section id="papers">
-    <h2 class="sec">Papers Track</h2>
+    <h2 class="sec">Papers Track — Four Complete</h2>
     <div id="papers-list"></div>
   </section>
 
-  <!-- ======================= PYTORCH ======================= -->
-  <section id="pytorch">
-    <h2 class="sec">PyTorch, Lesson 1 — Complete</h2>
-    <div class="progress-outer" role="progressbar" aria-label="Lesson 1 progress" id="progress-outer">
+  <!-- ======================= RAG ======================= -->
+  <section id="rag">
+    <h2 class="sec">RAG Evaluation Artefact</h2>
+    <div class="card">
+      <p>A retrieval system built over Yan's own Operating Systems Module 1 notes,
+         and — the point of the exercise — <b>properly evaluated</b>: retrieval quality
+         (Hit@5 83%), groundedness (3/30 with distilgpt2 &rarr; 17/30 after the
+         Qwen2.5-0.5B-Instruct swap), and a no-retrieval baseline, rather than a demo
+         that merely runs.</p>
+    </div>
+    <div id="rag-phases"></div>
+  </section>
+
+  <!-- ======================= SKILLS ======================= -->
+  <section id="skills">
+    <h2 class="sec">Skills — PyTorch &amp; Hugging Face</h2>
+
+    <h3 class="sub-sec" id="pytorch">PyTorch, Lesson 1 — Complete</h3>
+    <div class="progress-outer" role="progressbar" aria-label="PyTorch Lesson 1 progress" id="progress-outer">
       <div class="progress-inner" id="progress-inner" style="width:0%"></div>
     </div>
     <p class="progress-label" id="progress-label"></p>
     <div id="concepts" style="margin-top:14px"></div>
     <div id="open-check"></div>
-  </section>
 
-  <!-- ======================= HUGGING FACE ======================= -->
-  <section id="huggingface">
-    <h2 class="sec">Current Skill — Hugging Face Foundations</h2>
+    <h3 class="sub-sec" id="huggingface">Hugging Face Foundations — Complete</h3>
     <div class="progress-outer" role="progressbar" aria-label="Hugging Face foundations progress" id="hf-progress-outer">
       <div class="progress-inner" id="hf-progress-inner" style="width:0%"></div>
     </div>
     <p class="progress-label" id="hf-progress-label"></p>
     <div id="hf-concepts" style="margin-top:14px"></div>
     <div id="hf-open-check"></div>
-  </section>
-
-  <!-- ======================= RAG ======================= -->
-  <section id="rag">
-    <h2 class="sec">December Project — RAG Evaluation Artefact</h2>
-    <div class="card">
-      <p>A retrieval system built over Yan's own Operating Systems Module 1 notes,
-         and — the point of the exercise — <b>properly evaluated</b>: retrieval quality,
-         groundedness, and a no-retrieval baseline, rather than a demo that merely runs.</p>
-    </div>
-    <div id="rag-phases"></div>
   </section>
 
   <!-- ======================= ROADMAP ======================= -->
@@ -97,6 +119,46 @@
       <h3 style="margin-top:0">Milestones</h3>
       <div id="milestones"></div>
     </div>
+  </section>
+
+  <!-- ======================= JOURNALS ======================= -->
+  <section id="journals">
+    <h2 class="sec">Learning Journals</h2>
+    <div class="journal-grid">
+      <div class="card journal-card">
+        <h3>Research Papers <span class="badge ok">Papers 1–4 done</span></h3>
+        <p>&ldquo;Attention Is All You Need&rdquo;, GPT-3, RAG and LoRA complete — all four concepts closed on each paper, LoRA last on 22 December 2026.</p>
+        <p><a href="view/journal-research-papers.html">Read the journal</a> · <a href="files/journal-research-papers.md" download>Download (.md)</a></p>
+      </div>
+      <div class="card journal-card">
+        <h3>PyTorch <span class="badge closed">Lesson 1 · 5 of 5 — complete</span></h3>
+        <p>All five concepts closed on 4 December 2026, Concept 5 (nn.Module) last. Lesson 1 complete.</p>
+        <p><a href="view/journal-pytorch.html">Read the journal</a> · <a href="files/journal-pytorch.md" download>Download (.md)</a></p>
+      </div>
+      <div class="card journal-card">
+        <h3>Operating Systems <span class="badge ok">Module 1 recorded</span></h3>
+        <p>Module 1 notes received; corpus chunked into 20 passages and the 30-question evaluation set built for the RAG artefact.</p>
+        <p><a href="view/journal-operating-systems.html">Read the journal</a> · <a href="files/journal-operating-systems.md" download>Download (.md)</a></p>
+      </div>
+      <div class="card journal-card">
+        <h3>Data Structures &amp; Algorithms <span class="badge todo">Not started</span></h3>
+        <p>Drills alongside the main track, 45–60 minutes a day. Entries land here as drills and doubts come up.</p>
+        <p><a href="view/journal-dsa.html">Read the journal</a> · <a href="files/journal-dsa.md" download>Download (.md)</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= LIBRARY ======================= -->
+  <section id="library">
+    <h2 class="sec">Library — Every File, Downloadable</h2>
+    <p>Every document in the learning system, grouped by category, with a readable
+       view and the real file to download. Filter by category or search.</p>
+    <div class="lib-controls">
+      <input type="search" id="lib-search" placeholder="Search the library…" aria-label="Search library titles">
+      <span id="lib-chips"></span>
+    </div>
+    <div id="lib-list"></div>
+    <p id="lib-empty">No documents match that search.</p>
   </section>
 
   <!-- ======================= SYSTEM ======================= -->
@@ -117,52 +179,11 @@
     </div>
   </section>
 
-  <!-- ======================= JOURNALS ======================= -->
-  <section id="journals">
-    <h2 class="sec">Learning Journals</h2>
-    <div class="journal-grid">
-      <div class="card journal-card">
-        <h3>PyTorch <span class="badge closed">Lesson 1 · 5 of 5 — complete</span></h3>
-        <p>All five concepts closed on 4 December 2026, Concept 5 (nn.Module) last. Lesson 1 complete.</p>
-        <p><a href="view/journal-pytorch.html">Read the journal</a> · <a href="files/journal-pytorch.md" download>Download (.md)</a></p>
-      </div>
-      <div class="card journal-card">
-        <h3>Operating Systems <span class="badge ok">Module 1 recorded</span></h3>
-        <p>Module 1 notes received; corpus chunked into 20 passages and the 30-question evaluation set built for the RAG artefact.</p>
-        <p><a href="view/journal-operating-systems.html">Read the journal</a> · <a href="files/journal-operating-systems.md" download>Download (.md)</a></p>
-      </div>
-      <div class="card journal-card">
-        <h3>Data Structures &amp; Algorithms <span class="badge todo">Not started</span></h3>
-        <p>Drills alongside the main track, 45–60 minutes a day. Entries land here as drills and doubts come up.</p>
-        <p><a href="view/journal-dsa.html">Read the journal</a> · <a href="files/journal-dsa.md" download>Download (.md)</a></p>
-      </div>
-      <div class="card journal-card">
-        <h3>Research Papers <span class="badge ok">Papers 1–3 done</span></h3>
-        <p>&ldquo;Attention Is All You Need&rdquo;, GPT-3 and RAG complete — all four concepts closed on each. The Hugging Face foundations block is next in the sequence.</p>
-        <p><a href="view/journal-research-papers.html">Read the journal</a> · <a href="files/journal-research-papers.md" download>Download (.md)</a></p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ======================= LIBRARY ======================= -->
-  <section id="library">
-    <h2 class="sec">Library — Every File, Downloadable</h2>
-    <p>Every document in the learning system, with a readable view and the real file
-       to download. This library holds the files themselves — nothing here is a
-       catalogue-only entry.</p>
-    <div class="lib-controls">
-      <input type="search" id="lib-search" placeholder="Search the library…" aria-label="Search library titles">
-      <span id="lib-chips"></span>
-    </div>
-    <div id="lib-list"></div>
-    <p id="lib-empty">No documents match that search.</p>
-  </section>
-
   <footer class="site">
     <p>Personal AI Teacher — Yan's learning space, taught by Rias.
        State last synced <span id="sync-stamp-2">—</span>.
        Updates happen after lessons, or whenever Yan says so: edit the progress
-       data, refresh the files, republish.</p>
+       data, refresh the files, republish. <a href="#now">Back to top ↑</a></p>
   </footer>
 
 </main>
@@ -190,74 +211,68 @@
     var m = map[status] || ["todo", status];
     return '<span class="badge ' + m[0] + '">' + m[1] + "</span>";
   }
-
-  /* sync stamps */
-  var stamp = P.lastSynced + " · " + P.syncSource;
-  document.getElementById("sync-stamp").textContent = "Last synced: " + stamp;
-  document.getElementById("sync-stamp-2").textContent = P.lastSynced.toLowerCase();
-
-  /* papers */
-  document.getElementById("papers-list").innerHTML = P.papers.map(function (p) {
-    return '<div class="card"><h3 style="margin-top:0">Paper ' + p.n + " — " +
-      esc(p.title) + " " + badge(p.status) + "</h3><p>" + esc(p.note) + "</p></div>";
-  }).join("");
-
-  /* pytorch progress */
-  var concepts = P.skill.concepts;
-  var closedCount = concepts.filter(function (c) { return c.status === "closed"; }).length;
-  var pct = Math.round(closedCount / concepts.length * 100);
-  document.getElementById("progress-inner").style.width = pct + "%";
-  document.getElementById("progress-outer").setAttribute("aria-valuenow", pct);
-  document.getElementById("progress-label").textContent =
-    closedCount + " of " + concepts.length + " concepts closed (" + pct + "%) — " +
-    P.skill.name + ", " + P.skill.lesson;
-
-  document.getElementById("concepts").innerHTML = concepts.map(function (c) {
-    var owned = "";
-    if (c.owned && c.owned.length) {
-      owned = "<p><b>Owned so far:</b></p><ul>" +
-        c.owned.map(function (o) { return "<li>" + esc(o) + "</li>"; }).join("") + "</ul>";
-    }
-    return '<div class="concept ' + (c.status === "closed" ? "done" : c.status) + '">' +
-      "<h3>" + c.id + " — " + esc(c.title) + " " + badge(c.status) + "</h3>" +
-      "<p>" + esc(c.note) + "</p>" + owned + "</div>";
-  }).join("");
-
-  /* open check */
-  var oc = P.skill.openCheck;
-  if (oc) {
-    document.getElementById("open-check").innerHTML =
+  function renderConcepts(elId, concepts) {
+    document.getElementById(elId).innerHTML = concepts.map(function (c) {
+      var owned = "";
+      if (c.owned && c.owned.length) {
+        owned = "<p><b>Owned so far:</b></p><ul>" +
+          c.owned.map(function (o) { return "<li>" + esc(o) + "</li>"; }).join("") + "</ul>";
+      }
+      return '<div class="concept ' + (c.status === "closed" ? "done" : c.status) + '">' +
+        "<h3>" + c.id + " — " + esc(c.title) + " " + badge(c.status) + "</h3>" +
+        "<p>" + esc(c.note) + "</p>" + owned + "</div>";
+    }).join("");
+  }
+  function renderProgress(outerId, innerId, labelId, concepts, name, block) {
+    var closed = concepts.filter(function (c) { return c.status === "closed"; }).length;
+    var pct = concepts.length ? Math.round(closed / concepts.length * 100) : 0;
+    document.getElementById(innerId).style.width = pct + "%";
+    document.getElementById(outerId).setAttribute("aria-valuenow", pct);
+    document.getElementById(labelId).textContent =
+      closed + " of " + concepts.length + " concepts closed (" + pct + "%) — " + name + ", " + block;
+  }
+  function renderOpenCheck(elId, oc) {
+    if (!oc) return;
+    document.getElementById(elId).innerHTML =
       '<div class="waiting"><h3>⏳ Waiting on you</h3>' +
       "<p><b>" + esc(oc.title) + ".</b></p>" +
       "<p>" + esc(oc.question) + "</p>" +
       "<p>" + esc(oc.whenClosed) + "</p></div>";
   }
 
-  /* hugging face foundations */
-  var hf = P.hf;
-  if (hf) {
-    var hfConcepts = hf.concepts;
-    var hfClosed = hfConcepts.filter(function (c) { return c.status === "closed"; }).length;
-    var hfPct = Math.round(hfClosed / hfConcepts.length * 100);
-    document.getElementById("hf-progress-inner").style.width = hfPct + "%";
-    document.getElementById("hf-progress-outer").setAttribute("aria-valuenow", hfPct);
-    document.getElementById("hf-progress-label").textContent =
-      hfClosed + " of " + hfConcepts.length + " concepts closed (" + hfPct + "%) — " +
-      hf.name + ", " + hf.block;
-    document.getElementById("hf-concepts").innerHTML = hfConcepts.map(function (c) {
-      return '<div class="concept ' + (c.status === "closed" ? "done" : c.status) + '">' +
-        "<h3>" + c.id + " — " + esc(c.title) + " " + badge(c.status) + "</h3>" +
-        "<p>" + esc(c.note) + "</p></div>";
+  /* sync stamps */
+  document.getElementById("sync-stamp").textContent =
+    "Last synced: " + P.lastSynced + " · " + P.syncSource;
+  document.getElementById("sync-stamp-2").textContent = P.lastSynced.toLowerCase();
+
+  /* now card */
+  if (P.now) {
+    document.getElementById("now-headline").textContent =
+      P.now.headline + " · " + P.now.date;
+    document.getElementById("now-stats").innerHTML = (P.now.stats || []).map(function (st) {
+      return '<div class="stat"><span class="stat-value">' + esc(st.value) +
+        '</span><span class="stat-label">' + esc(st.label) + "</span></div>";
     }).join("");
-    var hoc = hf.openCheck;
-    if (hoc) {
-      document.getElementById("hf-open-check").innerHTML =
-        '<div class="waiting"><h3>⏳ Waiting on you</h3>' +
-        "<p><b>" + esc(hoc.title) + ".</b></p>" +
-        "<p>" + esc(hoc.question) + "</p>" +
-        "<p>" + esc(hoc.whenClosed) + "</p></div>";
-    }
+    document.getElementById("now-items").innerHTML = P.now.items.map(function (i) {
+      return "<li>" + esc(i) + "</li>";
+    }).join("");
   }
+
+  /* fine-tuning practical */
+  if (P.fineTuning) {
+    renderProgress("ft-progress-outer", "ft-progress-inner", "ft-progress-label",
+      P.fineTuning.concepts, P.fineTuning.name, P.fineTuning.block);
+    renderConcepts("ft-concepts", P.fineTuning.concepts);
+    document.getElementById("ft-next").innerHTML =
+      '<h3 style="margin-top:0">Next step</h3><p style="margin-bottom:0">' +
+      esc(P.fineTuning.next) + "</p>";
+  }
+
+  /* papers */
+  document.getElementById("papers-list").innerHTML = P.papers.map(function (p) {
+    return '<div class="card"><h3 style="margin-top:0">Paper ' + p.n + " — " +
+      esc(p.title) + " " + badge(p.status) + "</h3><p>" + esc(p.note) + "</p></div>";
+  }).join("");
 
   /* RAG phases */
   document.getElementById("rag-phases").innerHTML = P.rag.phases.map(function (ph) {
@@ -267,6 +282,18 @@
       "<p>" + esc(ph.note) + "</p></div></div>";
   }).join("");
 
+  /* skills: pytorch + hugging face */
+  renderProgress("progress-outer", "progress-inner", "progress-label",
+    P.skill.concepts, P.skill.name, P.skill.lesson);
+  renderConcepts("concepts", P.skill.concepts);
+  renderOpenCheck("open-check", P.skill.openCheck);
+  if (P.hf) {
+    renderProgress("hf-progress-outer", "hf-progress-inner", "hf-progress-label",
+      P.hf.concepts, P.hf.name, P.hf.block);
+    renderConcepts("hf-concepts", P.hf.concepts);
+    renderOpenCheck("hf-open-check", P.hf.openCheck);
+  }
+
   /* just-in-time + milestones */
   document.getElementById("jit-list").innerHTML = P.justInTime.map(function (j) {
     return "<li>" + esc(j) + "</li>";
@@ -275,20 +302,29 @@
     return "<p><b>" + esc(m.date) + " —</b> " + esc(m.text) + "</p>";
   }).join("");
 
-  /* library: filter chips + search */
-  var cats = ["All"];
+  /* library: grouped by category, filter chips (with counts) + search */
+  var cats = [];
   L.forEach(function (item) { if (cats.indexOf(item.cat) === -1) cats.push(item.cat); });
   var activeCat = "All";
   var chipsEl = document.getElementById("lib-chips");
-  chipsEl.innerHTML = cats.map(function (c) {
+  chipsEl.innerHTML = ["All"].concat(cats).map(function (c) {
+    var n = c === "All" ? L.length
+      : L.filter(function (i) { return i.cat === c; }).length;
     return '<button type="button" class="chip" data-cat="' + esc(c) +
-      '" aria-pressed="' + (c === "All") + '">' + esc(c) + "</button>";
+      '" aria-pressed="' + (c === "All") + '">' + esc(c) + " (" + n + ")</button>";
   }).join(" ");
 
   var listEl = document.getElementById("lib-list");
   var emptyEl = document.getElementById("lib-empty");
   var searchEl = document.getElementById("lib-search");
 
+  function libItem(item) {
+    var view = item.view ? '<a href="' + item.view + '">Read online</a>' : "";
+    return '<div class="lib-item"><span class="cat">' + esc(item.cat) + "</span>" +
+      "<h3>" + esc(item.title) + "</h3><p>" + esc(item.desc) + "</p>" +
+      '<div class="links">' + view +
+      '<a href="' + item.file + '" download>Download the file</a></div></div>';
+  }
   function renderLibrary() {
     var q = (searchEl.value || "").toLowerCase();
     var shown = L.filter(function (item) {
@@ -297,14 +333,17 @@
                 item.desc.toLowerCase().indexOf(q) !== -1;
       return catOk && qOk;
     });
-    listEl.innerHTML = shown.map(function (item) {
-      var view = item.view
-        ? '<a href="' + item.view + '">Read online</a>' : "";
-      return '<div class="lib-item"><span class="cat">' + esc(item.cat) + "</span>" +
-        "<h3>" + esc(item.title) + "</h3><p>" + esc(item.desc) + "</p>" +
-        '<div class="links">' + view +
-        '<a href="' + item.file + '" download>Download the file</a></div></div>';
-    }).join("");
+    if (activeCat === "All" && !q) {
+      /* grouped view, in first-appearance category order */
+      listEl.innerHTML = cats.map(function (c) {
+        var items = shown.filter(function (i) { return i.cat === c; });
+        if (!items.length) return "";
+        return '<h3 class="lib-group">' + esc(c) + " (" + items.length + ")</h3>" +
+          items.map(libItem).join("");
+      }).join("");
+    } else {
+      listEl.innerHTML = shown.map(libItem).join("");
+    }
     emptyEl.style.display = shown.length ? "none" : "block";
   }
   chipsEl.addEventListener("click", function (e) {
@@ -333,6 +372,27 @@
     paintToggle();
   });
   paintToggle();
+
+  /* highlight the nav link for the section in view */
+  if ("IntersectionObserver" in window) {
+    var navLinks = {};
+    document.querySelectorAll("nav.top a[href^='#']").forEach(function (a) {
+      navLinks[a.getAttribute("href").slice(1)] = a;
+    });
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        Object.keys(navLinks).forEach(function (k) {
+          navLinks[k].classList.toggle("active", k === en.target.id);
+        });
+      });
+    }, { rootMargin: "-30% 0px -60% 0px" });
+    ["now", "finetuning", "papers", "rag", "skills", "roadmap", "journals", "library"]
+      .forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) spy.observe(el);
+      });
+  }
 })();
 </script>
 <noscript><p style="padding:0 16px">This page renders its progress sections with JavaScript — please enable it to see the current state.</p></noscript>
