@@ -298,6 +298,13 @@ var LIBRARY = [
     view: "view/journal-operating-systems.html"
   },
   {
+    title: "LoRA Reference Sheet",
+    cat: "References",
+    desc: "One-page visual reference for the LoRA paper (Hu et al., 2021): freeze W, train A+B, alpha/r knob, merge vs separate adapter. Concepts 1-4 closed 22 December 2026.",
+    file: "files/LoRA_Reference_Sheet.png",
+    view: "files/LoRA_Reference_Sheet.png"
+  },
+  {
     title: "Learning Journal — Data Structures & Algorithms",
     cat: "Journals",
     desc: "Drills alongside the main track, 45–60 minutes a day. Not started yet.",
