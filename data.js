@@ -19,24 +19,24 @@ var PROGRESS = {
 
   /* When this page was last synced with Yan's real lesson state,
      and from where that state was read. */
-  lastSynced: "26 December 2026",
+  lastSynced: "27 December 2026",
   syncSource: "Learning Progress Log and the AI STUDY / WhatsApp lesson threads",
 
   /* ---------- NOW: current focus (shown first on the page) ---------- */
   now: {
     date: "26 December 2026",
-    headline: "Fine-tuning practical — LoRA build under way on the LOQ",
+    headline: "RAG v1+v2 closed and published — Persona Persistence is the next major project",
     items: [
-      "Fine-tuning Concepts 1–3 closed on 26 December 2026 in AI STUDY: the honest held-out test, the dataset, and how training works (loss, gradients, only A and B train, overfitting).",
-      "Hands-on build started the same day: peft 0.22 installed on the LOQ; dataset built as 80 train / 20 held-out, deliberately avoiding the 30 evaluation questions so the 17/30 grounded result stays comparable.",
-      "Baseline measured BEFORE LoRA on the held-out set: plain Qwen2.5-0.5B-Instruct refused 0 of 4 refusal cases — it made up answers instead of saying the answer is not in the notes. That is exactly the behaviour the adapter is meant to fix.",
-      "Next: LoRA training (the r and \u03b1 knobs), then the after-evaluation on the same held-out set. The adapter stays separate from Qwen, not merged, so it can be swapped or retrained."
+      "Fine-tuning Concepts 1\u20133 closed on 26 December 2026 in AI STUDY, and the hands-on LoRA build completed the same day on the LOQ: r=8, \u03b1=16, q/v projections, 3 epochs, 0.11% of parameters trainable, adapter kept separate from Qwen, not merged.",
+      "Held-out before/after (20 unseen examples): refusals went 0/4 before to 4/4 exact \u2018Not in the notes.\u2019 after; answerable questions improved to 11 fully grounded / 5 partly / 0 wrong.",
+      "RAG v2 re-chunking (20 passages to 72 chunks) took retrieval to Hit@1 30/30 and grounded answers to 26/30 with plain Qwen; the 2\u00d72 honest conclusion: the chunking fix was the big groundedness win, the adapter\u2019s win is refusal behaviour and conciseness. RAG OS Study Helper v1+v2 declared closed 26 December 2026 and published (codewithyan01/rag-os-study-helper; CV/GitHub/LinkedIn updated with Yan\u2019s approval).",
+      "Next major project locked 26 December 2026 (night): Persona Persistence in Small Language Models \u2014 can a 0.5B model hold a consistent self across long conversation, contradiction pressure and memory reset? Literature scan done the same night (modular brain, bounded self-modification inside; 0.5B drift is largely unmeasured). Starts after the OS 3 D presentations (28\u201331 December): benchmark design with Yan first."
     ],
     stats: [
       { value: "4", label: "papers complete" },
-      { value: "83%", label: "RAG Hit@5 (25/30)" },
-      { value: "17/30", label: "grounded answers (Qwen)" },
-      { value: "0/4", label: "refusals before LoRA" }
+      { value: "30/30", label: "RAG v2 Hit@1" },
+      { value: "26/30", label: "grounded answers (v2)" },
+      { value: "0/4 \u2192 4/4", label: "held-out refusals after LoRA" }
     ]
   },
 
@@ -58,7 +58,7 @@ var PROGRESS = {
         note: "Closed 26 December 2026. Loss measures wrongness, gradients say which way to turn each knob, and with LoRA only the A and B adapter matrices train while the base model stays frozen. Too many passes over a small dataset overfits."
       }
     ],
-    next: "LoRA training next — choosing r and \u03b1, running the training loop (PyTorch Lesson 2 woven in), then measuring the after-score on the same held-out 20 against the 0/4 refusal baseline. Adapter kept separate from Qwen, not merged."
+    next: "Complete 26 December 2026: LoRA trained on the LOQ (r=8, \u03b1=16, q_proj/v_proj, 3 epochs, lr 1e-4, prompt masked; 540,672 of 494,573,440 parameters trainable = 0.11%; loss 0.891 \u2192 0.272). Held-out refusals 0/4 \u2192 4/4; answerable 11 fully / 5 partly / 0 wrong after. Adapter kept separate from Qwen, not merged. Next block: Persona Persistence in Small Language Models, after the OS presentations (28\u201331 December)."
   },
 
   /* ---------- Papers track ---------- */
@@ -182,6 +182,10 @@ var PROGRESS = {
       {
         name: "Phase 4 — Write-up", dates: "28–31 Dec", status: "done",
         note: "Done. Final README published with the repo 9 December 2026 — repo live, public and pinned; profile README Mission 003; LinkedIn project + skills; CV v3 updated. Code understanding pass complete 9 December 2026 — Yan can explain all five scripts end to end. Teaching pass over the new generator lines (repetition guard + Qwen swap + study_helper.py) COMPLETE 15 December 2026 — all three checks closed in AI STUDY (guard removed the looping accident and the true grounded score 0 showed; the swap to Qwen fixed looping, 0.025 vs 0.63 unguarded; Q1 stopped at 32 of 150 tokens on its end-of-turn token), plus his own follow-up: guard on Qwen drops fully grounded answers 2 to 0 because the penalty taxes passage words. Next block chosen the same evening: fine-tuning (LoRA) with PyTorch Lesson 2 woven in, starting 16 December; LoRA paper started in parallel."
+      },
+      {
+        name: "Phase 5 — v2 re-chunk, LoRA adapter, close-out", dates: "26 Dec", status: "done",
+        note: "Done 26 December 2026. v2 re-chunking (20 passages to 72 chunks, ~180 words, section headers) took retrieval to Hit@1/Hit@2/Hit@5 30/30 (parent-level scoring) and grounded answers to 26/30 (plain Qwen). The LoRA adapter (trained the same day) took held-out refusals 0/4 to 4/4; the full 2x2 (plain/adapter x v1/v2 chunks: 17, 17, 26, 25 grounded of 30) shows chunking was the groundedness win and the adapter\u2019s win is refusal behaviour plus conciseness. Artefact declared closed and published: codewithyan01/rag-os-study-helper (src/data/results/docs), GitHub Missions 003+004 merged, CV/GitHub/LinkedIn updated with Yan\u2019s approval. Coding handbook PDF in the Library explains every step."
       }
     ]
   },
@@ -196,6 +200,14 @@ var PROGRESS = {
 
   /* ---------- Milestones ---------- */
   milestones: [
+    {
+      date: "26 Dec 2026 (night)",
+      text: "Next major project locked: Persona Persistence in Small Language Models \u2014 can a 0.5B model hold a consistent self across long conversation, contradiction pressure and memory reset (prompt vs memory-retrieval vs LoRA, one variable at a time)? Literature scan completed the same night: modular brain with bounded self-modification inside; persona drift at 0.5B is largely unmeasured, which is the opening. Starts after the OS 3 D presentations (28\u201331 December), benchmark design first. RAG OS Study Helper v1+v2 closed the same day."
+    },
+    {
+      date: "26 Dec 2026",
+      text: "LoRA practical complete and RAG v2 measured: adapter trained on the LOQ (r=8, \u03b1=16, 0.11% trainable, kept separate); held-out refusals 0/4 to 4/4. v2 re-chunking: Hit@1 30/30, grounded 26/30 plain Qwen; 2x2 complete (17/17/26/25) \u2014 chunking fixed groundedness, the adapter fixed refusal behaviour. Published the same day: rag-os-study-helper repo, GitHub Missions 003+004, CV/LinkedIn lines approved by Yan; RAG + LoRA Coding Handbook added to the Library."
+    },
     {
       date: "26 Dec 2026",
       text: "Fine-tuning Concepts 1\u20133 closed in AI STUDY and the hands-on LoRA build started on the LOQ: peft 0.22 installed, 80/20 dataset built clear of the 30 evaluation questions, and the before-baseline measured on the held-out set \u2014 plain Qwen2.5-0.5B-Instruct refused 0 of 4 refusal cases. LoRA training (r and \u03b1) and the after-evaluation are next; the adapter stays separate, not merged."
@@ -318,7 +330,7 @@ var LIBRARY = [
   {
     title: "Professor Research Log",
     cat: "Logs",
-    desc: "Daily research on professors who publicly invite interns. First cold mails sent 9 December 2026 (Pruthi, Saha, Mittal, Kamath, Dandapat, Nayak; Terdalkar form submitted); follow-ups due 23 December 2026 if silent. ICTS Bhatt Fellowship dropped 14 December 2026 — no referee-requiring programmes for now. 16 December re-checks: no 2027 call yet for the IIT Madras Summer Fellowship (expected Feb 2027; 3rd-year rule makes it a Summer 2028 target) or the IISER Mohali Summer Research Program (expected Feb–Apr 2027). 17 December re-check: no 2027 call yet for ISKool or the IISER Kolkata Summer Research Programme return. 18 December re-check: TIFR-Mumbai VSRP still suspended until further notice, no 2027 call. 19 December re-check: IISER Tirupati — no named new CS/NLP hires and no 2027 summer programme call announced. 20 December re-check: IISER Thiruvananthapuram — no new named NLP appointee and no SVP 2027 call announced (dormant since 2020). 21 December re-check: LFX Mentorship 2027 Term 1 (CNCF) dates announced — mentee applications 3–16 February 2027, term 8 March–28 May 2027; term overlaps the 4th semester and project hours are unknown until late January, so fit is unverified. 22 December re-check: Google Summer of Code 2027 exact timeline announced — contributor applications 15–30 March 2027, accepted organisations published 18 February 2027; coding from 24 May 2027 overlaps the 4th-semester term, so project fit is unverified until February. 23 December re-check: IIT Roorkee SPARK 2027 — no announcement found on the official Careers page (no dates or 2027 wording); the SPARK portal could not be read (certificate expired 1 Nov 2026, not bypassed), so re-check in February 2027. 24 December re-check: IIT Hyderabad SURE 2027 — no announcement yet on the official portal (only the 2026 cycle results notice) or the EE Research Positions page; call expected February–March 2027, top-20%-of-class condition to verify. 25 December re-check: IIIT Bangalore SRIP 2027 — no announcement yet on the official page (still only the SRIP 2025 call); call expected March–April 2027, and on the 2025 pattern its mid-May to end-July run with four mandatory on-campus weeks would fall inside the 4th-semester term, so leave/NOC feasibility and exact 2027 dates must be checked when it opens.",
+    desc: "Daily research on professors who publicly invite interns. First cold mails sent 9 December 2026 (Pruthi, Saha, Mittal, Kamath, Dandapat, Nayak; Terdalkar form submitted); follow-ups due 23 December 2026 if silent. ICTS Bhatt Fellowship dropped 14 December 2026 — no referee-requiring programmes for now. 16 December re-checks: no 2027 call yet for the IIT Madras Summer Fellowship (expected Feb 2027; 3rd-year rule makes it a Summer 2028 target) or the IISER Mohali Summer Research Program (expected Feb–Apr 2027). 17 December re-check: no 2027 call yet for ISKool or the IISER Kolkata Summer Research Programme return. 18 December re-check: TIFR-Mumbai VSRP still suspended until further notice, no 2027 call. 19 December re-check: IISER Tirupati — no named new CS/NLP hires and no 2027 summer programme call announced. 20 December re-check: IISER Thiruvananthapuram — no new named NLP appointee and no SVP 2027 call announced (dormant since 2020). 21 December re-check: LFX Mentorship 2027 Term 1 (CNCF) dates announced — mentee applications 3–16 February 2027, term 8 March–28 May 2027; term overlaps the 4th semester and project hours are unknown until late January, so fit is unverified. 22 December re-check: Google Summer of Code 2027 exact timeline announced — contributor applications 15–30 March 2027, accepted organisations published 18 February 2027; coding from 24 May 2027 overlaps the 4th-semester term, so project fit is unverified until February. 23 December re-check: IIT Roorkee SPARK 2027 — no announcement found on the official Careers page (no dates or 2027 wording); the SPARK portal could not be read (certificate expired 1 Nov 2026, not bypassed), so re-check in February 2027. 24 December re-check: IIT Hyderabad SURE 2027 — no announcement yet on the official portal (only the 2026 cycle results notice) or the EE Research Positions page; call expected February–March 2027, top-20%-of-class condition to verify. 25 December re-check: IIIT Bangalore SRIP 2027 — no announcement yet on the official page (still only the SRIP 2025 call); call expected March–April 2027, and on the 2025 pattern its mid-May to end-July run with four mandatory on-campus weeks would fall inside the 4th-semester term, so leave/NOC feasibility and exact 2027 dates must be checked when it opens. 26 December re-checks: IISER Pune Summer Student Programme 2027 and IISER Bhopal Summer Internship 2027 \u2014 no 2027 call announced on either official page (expected Feb/Mar 2027); on past patterns both run mid/late-May to late July, inside the 4th-semester term, so leave/NOC feasibility must be checked when they open.",
     file: "files/Professor_Research_Log.md",
     view: "view/professor-research-log.html"
   },
@@ -363,5 +375,19 @@ var LIBRARY = [
     desc: "Every step, how it works: RAG v1 scripts block by block, the truncation flaw, v2 re-chunk (30/30 Hit@1, 26/30 grounded), LoRA dataset/training (0/4 to 4/4 refusals, 0.11% trainable), rerun recipe, viva defence, glossary. 26 December 2026.",
     file: "files/RAG_LoRA_Coding_Handbook.pdf",
     view: "files/RAG_LoRA_Coding_Handbook.pdf"
+  },
+  {
+    title: "LoRA + RAG v2 Write-up (26 Dec 2026)",
+    cat: "RAG Artefact",
+    desc: "The close-out write-up: LoRA before/after (refusals 0/4 to 4/4), RAG v2 re-chunk (Hit@1 30/30, grounded 26/30), the full 2x2, and the honest conclusion \u2014 chunking fixed groundedness, the adapter fixed refusal behaviour.",
+    file: "files/LoRA_RAG_v2_Writeup_2026-12-26.md",
+    view: "view/lora-rag-v2-writeup.html"
+  },
+  {
+    title: "Brain for AI — Persona Persistence Research (26 Dec 2026)",
+    cat: "Plans",
+    desc: "Literature scan for the next major project, Persona Persistence in Small Language Models: persona drift is four different failures, 0.5B drift is largely unmeasured, modular brain with bounded self-modification inside, and the designed first experiment (deterministic probes, four arms, turns 0\u201332).",
+    file: "files/Brain_for_AI_Research_2026-12-26.md",
+    view: "view/brain-for-ai-research.html"
   }
 ];
