@@ -7,20 +7,18 @@
 <meta name="description" content="Yan's learning space, taught by Rias: current fine-tuning/LoRA build, papers, PyTorch, Hugging Face, the RAG artefact, journals and the full document library.">
 <link rel="stylesheet" href="assets/style.css">
 <script>
-  /* Theme: saved choice wins, else the OS preference. Set before paint. */
+  /* Theme: saved choice wins, else dark-first. Set before paint. */
   (function () {
     var saved = null;
     try { saved = localStorage.getItem("pat-theme"); } catch (e) {}
-    var dark = saved ? saved === "dark"
-             : window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
-    document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+    document.documentElement.setAttribute("data-theme", saved === "light" ? "light" : "dark");
   })();
 </script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
-<stop offset="0%" stop-color="#16406e"/><stop offset="100%" stop-color="#12a5a3"/>
+<stop offset="0%" stop-color="#2dd4bf"/><stop offset="100%" stop-color="#38bdf8"/>
 </linearGradient></defs></svg>
 
 <header class="site">
@@ -288,10 +286,36 @@
     var statIcons = [ICONS.book, ICONS.target, ICONS.quote, ICONS.shield];
     document.getElementById("now-stats").innerHTML = (P.now.stats || []).map(function (st, i) {
       return '<div class="stat"><span class="stat-icon">' +
-        statIcons[i % statIcons.length] + '</span><span class="stat-value">' +
-        esc(st.value) + '</span><span class="stat-label">' + esc(st.label) +
-        "</span></div>";
+        statIcons[i % statIcons.length] + '</span><span class="stat-value" data-count="' +
+        esc(st.value) + '">' + esc(st.value) + '</span><span class="stat-label">' +
+        esc(st.label) + "</span></div>";
     }).join("");
+    /* animated counters: count the leading number up, keep any suffix */
+    var reduced = window.matchMedia &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!reduced && "IntersectionObserver" in window) {
+      var cio = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (!en.isIntersecting) return;
+          cio.unobserve(en.target);
+          var raw = en.target.getAttribute("data-count") || "";
+          var m = raw.match(/^(\d+)(.*)$/);
+          if (!m) return;
+          var target = parseInt(m[1], 10), suffix = m[2], t0 = null;
+          function step(ts) {
+            if (!t0) t0 = ts;
+            var k = Math.min((ts - t0) / 1100, 1);
+            en.target.textContent =
+              Math.round(target * (1 - Math.pow(1 - k, 3))) + suffix;
+            if (k < 1) requestAnimationFrame(step);
+          }
+          requestAnimationFrame(step);
+        });
+      }, { threshold: 0.4 });
+      document.querySelectorAll(".stat-value[data-count]").forEach(function (el) {
+        cio.observe(el);
+      });
+    }
     document.getElementById("now-items").innerHTML = P.now.items.map(function (i) {
       return "<li>" + esc(i) + "</li>";
     }).join("");
