@@ -356,5 +356,12 @@ var LIBRARY = [
     desc: "Papers 1–4 complete (Attention Is All You Need; GPT-3; RAG; LoRA, closed 22 December 2026). Next: the fine-tuning block practical.",
     file: "files/journal-research-papers.md",
     view: "view/journal-research-papers.html"
+  },
+  {
+    title: "RAG + LoRA Coding Handbook",
+    cat: "References",
+    desc: "Every step, how it works: RAG v1 scripts block by block, the truncation flaw, v2 re-chunk (30/30 Hit@1, 26/30 grounded), LoRA dataset/training (0/4 to 4/4 refusals, 0.11% trainable), rerun recipe, viva defence, glossary. 26 December 2026.",
+    file: "files/RAG_LoRA_Coding_Handbook.pdf",
+    view: "files/RAG_LoRA_Coding_Handbook.pdf"
   }
 ];
