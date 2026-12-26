@@ -240,3 +240,28 @@ footer.site p { text-align: left; }
   a { color: #0f2a4a; text-decoration: none; }
   section { margin-top: 20px; }
 }
+
+/* ---------- organisation pass (26 Dec 2026) ---------- */
+section { scroll-margin-top: 64px; }
+h3.sub-sec { scroll-margin-top: 64px; margin-top: 26px; font-size: 1.15rem;
+  border-bottom: 1px solid var(--border); padding-bottom: 4px; }
+nav.top .wrap { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none;
+  -webkit-overflow-scrolling: touch; }
+nav.top .wrap::-webkit-scrollbar { display: none; }
+nav.top a { white-space: nowrap; padding: 2px 2px; border-bottom: 3px solid transparent; }
+nav.top a.active { color: var(--teal); border-bottom-color: var(--teal); }
+#theme-toggle { white-space: nowrap; flex: 0 0 auto; }
+
+.now-card { border: 2px solid var(--teal); }
+.now-card ul { margin: 10px 0 0; padding-left: 22px; }
+.now-card li { margin-bottom: 6px; }
+.stat-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin: 12px 0 4px; }
+@media (min-width: 640px) { .stat-grid { grid-template-columns: repeat(4, 1fr); } }
+.stat { background: var(--teal-soft); border: 1px solid var(--border);
+  border-radius: 8px; padding: 10px 12px; text-align: center; }
+.stat-value { display: block; font-size: 1.45rem; font-weight: bold; color: var(--navy); line-height: 1.15; }
+.stat-label { display: block; font-size: .8rem; color: var(--muted); margin-top: 2px; }
+
+.lib-group { margin: 22px 0 10px; font-size: 1.05rem; color: var(--navy);
+  border-bottom: 2px solid var(--border-strong); padding-bottom: 3px; }
+.lib-group:first-child { margin-top: 4px; }
