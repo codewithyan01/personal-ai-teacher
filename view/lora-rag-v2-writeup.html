@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LoRA + RAG v2 Write-up (26 Dec 2026) — Personal AI Teacher</title>
+<link rel="stylesheet" href="../assets/style.css">
+<script>
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem("pat-theme"); } catch (e) {}
+    var dark = saved ? saved === "dark"
+             : window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+  })();
+</script>
+</head>
+<body>
+<nav class="top"><div class="wrap">
+  <a href="../index.html">&larr; Personal AI Teacher</a>
+  <a href="../index.html#library">Library</a>
+  <span class="spacer"></span>
+  <a href="../files/LoRA_RAG_v2_Writeup_2026-12-26.md" download>Download the original (.md)</a>
+</div></nav>
+<main class="wrap" style="padding-top:22px">
+  <div class="doc">
+<h1>RAG Study Helper: Truncation Fix + LoRA Adapter — Experiment Write-up</h1>
+<p><strong>Sayan Nandi, 26 December 2026</strong></p>
+<h2>Summary</h2>
+<p>Two independent interventions on a RAG study helper (Qwen2.5-0.5B-Instruct over 20 Operating Systems Module 1 passages, 30 evaluation questions), each measured with one variable changed at a time:</p>
+<ol>
+<li><strong>Re-chunking</strong> passages from 400–700 words to ~180-word chunks removed two silent truncations. Retrieval Hit@1 rose 19/30 → 30/30 (parent-level scoring) and grounded answers 17/30 → 26/30.</li>
+<li><strong>LoRA fine-tuning</strong> (r=8, α=16, q/v projections; 540,672 trainable parameters = 0.11% of the model) on 80 examples with 20 held out taught refusal behaviour: correct &quot;Not in the notes&quot; on held-out unanswerable questions rose 0/4 → 4/4.</li>
+</ol>
+<h2>Background: the silent truncation flaw</h2>
+<p>Review of the v1 pipeline found two silent cuts:</p>
+<ul>
+<li>Passages were truncated to 1,500 characters in the generator prompt; 19 of 20 passages exceed that, so answers past the cut were never shown to the model (e.g. &quot;aging&quot; for Q30 sits at character 1,701 of M1-C018; v1 blamed model capacity).</li>
+<li>The embedding model (all-MiniLM-L6-v2, 256-token limit) silently ignored passage tails during embedding, explaining the five Hit@5 misses.</li>
+<li>Retrieval was reported as Hit@5 (25/30) while generation used top-2 (Hit@2 21/30).</li>
+</ul>
+<p>Relative comparisons between v1 runs remain valid (identical truncation in every run); absolute groundedness was undercounted.</p>
+<h2>Experiment 1: re-chunking (Run E)</h2>
+<ul>
+<li>20 passages → 72 chunks (~180 words, sentence-boundary splits, section heading prepended, parent passage ID retained for gold-label scoring).</li>
+<li>Retrieval (same 30 questions, parent-level hits): Hit@1 19→30/30, Hit@2 21→30/30, Hit@5 25→30/30. Caveat: parent-level scoring with ~3.6 chunks per parent is more generous than v1 scoring; Hit@1 = 30/30 means the single best chunk always came from the gold passage.</li>
+<li>Generation (plain Qwen, top-2 full chunks, no truncation, greedy, repetition_penalty=1.0, 150-token cap — identical to Run C otherwise): ~13 fully grounded / 13 partly / 4 failed = 26/30 grounded (Run C: 2 fully / 15 partly / 13 failed = 17/30). Q30 now names aging.</li>
+<li>Remaining failures: Q9 (answer spread across passages wider than top-2 chunks; gold-label issue), Q12, Q13 (invented state &quot;Dead&quot;), Q23.</li>
+</ul>
+<h2>Experiment 2: LoRA adapter</h2>
+<ul>
+<li>Dataset: 100 examples from the 20 passages (4 questions/passage), 80 answerable + 20 refusal (question paired with a passage lacking the answer; target &quot;Not in the notes.&quot;). Split 80 train (64+16) / 20 held-out (16+4). The 30 evaluation questions were excluded from training. Prompt format identical to the study helper; ideal answers grounded only in the shown passage text (verified inside the 1,500-char window).</li>
+<li>Training: PEFT LoRA r=8, α=16 (strength α/r=2), target q_proj/v_proj, 3 epochs, AdamW lr 1e-4, batch 1, prompt tokens masked (-100) so loss is computed only on answer tokens. Trainable 540,672 / 494,573,440 = 0.1093%. Loss 0.891 → 0.350 → 0.272. Adapter kept separate, not merged.</li>
+<li>Held-out before/after (identical greedy settings): refusals 0/4 → 4/4 exact; answerable fully grounded ~7/16 → 11/16, partly 7→5, wrong 2→0 (POSIX specification/implementation and IPC models both corrected; no invented claims after).</li>
+</ul>
+<h2>Experiment 3: 2×2 on the 30 evaluation questions</h2>
+<table><thead><tr><th>Generator</th><th>v1 chunks</th><th>v2 chunks</th></tr></thead><tbody>
+<tr><td>Plain Qwen</td><td>18/30 grounded at matched 150-token budget (17/30 at the original 60-token cap) (Run C)</td><td>26/30 (Run E)</td></tr>
+<tr><td>Qwen + LoRA</td><td>17/30, 7 refusals (Run F)</td><td>25/30, 0 refusals (Run G)</td></tr>
+</tbody></table>
+<ul>
+<li>Run F (adapter + v1): grounded count unchanged, but hallucinations converted to honest refusals where truncation/retrieval hid the answer; answers shorter and cleaner. Behaviour transfers to two-passage prompts despite single-passage training.</li>
+<li>Run G (adapter + v2): refusals collapse to 0; grounded essentially tied with plain+v2; answers cleanest of the four runs.</li>
+</ul>
+<h2>Conclusions</h2>
+<ul>
+<li>Chunking/truncation was the dominant groundedness factor (+9/30).</li>
+<li>LoRA&#x27;s measurable win is refusal behaviour and conciseness, not grounded count once retrieval is fixed.</li>
+<li>Remaining error sources: answers spread wider than top-2 chunks (Q9), small-model reasoning slips (Q23), over-short answers.</li>
+</ul>
+<h2>Limitations</h2>
+<ul>
+<li>Single corpus (OS Module 1), 30 evaluation questions, one seed, greedy decoding only.</li>
+<li>Parent-level retrieval scoring in v2 is more generous than v1.</li>
+<li>Refusal training negatives are cross-topic (easy); harder same-topic negatives are future work.</li>
+<li>Grading is manual (fully/partly/failed rubric), single grader.</li>
+<li>Code drafted with AI assistance; design, experiment choices and verification by the author, who can explain each component.</li>
+</ul>
+<h2>Artefacts</h2>
+<ul>
+<li>Code: rechunk.py, evaluate_v2.py, gen_eval_v2.py, gen_eval_lora.py, gen_eval_v2_lora.py, train_lora.py, evaluate_heldout.py</li>
+<li>Data: data/chunks_v2.json, data/train.jsonl, data/heldout.jsonl</li>
+<li>Results: results/runE_v2_chunks.json, runF_lora_v1.json, runG_lora_v2.json, heldout_before.json, heldout_after.json</li>
+</ul>
+  </div>
+  <footer class="site"><p>Personal AI Teacher — Yan's learning space, taught by Rias.
+  Source file: <span class="mono">files/LoRA_RAG_v2_Writeup_2026-12-26.md</span> · Last synced 27 December 2026.</p></footer>
+</main>
+</body>
+</html>
