@@ -19,23 +19,24 @@ var PROGRESS = {
 
   /* When this page was last synced with Yan's real lesson state,
      and from where that state was read. */
-  lastSynced: "27 December 2026",
+  lastSynced: "28 December 2026",
   syncSource: "Learning Progress Log and the AI STUDY / WhatsApp lesson threads",
 
   /* ---------- NOW: current focus (shown first on the page) ---------- */
   now: {
-    date: "26 December 2026",
-    headline: "RAG v1+v2 closed and published — Persona Persistence is the next major project",
+    date: "27 December 2026",
+    headline: "OS presentation week \u2014 articulation checks and a NumPy check open; Persona Persistence next",
     items: [
-      "Fine-tuning Concepts 1\u20133 closed on 26 December 2026 in AI STUDY, and the hands-on LoRA build completed the same day on the LOQ: r=8, \u03b1=16, q/v projections, 3 epochs, 0.11% of parameters trainable, adapter kept separate from Qwen, not merged.",
-      "Held-out before/after (20 unseen examples): refusals went 0/4 before to 4/4 exact \u2018Not in the notes.\u2019 after; answerable questions improved to 11 fully grounded / 5 partly / 0 wrong.",
-      "RAG v2 re-chunking (20 passages to 72 chunks) took retrieval to Hit@1 30/30 and grounded answers to 26/30 with plain Qwen; the 2\u00d72 honest conclusion: the chunking fix was the big groundedness win, the adapter\u2019s win is refusal behaviour and conciseness. RAG OS Study Helper v1+v2 declared closed 26 December 2026 and published (codewithyan01/rag-os-study-helper; CV/GitHub/LinkedIn updated with Yan\u2019s approval).",
-      "Next major project locked 26 December 2026 (night): Persona Persistence in Small Language Models \u2014 can a 0.5B model hold a consistent self across long conversation, contradiction pressure and memory reset? Literature scan done the same night (modular brain, bounded self-modification inside; 0.5B drift is largely unmeasured). Starts after the OS 3 D presentations (28\u201331 December): benchmark design with Yan first."
+      "27 December evening lesson: articulation points Piece 1 recap (towns and roads) \u2014 the chain / square / star checks, open since 23 December, were re-asked in AI STUDY and on WhatsApp; no reply by the 8 PM final check, so the same three wait at the next 6 PM lesson. No dfn/low until they pass.",
+      "NumPy basics taught 27 December after Yan said he did not recognise the np. calls in his own RAG scripts: arrays do maths elementwise, .shape, the @ dot product, np.argsort, np.save/np.load. One check still open: what emb[5].shape gives when emb is (20, 384).",
+      "OS 3 D team presentations run 28\u201331 December (any order, 15 minutes, attendance all four days compulsory). Team 16 confirmed 27 December \u2014 Sawan Yadav, Sayan Nandi, Tejas, Utkarsh Tiwari \u2014 topic: Driver Registration, Conflict Resolution, Process Management: the fork() and exec() process model, Processes and Threads. Presentation and notes prepared 27 December evening.",
+      "Correction to the 26 December numbers, verified the same night: at a matched 150-token budget the v1 baseline is 18/30 grounded (Run C150), not 17/30 \u2014 so the re-chunking gain is 18 \u2192 26 (+8), never 17 \u2192 26 as chunking alone. Repo, README and CV already carry the corrected figure.",
+      "Next major project stays locked: Persona Persistence in Small Language Models, starting after the OS presentations with benchmark design."
     ],
     stats: [
       { value: "4", label: "papers complete" },
       { value: "30/30", label: "RAG v2 Hit@1" },
-      { value: "26/30", label: "grounded answers (v2)" },
+      { value: "18 \u2192 26/30", label: "grounded, token-matched v1\u2192v2" },
       { value: "0/4 \u2192 4/4", label: "held-out refusals after LoRA" }
     ]
   },
@@ -185,7 +186,7 @@ var PROGRESS = {
       },
       {
         name: "Phase 5 — v2 re-chunk, LoRA adapter, close-out", dates: "26 Dec", status: "done",
-        note: "Done 26 December 2026. v2 re-chunking (20 passages to 72 chunks, ~180 words, section headers) took retrieval to Hit@1/Hit@2/Hit@5 30/30 (parent-level scoring) and grounded answers to 26/30 (plain Qwen). The LoRA adapter (trained the same day) took held-out refusals 0/4 to 4/4; the full 2x2 (plain/adapter x v1/v2 chunks: 17, 17, 26, 25 grounded of 30) shows chunking was the groundedness win and the adapter\u2019s win is refusal behaviour plus conciseness. Artefact declared closed and published: codewithyan01/rag-os-study-helper (src/data/results/docs), GitHub Missions 003+004 merged, CV/GitHub/LinkedIn updated with Yan\u2019s approval. Coding handbook PDF in the Library explains every step."
+        note: "Done 26 December 2026. v2 re-chunking (20 passages to 72 chunks, ~180 words, section headers) took retrieval to Hit@1/Hit@2/Hit@5 30/30 (parent-level scoring) and grounded answers to 26/30 (plain Qwen). The LoRA adapter (trained the same day) took held-out refusals 0/4 to 4/4; the full 2x2 (plain/adapter x v1/v2 chunks: 18 at matched 150-token budget, 17, 26, 25 grounded of 30) shows chunking was the groundedness win (token-matched gain 18 to 26, +8) and the adapter\u2019s win is refusal behaviour plus conciseness. Artefact declared closed and published: codewithyan01/rag-os-study-helper (src/data/results/docs), GitHub Missions 003+004 merged, CV/GitHub/LinkedIn updated with Yan\u2019s approval. Coding handbook PDF in the Library explains every step."
       }
     ]
   },
@@ -201,12 +202,16 @@ var PROGRESS = {
   /* ---------- Milestones ---------- */
   milestones: [
     {
+      date: "27 Dec 2026",
+      text: "OS presentation week set: Team 16 and its fork()/exec() topic confirmed, presentation and notes prepared for the 28\u201331 December window. NumPy basics taught (arrays, .shape, @, np.argsort, np.save/np.load) with the emb[5].shape check open; articulation points Piece 1 chain/square/star checks re-asked in the evening lesson, still awaiting answers. Token-matched correction recorded: v1 baseline 18/30, re-chunking gain 18 to 26."
+    },
+    {
       date: "26 Dec 2026 (night)",
       text: "Next major project locked: Persona Persistence in Small Language Models \u2014 can a 0.5B model hold a consistent self across long conversation, contradiction pressure and memory reset (prompt vs memory-retrieval vs LoRA, one variable at a time)? Literature scan completed the same night: modular brain with bounded self-modification inside; persona drift at 0.5B is largely unmeasured, which is the opening. Starts after the OS 3 D presentations (28\u201331 December), benchmark design first. RAG OS Study Helper v1+v2 closed the same day."
     },
     {
       date: "26 Dec 2026",
-      text: "LoRA practical complete and RAG v2 measured: adapter trained on the LOQ (r=8, \u03b1=16, 0.11% trainable, kept separate); held-out refusals 0/4 to 4/4. v2 re-chunking: Hit@1 30/30, grounded 26/30 plain Qwen; 2x2 complete (17/17/26/25) \u2014 chunking fixed groundedness, the adapter fixed refusal behaviour. Published the same day: rag-os-study-helper repo, GitHub Missions 003+004, CV/LinkedIn lines approved by Yan; RAG + LoRA Coding Handbook added to the Library."
+      text: "LoRA practical complete and RAG v2 measured: adapter trained on the LOQ (r=8, \u03b1=16, 0.11% trainable, kept separate); held-out refusals 0/4 to 4/4. v2 re-chunking: Hit@1 30/30, grounded 26/30 plain Qwen; 2x2 complete (18 token-matched/17/26/25; re-chunking gain 18 to 26) \u2014 chunking fixed groundedness, the adapter fixed refusal behaviour. Published the same day: rag-os-study-helper repo, GitHub Missions 003+004, CV/LinkedIn lines approved by Yan; RAG + LoRA Coding Handbook added to the Library."
     },
     {
       date: "26 Dec 2026",
@@ -330,7 +335,7 @@ var LIBRARY = [
   {
     title: "Professor Research Log",
     cat: "Logs",
-    desc: "Daily research on professors who publicly invite interns. First cold mails sent 9 December 2026 (Pruthi, Saha, Mittal, Kamath, Dandapat, Nayak; Terdalkar form submitted); follow-ups due 23 December 2026 if silent. ICTS Bhatt Fellowship dropped 14 December 2026 — no referee-requiring programmes for now. 16 December re-checks: no 2027 call yet for the IIT Madras Summer Fellowship (expected Feb 2027; 3rd-year rule makes it a Summer 2028 target) or the IISER Mohali Summer Research Program (expected Feb–Apr 2027). 17 December re-check: no 2027 call yet for ISKool or the IISER Kolkata Summer Research Programme return. 18 December re-check: TIFR-Mumbai VSRP still suspended until further notice, no 2027 call. 19 December re-check: IISER Tirupati — no named new CS/NLP hires and no 2027 summer programme call announced. 20 December re-check: IISER Thiruvananthapuram — no new named NLP appointee and no SVP 2027 call announced (dormant since 2020). 21 December re-check: LFX Mentorship 2027 Term 1 (CNCF) dates announced — mentee applications 3–16 February 2027, term 8 March–28 May 2027; term overlaps the 4th semester and project hours are unknown until late January, so fit is unverified. 22 December re-check: Google Summer of Code 2027 exact timeline announced — contributor applications 15–30 March 2027, accepted organisations published 18 February 2027; coding from 24 May 2027 overlaps the 4th-semester term, so project fit is unverified until February. 23 December re-check: IIT Roorkee SPARK 2027 — no announcement found on the official Careers page (no dates or 2027 wording); the SPARK portal could not be read (certificate expired 1 Nov 2026, not bypassed), so re-check in February 2027. 24 December re-check: IIT Hyderabad SURE 2027 — no announcement yet on the official portal (only the 2026 cycle results notice) or the EE Research Positions page; call expected February–March 2027, top-20%-of-class condition to verify. 25 December re-check: IIIT Bangalore SRIP 2027 — no announcement yet on the official page (still only the SRIP 2025 call); call expected March–April 2027, and on the 2025 pattern its mid-May to end-July run with four mandatory on-campus weeks would fall inside the 4th-semester term, so leave/NOC feasibility and exact 2027 dates must be checked when it opens. 26 December re-checks: IISER Pune Summer Student Programme 2027 and IISER Bhopal Summer Internship 2027 \u2014 no 2027 call announced on either official page (expected Feb/Mar 2027); on past patterns both run mid/late-May to late July, inside the 4th-semester term, so leave/NOC feasibility must be checked when they open.",
+    desc: "Daily research on professors who publicly invite interns. First cold mails sent 9 December 2026 (Pruthi, Saha, Mittal, Kamath, Dandapat, Nayak; Terdalkar form submitted); follow-ups due 23 December 2026 if silent. ICTS Bhatt Fellowship dropped 14 December 2026 — no referee-requiring programmes for now. 16 December re-checks: no 2027 call yet for the IIT Madras Summer Fellowship (expected Feb 2027; 3rd-year rule makes it a Summer 2028 target) or the IISER Mohali Summer Research Program (expected Feb–Apr 2027). 17 December re-check: no 2027 call yet for ISKool or the IISER Kolkata Summer Research Programme return. 18 December re-check: TIFR-Mumbai VSRP still suspended until further notice, no 2027 call. 19 December re-check: IISER Tirupati — no named new CS/NLP hires and no 2027 summer programme call announced. 20 December re-check: IISER Thiruvananthapuram — no new named NLP appointee and no SVP 2027 call announced (dormant since 2020). 21 December re-check: LFX Mentorship 2027 Term 1 (CNCF) dates announced — mentee applications 3–16 February 2027, term 8 March–28 May 2027; term overlaps the 4th semester and project hours are unknown until late January, so fit is unverified. 22 December re-check: Google Summer of Code 2027 exact timeline announced — contributor applications 15–30 March 2027, accepted organisations published 18 February 2027; coding from 24 May 2027 overlaps the 4th-semester term, so project fit is unverified until February. 23 December re-check: IIT Roorkee SPARK 2027 — no announcement found on the official Careers page (no dates or 2027 wording); the SPARK portal could not be read (certificate expired 1 Nov 2026, not bypassed), so re-check in February 2027. 24 December re-check: IIT Hyderabad SURE 2027 — no announcement yet on the official portal (only the 2026 cycle results notice) or the EE Research Positions page; call expected February–March 2027, top-20%-of-class condition to verify. 25 December re-check: IIIT Bangalore SRIP 2027 — no announcement yet on the official page (still only the SRIP 2025 call); call expected March–April 2027, and on the 2025 pattern its mid-May to end-July run with four mandatory on-campus weeks would fall inside the 4th-semester term, so leave/NOC feasibility and exact 2027 dates must be checked when it opens. 26 December re-checks: IISER Pune Summer Student Programme 2027 and IISER Bhopal Summer Internship 2027 \u2014 no 2027 call announced on either official page (expected Feb/Mar 2027); on past patterns both run mid/late-May to late July, inside the 4th-semester term, so leave/NOC feasibility must be checked when they open. 27 December re-checks: IISER Kolkata Summer Research Programme and ISKool 2027 \u2014 no 2027 call announced on either official page (programme page still shows the not-conducted-in-2026 notice with 2025 dates; ISKool lists no 2027 school); June\u2013July patterns fall inside the 4th-semester term, so leave/NOC feasibility must be checked when calls open.",
     file: "files/Professor_Research_Log.md",
     view: "view/professor-research-log.html"
   },
