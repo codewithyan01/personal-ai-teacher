@@ -1,0 +1,198 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 2397 >>
+stream
+BT /F2 19 Tf 0.05 0.16 0.30 rg 48 774 Td (DSA Lab Coding Handbook) Tj ET
+BT /F1 11 Tf 0.0 0.45 0.45 rg 48 756 Td (Programs 6-10 from Yan's record - 29 December 2026) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 742 Td () Tj ET
+BT /F2 13 Tf 0.05 0.16 0.30 rg 48 722 Td (Why this handbook exists) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 707 Td (After the 29 December DSA lab-eve sessions \(AVL rotation key position, printTree, and the) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 692 Td (full Merkle Tree concept\), this handbook records how each record program works, the traps to) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 678 Td (say out loud, one dry run each, and viva answers. Checks named here were still open on 29) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 664 Td (December - nothing is marked closed until Yan answers them.) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 649 Td () Tj ET
+BT /F2 13 Tf 0.05 0.16 0.30 rg 48 629 Td (Revision order) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 614 Td (6 BST -> 7 AVL -> 9 Hashing -> 8 Articulation points -> 10 Merkle Tree. One dry run each,) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 600 Td (then stop. Sleep is part of the lab.) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 586 Td () Tj ET
+BT /F2 13 Tf 0.05 0.16 0.30 rg 48 566 Td (6 - Binary Search Tree \(closed 28 Dec\)) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 551 Td (Insert returns the \(possibly new\) root, so main must keep it: root = insert\(root, key\);) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 536 Td (Without root =, the first node's address is thrown away and root stays NULL. Search returns) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 522 Td (1 = found, 0 = not found; 0 means search reached NULL - the key was never on its only) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 508 Td (possible path. Traversal is where printf sits: top = preorder, middle = inorder \(always) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 493 Td (sorted for a BST\), bottom = postorder.) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 478 Td () Tj ET
+BT /F2 13 Tf 0.05 0.16 0.30 rg 48 458 Td (Dry run \(Program 6\)) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 444 Td (Insert 50, 30, 70, 20, 40. Inorder: 20 30 40 50 70. Search 40: 50 -> 30 -> 40, found \(1\).) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 430 Td (Search 60: 50 -> 70 -> left NULL, not found \(0\).) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 415 Td () Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 2914 >>
+stream
+BT /F2 19 Tf 0.05 0.16 0.30 rg 48 774 Td (7 - AVL Tree \(in progress\)) Tj ET
+BT /F1 11 Tf 0.0 0.45 0.45 rg 48 756 Td (Balance factor bf = height\(left\) - height\(right\); allowed -1, 0, +1. bf of +2 or -2 means rotate.) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 742 Td () Tj ET
+BT /F2 13 Tf 0.05 0.16 0.30 rg 48 722 Td (The key, visually) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 707 Td (The key is the newly inserted node - the one that caused the imbalance. key <) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 692 Td (root->left->data asks: did the new node land on the left or right side of the heavy child?) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 678 Td (The two letters are the key's path from the root: LL straight left, LR bent, RR straight) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 664 Td (right, RL bent. LL/RR take one rotation; LR/RL take two.) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 649 Td () Tj ET
+BT /F2 13 Tf 0.05 0.16 0.30 rg 48 629 Td (LL_Rotate and t2) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 614 Td (LL_Rotate performs a RIGHT rotation - the name is the disease \(left-left heaviness\), not the) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 600 Td (medicine. t2 = x's right subtree, saved before x->right = y overwrites its slot, then) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 586 Td (reattached as y->left = t2. Forget t2 and that subtree vanishes; inorder would lose values.) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 571 Td (Update heights lower node first \(y, then x\), because x's height depends on y's.) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 556 Td () Tj ET
+BT /F2 13 Tf 0.05 0.16 0.30 rg 48 536 Td (Record bugs to know for viva) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 522 Td (node *n needs the star; height must update inside insert; the LL condition is bf > 1 && key) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 508 Td (< root->left->data.) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 493 Td () Tj ET
+BT /F2 13 Tf 0.05 0.16 0.30 rg 48 473 Td (Dry run \(Program 7\)) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 458 Td (Insert 30, 20, 10: bf\(30\) = +2, LL case, right rotation, root becomes 20. Insert 10, 20, 30:) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 444 Td (RR case, left rotation, root 20 again.) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 430 Td () Tj ET
+BT /F2 13 Tf 0.05 0.16 0.30 rg 48 410 Td (printTree) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 395 Td (Prints the tree sideways: right subtree first \(appears on top\), then the node with) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 380 Td (indentation = depth, then the left subtree. Order right -> print -> left is inorder) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 366 Td (reversed, plus indentation. Root gets the smallest indentation and hugs the left edge; tilt) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 352 Td (your head right and it is the real tree.) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 337 Td () Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 1852 >>
+stream
+BT /F2 19 Tf 0.05 0.16 0.30 rg 48 774 Td (9 - Hashing, linear probing) Tj ET
+BT /F1 11 Tf 0.0 0.45 0.45 rg 48 756 Td (Index = key % 20 \(table size 20\).) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 742 Td () Tj ET
+BT /F2 13 Tf 0.05 0.16 0.30 rg 48 722 Td (Collision handling) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 707 Td (On collision try \(index+1\) % 20, \(index+2\) % 20, and so on. The % 20 wrap is the point:) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 692 Td (without it a key hashing near 19 walks off the array. Drawback: primary clustering - long) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 678 Td (occupied runs slow later inserts and searches.) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 664 Td () Tj ET
+BT /F2 13 Tf 0.05 0.16 0.30 rg 48 644 Td (Dry run \(Program 9\)) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 629 Td (Keys 25, 45, 65 all hash to 5, so they land at 5, 6, 7.) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 614 Td () Tj ET
+BT /F2 13 Tf 0.05 0.16 0.30 rg 48 594 Td (8 - Articulation points / routers) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 580 Td (A town is an articulation point if removing it, with its roads, leaves some remaining town) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 566 Td (unable to reach another. Test one town at a time: remove it - can everyone left still reach) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 551 Td (everyone else? In the program these are the routers whose failure splits the network. Chain) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 536 Td (A-B-C-D: B and C yes, ends A and D no. Square cycle: none \(two ways round\). Star: centre O) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 522 Td (only. These Piece 1 checks were still awaiting answers on 29 December; no dfn/low until they) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 508 Td (pass.) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 493 Td () Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 2904 >>
+stream
+BT /F2 19 Tf 0.05 0.16 0.30 rg 48 774 Td (10 - Merkle Tree \(Python\)) Tj ET
+BT /F1 11 Tf 0.0 0.45 0.45 rg 48 756 Td (One fingerprint for a whole block of transactions.) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 742 Td () Tj ET
+BT /F2 13 Tf 0.05 0.16 0.30 rg 48 722 Td (Concept) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 707 Td (SHA-256 turns any text into a fixed 64-character fingerprint: same input, same fingerprint;) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 692 Td (one character changed, completely different fingerprint; it cannot be reversed. Hash each) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 678 Td (transaction \(leaves\), pair neighbouring hashes, join and hash again \(parents\), repeat until) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 664 Td (one hash remains: the Merkle root. Odd count at a level: duplicate the last node so pairing) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 649 Td (works - the standard Bitcoin trick.) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 634 Td () Tj ET
+BT /F2 13 Tf 0.05 0.16 0.30 rg 48 614 Td (Tamper evidence and proof) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 600 Td (Edit Tx2 from 50 to 51 BTC: its leaf hash changes, its parent changes, the root changes -) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 586 Td (tampering is caught against the stored root. To prove one transaction is in the block you) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 571 Td (need only the sibling hashes on its path to the root: O\(log n\) hashes, not n. Lightweight) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 556 Td (wallets use this \(SPV\). In Bitcoin the root sits in the block header that miners hash, so) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 542 Td (changing a transaction invalidates the mining work.) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 528 Td () Tj ET
+BT /F2 13 Tf 0.05 0.16 0.30 rg 48 508 Td (Code map) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 493 Td (hash_data: encode\('utf-8'\) to bytes, sha256, hexdigest. create_leaf_node stores) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 478 Td (hash_data\(tx\), not the transaction. create_internal_node stores hash of left.data +) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 464 Td (right.data and keeps both children. build_merkle_tree: one node left = root \(base case\); odd) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 450 Td (count duplicates the last; step pairs \(0,1\), \(2,3\); recurse on parents. Four transactions ->) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 435 Td (4 leaves -> 2 parents -> 1 root.) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 420 Td () Tj ET
+BT /F2 13 Tf 0.05 0.16 0.30 rg 48 400 Td (Rerun) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 386 Td (Save the record program as merkle.py and run: python merkle.py - it prints 'Merkle Root) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 372 Td (Hash:' and the root for the four sample transactions.) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 357 Td () Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 2415 >>
+stream
+BT /F2 19 Tf 0.05 0.16 0.30 rg 48 774 Td (Viva defence) Tj ET
+BT /F1 11 Tf 0.0 0.45 0.45 rg 48 756 Td (Honest, short answers.) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 742 Td () Tj ET
+BT /F2 13 Tf 0.05 0.16 0.30 rg 48 722 Td (Likely questions) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 707 Td (Why root = insert\(...\)? Because insert may create a new root and returns its address. What) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 692 Td (does search returning 0 mean? The key reached NULL - not present. Why does LL_Rotate rotate) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 678 Td (right? LL names the imbalance shape; a right rotation fixes it. What is t2 for? It saves the) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 664 Td (subtree that would be overwritten during rotation. Why % 20 in probing? To wrap around the) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 649 Td (table instead of running off the end. What is an articulation point? A vertex whose removal) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 634 Td (disconnects the remaining graph. Why duplicate the odd Merkle node? So every level can pair) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 620 Td (up; it is Bitcoin's convention.) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 606 Td () Tj ET
+BT /F2 13 Tf 0.05 0.16 0.30 rg 48 586 Td (Open checks \(29 Dec\)) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 571 Td (Articulation chain/square/star; AVL closing check \(bf = -2, key left of right child - which) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 556 Td (case, one or two rotations?\); printTree checks; Merkle checks \(tamper path, sibling hashes) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 542 Td (for proof, why a matching root cannot be recomputed\); NumPy emb[5].shape. A lesson closes) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 528 Td (only when its checks are answered correctly.) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 513 Td () Tj ET
+BT /F2 13 Tf 0.05 0.16 0.30 rg 48 493 Td (Glossary) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 478 Td (bf: balance factor, height\(left\) minus height\(right\). Hash: one-way fixed-size fingerprint.) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 464 Td (Leaf: hash of one transaction. Merkle root: the single top hash. Primary clustering:) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 450 Td (occupied runs forming in a hash table. SPV: Simplified Payment Verification.) Tj ET
+BT /F1 10.5 Tf 0.12 0.12 0.12 rg 48 435 Td () Tj ET
+endstream
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000141 00000 n 
+0000000211 00000 n 
+0000000286 00000 n 
+0000000422 00000 n 
+0000002871 00000 n 
+0000003007 00000 n 
+0000005973 00000 n 
+0000006110 00000 n 
+0000008015 00000 n 
+0000008153 00000 n 
+0000011110 00000 n 
+0000011248 00000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+13716
+%%EOF

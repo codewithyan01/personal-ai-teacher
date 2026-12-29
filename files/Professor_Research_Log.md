@@ -646,3 +646,17 @@ No message to Yan today: no newly announced window/deadline for an eligible prog
 
 ### Rotation ahead
 Re-check cycle continues: IIT Madras SFP next, then TIFR VSRP suspension, LFX project list late Jan, GSoC organisations 18 Feb; SPARK portal again once its certificate is renewed / Feb 2027.
+
+## Entry 41 — 29 Dec 2026 — Re-check: IIT Madras Summer Fellowship Programme 2027 (no announcement yet)
+
+### What was checked
+- **IIT Madras Summer Fellowship Programme (SFP) 2027: NO 2027 call announced.** A guide updated 28 Dec 2026 (atyant.in, crawled 29 Dec 2026) states that as of 28 Dec 2026 the official portal (ssp.iitm.ac.in) still shows registration closed for 2026, with no 2027 dates announced; the 2026 cycle ran applications 2 Feb–2 Mar 2026 (5:00 PM) for an on-campus fellowship 18 May–17 Jul 2026, so the 2027 call is expected around early February 2027. Corroboration checked today agrees: a roundup last updated 3 Dec 2026 (masaischool.com, crawled today) lists IIT Madras SFP 2027 as "Not announced" and notes no IIT had a 2027 summer call out on 3 Dec 2026.
+- **Eligibility unchanged, and Yan remains ineligible for Summer 2027:** the official IIT Madras Department of Engineering Design SFP page (ed.iitm.ac.in/summerfellowship.html, crawled 29 Dec 2026) states the SFP is for B.Tech students who have **completed their 6th semester**, with applications through the Summer Fellowship Portal. Yan is in 2nd year (4th semester) at the expected Feb–Mar 2027 window, so this stays a Summer 2028 target unless the 2027 notice widens eligibility. Support on the 2026 pattern: ₹15,000/month for up to two months; a ₹100 non-refundable application fee was reported for 2026 (secondary source only) — if confirmed, it passes directive #36 (≤₹3,000 and an esteemed institution). Tracker row left unchanged (no newly announced window): still "2027 call not yet announced", likely not eligible for Summer 2027 under the 3rd-year/6th-semester rule.
+- **Live deadlines — superseded by Yan's 14 Dec rule:** ICTS-TIFR Bhatt Fellowship closed 15 Dec 2026 and was dropped by Yan on 14 Dec (referees unavailable); JNCASR SRFP (closes 15 Jan 2027) is held under the same no-referees rule. Neither is to be nudged or re-messaged.
+- **Cold-mail watch:** follow-ups are handled separately in the cold-email side chat only. No replies checked in this run.
+
+### Message decision
+No message to Yan today: no newly announced window/deadline for an eligible programme (IIT Madras SFP 2027 still unannounced — expected early Feb 2027 — and Yan is ineligible for Summer 2027 under its 6th-semester rule in any case), and no exact-area professor/lab newly inviting interns was checked in this rotation item.
+
+### Rotation ahead
+Re-check cycle continues: TIFR VSRP suspension next, then LFX project list late Jan, GSoC organisations 18 Feb; SPARK portal again once its certificate is renewed / Feb 2027.
