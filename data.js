@@ -19,19 +19,19 @@ var PROGRESS = {
 
   /* When this page was last synced with Yan's real lesson state,
      and from where that state was read. */
-  lastSynced: "29 December 2026",
+  lastSynced: "30 December 2026",
   syncSource: "Learning Progress Log and the AI STUDY / WhatsApp lesson threads",
 
   /* ---------- NOW: current focus (shown first on the page) ---------- */
   now: {
-    date: "28 December 2026",
-    headline: "Exam week \u2014 OS presentations under way, articulation checks still open, RAG full report in the Library",
+    date: "29 December 2026",
+    headline: "DSA lab eve \u2014 Programs 6\u201310 revised, Merkle concept taught, articulation checks still open",
     items: [
-      "28 December evening lesson: articulation points Piece 1 recap again (towns and roads; remove the town \u2014 can everyone left still reach everyone?), the chain / square / star checks re-asked in simpler test-one-town-at-a-time form in AI STUDY and on WhatsApp, framed as DSA revision for Wednesday's lab. Still awaiting answers; no dfn/low until they pass.",
-      "Late-night RAG revision 28 December in AI STUDY: what Qwen actually came with (frozen weights, tokenizer, config/chat template \u2014 no documents inside), the flow numbers find the text \u2192 text goes into Qwen \u2192 Qwen generates tokens, and backpropagation happened only in LoRA training, updating just the 540,672 adapter weights. A full 11-page RAG project report PDF was produced the same night and is now in the Library.",
-      "OS 3 D team presentations run 28\u201331 December (any order, 15 minutes, attendance all four days compulsory); Team 16 \u2014 Sawan Yadav, Sayan Nandi, Tejas, Utkarsh Tiwari \u2014 on Driver Registration, Conflict Resolution, the fork()/exec() process model, Processes and Threads. Lab exams follow: DSA Wednesday 30 December, Java OOPs Thursday 31 December, DDCO + Competitive Programming Friday 1 January, theory internals the week after. College study only until internals are done.",
-      "NumPy check from 27 December still open: what emb[5].shape gives when emb is (20, 384).",
-      "Next major project stays locked: Persona Persistence in Small Language Models, starting after the theory internals with benchmark design."
+      "29 December evening lesson: articulation points Piece 1 recap again (remove the town \u2014 can everyone left still reach everyone else?; articulation point = router whose failure splits the network, record Program 8), chain / square / star checks re-asked in AI STUDY and on WhatsApp as lab revision. No reply by the 8 PM final check; still awaiting answers, no dfn/low until they pass.",
+      "DSA Lab Eve Sheet delivered 29 December for Wednesday's lab: record Programs 6\u201310 condensed, revision order 6 \u2192 7 \u2192 9 \u2192 8 \u2192 10, with the traps (search 0 = not found, LL_Rotate is a right rotation, t2 saves the subtree). Now in the Library, with a DSA Lab Coding Handbook PDF covering Programs 6\u201310.",
+      "Exam-chat teaching 29 December: AVL rotation conditions and where the key sits visually (the key is the newly inserted node; the two letters are its path from the root), printTree explained (right \u2192 print \u2192 left, indentation = depth), and Program 10 Merkle Tree in full \u2014 SHA-256 leaves, paired hashing to one root, tamper evidence, O(log n) inclusion proof, odd-node duplication. Closing checks for AVL, printTree and Merkle are open.",
+      "OS 3 D team presentations run 28\u201331 December (attendance all four days compulsory); Team 16 on Driver Registration, Conflict Resolution, fork()/exec(), Processes and Threads. Lab exams: DSA Wednesday 30 December, Java OOPs Thursday 31 December, DDCO + Competitive Programming Friday 1 January, theory internals the week after. College study only until internals are done.",
+      "NumPy check from 27 December still open: what emb[5].shape gives when emb is (20, 384). Next major project stays locked: Persona Persistence in Small Language Models, starting after the theory internals."
     ],
     stats: [
       { value: "4", label: "papers complete" },
@@ -202,6 +202,10 @@ var PROGRESS = {
   /* ---------- Milestones ---------- */
   milestones: [
     {
+      date: "29 Dec 2026",
+      text: "DSA lab eve: Lab Eve Sheet for record Programs 6-10 delivered (revision order 6-7-9-8-10) and added to the Library with a DSA Lab Coding Handbook PDF. Exam-chat teaching covered AVL rotation key position, printTree, and the full Merkle Tree concept (Program 10); their closing checks are open. Evening articulation Piece 1 checks re-asked in AI STUDY and on WhatsApp, no reply by 8 PM, still awaiting answers. DSA lab Wednesday 30 December."
+    },
+    {
       date: "28 Dec 2026",
       text: "RAG project full report produced (11 pages: architecture, built-vs-downloaded parts, every experiment including the negative ones, the truncation bug and re-chunking fix, LoRA training, the 2x2 with token-matched 18 to 26, limitations, run commands, viva defence) and added to the Library. Evening articulation Piece 1 checks re-asked, still awaiting answers; OS presentation window 28-31 December opened, lab exams 30 December - 1 January ahead."
     },
@@ -339,7 +343,7 @@ var LIBRARY = [
   {
     title: "Professor Research Log",
     cat: "Logs",
-    desc: "Daily research on professors who publicly invite interns. First cold mails sent 9 December 2026 (Pruthi, Saha, Mittal, Kamath, Dandapat, Nayak; Terdalkar form submitted); follow-ups due 23 December 2026 if silent. ICTS Bhatt Fellowship dropped 14 December 2026 — no referee-requiring programmes for now. 16 December re-checks: no 2027 call yet for the IIT Madras Summer Fellowship (expected Feb 2027; 3rd-year rule makes it a Summer 2028 target) or the IISER Mohali Summer Research Program (expected Feb–Apr 2027). 17 December re-check: no 2027 call yet for ISKool or the IISER Kolkata Summer Research Programme return. 18 December re-check: TIFR-Mumbai VSRP still suspended until further notice, no 2027 call. 19 December re-check: IISER Tirupati — no named new CS/NLP hires and no 2027 summer programme call announced. 20 December re-check: IISER Thiruvananthapuram — no new named NLP appointee and no SVP 2027 call announced (dormant since 2020). 21 December re-check: LFX Mentorship 2027 Term 1 (CNCF) dates announced — mentee applications 3–16 February 2027, term 8 March–28 May 2027; term overlaps the 4th semester and project hours are unknown until late January, so fit is unverified. 22 December re-check: Google Summer of Code 2027 exact timeline announced — contributor applications 15–30 March 2027, accepted organisations published 18 February 2027; coding from 24 May 2027 overlaps the 4th-semester term, so project fit is unverified until February. 23 December re-check: IIT Roorkee SPARK 2027 — no announcement found on the official Careers page (no dates or 2027 wording); the SPARK portal could not be read (certificate expired 1 Nov 2026, not bypassed), so re-check in February 2027. 24 December re-check: IIT Hyderabad SURE 2027 — no announcement yet on the official portal (only the 2026 cycle results notice) or the EE Research Positions page; call expected February–March 2027, top-20%-of-class condition to verify. 25 December re-check: IIIT Bangalore SRIP 2027 — no announcement yet on the official page (still only the SRIP 2025 call); call expected March–April 2027, and on the 2025 pattern its mid-May to end-July run with four mandatory on-campus weeks would fall inside the 4th-semester term, so leave/NOC feasibility and exact 2027 dates must be checked when it opens. 26 December re-checks: IISER Pune Summer Student Programme 2027 and IISER Bhopal Summer Internship 2027 \u2014 no 2027 call announced on either official page (expected Feb/Mar 2027); on past patterns both run mid/late-May to late July, inside the 4th-semester term, so leave/NOC feasibility must be checked when they open. 27 December re-checks: IISER Kolkata Summer Research Programme and ISKool 2027 \u2014 no 2027 call announced on either official page (programme page still shows the not-conducted-in-2026 notice with 2025 dates; ISKool lists no 2027 school); June\u2013July patterns fall inside the 4th-semester term, so leave/NOC feasibility must be checked when calls open. 28 December re-check: IIT Delhi SRFP 2027 \u2014 no 2027 call announced (expected Feb\u2013Mar 2027).",
+    desc: "Daily research on professors who publicly invite interns. First cold mails sent 9 December 2026 (Pruthi, Saha, Mittal, Kamath, Dandapat, Nayak; Terdalkar form submitted); follow-ups due 23 December 2026 if silent. ICTS Bhatt Fellowship dropped 14 December 2026 — no referee-requiring programmes for now. 16 December re-checks: no 2027 call yet for the IIT Madras Summer Fellowship (expected Feb 2027; 3rd-year rule makes it a Summer 2028 target) or the IISER Mohali Summer Research Program (expected Feb–Apr 2027). 17 December re-check: no 2027 call yet for ISKool or the IISER Kolkata Summer Research Programme return. 18 December re-check: TIFR-Mumbai VSRP still suspended until further notice, no 2027 call. 19 December re-check: IISER Tirupati — no named new CS/NLP hires and no 2027 summer programme call announced. 20 December re-check: IISER Thiruvananthapuram — no new named NLP appointee and no SVP 2027 call announced (dormant since 2020). 21 December re-check: LFX Mentorship 2027 Term 1 (CNCF) dates announced — mentee applications 3–16 February 2027, term 8 March–28 May 2027; term overlaps the 4th semester and project hours are unknown until late January, so fit is unverified. 22 December re-check: Google Summer of Code 2027 exact timeline announced — contributor applications 15–30 March 2027, accepted organisations published 18 February 2027; coding from 24 May 2027 overlaps the 4th-semester term, so project fit is unverified until February. 23 December re-check: IIT Roorkee SPARK 2027 — no announcement found on the official Careers page (no dates or 2027 wording); the SPARK portal could not be read (certificate expired 1 Nov 2026, not bypassed), so re-check in February 2027. 24 December re-check: IIT Hyderabad SURE 2027 — no announcement yet on the official portal (only the 2026 cycle results notice) or the EE Research Positions page; call expected February–March 2027, top-20%-of-class condition to verify. 25 December re-check: IIIT Bangalore SRIP 2027 — no announcement yet on the official page (still only the SRIP 2025 call); call expected March–April 2027, and on the 2025 pattern its mid-May to end-July run with four mandatory on-campus weeks would fall inside the 4th-semester term, so leave/NOC feasibility and exact 2027 dates must be checked when it opens. 26 December re-checks: IISER Pune Summer Student Programme 2027 and IISER Bhopal Summer Internship 2027 \u2014 no 2027 call announced on either official page (expected Feb/Mar 2027); on past patterns both run mid/late-May to late July, inside the 4th-semester term, so leave/NOC feasibility must be checked when they open. 27 December re-checks: IISER Kolkata Summer Research Programme and ISKool 2027 \u2014 no 2027 call announced on either official page (programme page still shows the not-conducted-in-2026 notice with 2025 dates; ISKool lists no 2027 school); June\u2013July patterns fall inside the 4th-semester term, so leave/NOC feasibility must be checked when calls open. 28 December re-check: IIT Delhi SRFP 2027 \u2014 no 2027 call announced (expected Feb\u2013Mar 2027). 29 December re-check: IIT Madras Summer Fellowship Programme 2027 \u2014 no 2027 call announced (expected early Feb 2027); its completed-6th-semester rule keeps Yan ineligible for Summer 2027, so it stays a Summer 2028 target.",
     file: "files/Professor_Research_Log.md",
     view: "view/professor-research-log.html"
   },
@@ -405,5 +409,20 @@ var LIBRARY = [
     desc: "The complete 11-page report on the RAG OS Study Helper: headline results (Hit@1 19 to 30/30, grounded 18 to 26/30 token-matched, refusals 0/4 to 4/4, 0.1093% of weights trained), what was built vs downloaded, architecture, evaluation design, every experiment including negative results, the truncation bug and re-chunking fix, LoRA training, the 2x2, limitations, how to run it, and a 10-question viva defence.",
     file: "files/RAG_Project_Full_Report.pdf",
     view: "files/RAG_Project_Full_Report.pdf"
+  },
+  {
+    title: "DSA Lab Eve Sheet (29 Dec 2026)",
+    cat: "References",
+    desc: "One-sheet revision for the 30 December DSA lab: record Programs 6-10 (BST, AVL, articulation points, hashing, Merkle Tree), revision order 6-7-9-8-10, traps and one dry run each.",
+    file: "files/DSA_Lab_Eve_Sheet_29Dec.md",
+    view: null
+  },
+  {
+    title: "DSA Lab Coding Handbook (PDF, 29 Dec 2026)",
+    cat: "References",
+    desc: "Coding handbook for record Programs 6-10 after the 29 December lab-eve sessions: how each program works, AVL key position and t2, printTree, Merkle Tree concept and code map, dry runs, viva defence, glossary, and the checks still open.",
+    file: "files/DSA_Lab_Coding_Handbook_2026-12-29.pdf",
+    view: null
   }
+
 ];
