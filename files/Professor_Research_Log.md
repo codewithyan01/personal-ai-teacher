@@ -660,3 +660,17 @@ No message to Yan today: no newly announced window/deadline for an eligible prog
 
 ### Rotation ahead
 Re-check cycle continues: TIFR VSRP suspension next, then LFX project list late Jan, GSoC organisations 18 Feb; SPARK portal again once its certificate is renewed / Feb 2027.
+
+## Entry 42 — 30 Dec 2026 — Re-check: TIFR-Mumbai VSRP suspension status (still suspended)
+
+### What was checked
+- **TIFR-Mumbai Visiting Student's Research Program (VSRP) (official, tifr.res.in/academics/summer_program.php): STILL SUSPENDED.** Live read today (30 Dec 2026, page crawled same day) carries the unchanged notice: "The Visiting Student's Research Program (VSRP) in the TIFR-Mumbai campus is suspended until further notice." No 2027 call, dates, deadline or application link is published for the Mumbai campus, and no lifting of the suspension is announced. Corroborating roundups checked today agree: iiserconnect.com (crawled 1 day ago) and psigenei.com (crawled 23 hours ago) both state Mumbai VSRP remains suspended; a stale aggregator expectation of Jan–Mar 2027 applications is contradicted by the official page and was disregarded. Tracker row left unchanged (no newly announced window): still "NOT OPEN - suspended", re-check in early 2027. No fee question arises while suspended (directive #36).
+- **No exact-area intern invitation found** in this check; no new professors added for outreach (research phase closed).
+- **Live deadlines — superseded by Yan's 14 Dec rule:** ICTS-TIFR Bhatt Fellowship closed 15 Dec 2026 and was dropped by Yan on 14 Dec (referees unavailable); JNCASR SRFP (closes 15 Jan 2027) is held under the same no-referees rule. Neither is to be nudged or re-messaged.
+- **Cold-mail watch:** follow-ups are handled separately in the cold-email side chat only. No replies checked in this run.
+
+### Message decision
+No message to Yan today: no newly announced window/deadline for an eligible programme (TIFR-Mumbai VSRP remains suspended with no 2027 call), and no exact-area professor/lab newly inviting interns was checked in this rotation item.
+
+### Rotation ahead
+Re-check cycle continues: IISER Tirupati/TVM new Data Science/CS/NLP hires next, then LFX project list late Jan, GSoC organisations 18 Feb; SPARK portal again once its certificate is renewed / Feb 2027.
