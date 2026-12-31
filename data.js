@@ -19,19 +19,19 @@ var PROGRESS = {
 
   /* When this page was last synced with Yan's real lesson state,
      and from where that state was read. */
-  lastSynced: "31 December 2026",
+  lastSynced: "1 January 2027",
   syncSource: "Learning Progress Log and the AI STUDY / WhatsApp lesson threads",
 
   /* ---------- NOW: current focus (shown first on the page) ---------- */
   now: {
-    date: "30 December 2026",
-    headline: "DSA lab done (28/50 reported) \u2014 Java lab eve: five patterns, exception checks open, multithreading rebuilt in record style",
+    date: "31 December 2026",
+    headline: "Java lab not given, DDCO skipped by choice \u2014 CP lab eve: 18-program pack (4a-12b) built and compile-tested for 1 January",
     items: [
-      "30 December: DSA lab finished, Yan reported 28/50. Articulation Piece 1 checks (chain / square / star, open since 23 December) are explicitly parked until after the theory internals \u2014 no pile-up during lab week, no dfn/low until they pass.",
-      "Java Lab Eve Sheet prepared 30 December for Thursday's Java OOPs lab: five patterns in order \u2014 Exception, Abstract class, Interface, Swing (one skeleton), Multithreading \u2014 with the traps (interface method must be public, parse getText() before maths, wait/notify only inside synchronized). Now in the Library, with a Java Lab Coding Handbook PDF covering the day's coding.",
-      "30 December evening lesson (AI STUDY + WhatsApp): Java exception handling \u2014 try / throw / catch, banking InsufficientFunds dry run (balance 500, amount 800: throw skips the rest of try, catch prints, no crash). Three checks asked; no reply by the 8 PM final check in either chat, so they stay open and tomorrow's 6 PM session recaps instead of advancing.",
-      "Late-night exam-chat Java work 30 December: Yan restarted Java for the internal-2 programs only (Abstract / Interface / Exception / Multithreading / Swing), tough-to-easy, always full programs. His record Program 9 (threads) uses Runnable with the number passed through the constructor \u2014 each worker owns its copy, no shared variable. MT1-MT4 rebuilt in that style; MT4 ticket booking is the shared-object synchronized case. Checks open: start() vs run(), shared booking object, loop count.",
-      "Lab exams: Java OOPs Thursday 31 December, DDCO + Competitive Programming Friday 1 January, DSA assignments due 2 January, theory internals the week after; OS presentation window also ends 31 December. College study only until internals are done. NumPy check (emb[5].shape) still open; next major project stays Persona Persistence in Small Language Models, after internals."
+      "31 December: Yan did not give the Java OOPs lab and decided to skip DDCO, prepping Competitive Programming instead for Friday 1 January. The Java exception-handling checks (open since 30 December) were explicitly parked for tonight; they wait for a later session after the labs \\u2014 recap and re-ask, no pile-up. Articulation Piece 1 checks stay parked until after the theory internals.",
+      "DDCO Logisim Lab Eve Sheet delivered 31 December (standard experiment set 1-12, not record-exact \\u2014 titles 1-11 were never extracted). Now in the Library, kept for reference even though DDCO is being skipped.",
+      "CP Lab Eve Pack built 31 December evening from Yan's list photos: programs 4a-12b (1-3 not in the photos), language assumed C, all 18 full programs compile-tested and run with sample input/output. Order: all the b's first, then two-pointer, scan, stack, simulation last. Now in the Library with a CP Lab Coding Handbook PDF (8 pages) covering the day's coding.",
+      "31 December evening lesson (AI STUDY + WhatsApp): light Java exception-handling recap re-asked; Yan replied in both chats (Java lab not given, skipping DDCO, CP list sent), so no 8 PM nudge. Checks stay open.",
+      "Ahead: DDCO + Competitive Programming labs Friday 1 January (CP is the one being prepped), DSA assignments due 2 January, theory internals the week after. College study only until internals are done. NumPy check (emb[5].shape) still open; next major project stays Persona Persistence in Small Language Models, after internals."
     ],
     stats: [
       { value: "4", label: "papers complete" },
@@ -201,6 +201,14 @@ var PROGRESS = {
 
   /* ---------- Milestones ---------- */
   milestones: [
+    {
+      date: "31 Dec 2026",
+      text: "Java lab not given; Yan chose to skip DDCO and prep Competitive Programming for 1 January. DDCO Logisim Lab Eve Sheet delivered (standard set, not record-exact) and a CP Lab Eve Pack built from his list photos: 18 full C programs, 4a-12b, compile-tested with sample input/output, plus an 8-page CP Lab Coding Handbook PDF \u2014 all in the Library. Evening exception-handling checks parked by Yan for tonight; no 8 PM nudge."
+    },
+    {
+      date: "30 Dec 2026",
+      text: "DSA lab finished, Yan reported 28/50. Java Lab Eve Sheet and Java Lab Coding Handbook PDF added to the Library for the 31 December Java lab; evening lesson taught exception handling (try/throw/catch) in AI STUDY and on WhatsApp, checks open. Late-night exam-chat work rebuilt multithreading MT1-MT4 and all five Swing programs in Yan's record style (Runnable with constructor-passed value; extends JFrame, setLayout(null), setBounds, full ActionListener), checks open."
+    },
     {
       date: "29 Dec 2026",
       text: "DSA lab eve: Lab Eve Sheet for record Programs 6-10 delivered (revision order 6-7-9-8-10) and added to the Library with a DSA Lab Coding Handbook PDF. Exam-chat teaching covered AVL rotation key position, printTree, and the full Merkle Tree concept (Program 10); their closing checks are open. Evening articulation Piece 1 checks re-asked in AI STUDY and on WhatsApp, no reply by 8 PM, still awaiting answers. DSA lab Wednesday 30 December."
@@ -438,5 +446,26 @@ var LIBRARY = [
     file: "files/Java_Lab_Coding_Handbook_2026-12-30.pdf",
     view: null
   }
-
+  ,
+  {
+    title: "DDCO Logisim Lab Eve Sheet (31 Dec 2026)",
+    cat: "References",
+    desc: "Logisim revision for the 1 January DDCO lab: standard experiment set 1-12 in build order (titles never extracted, so not record-exact), Logisim basics, traps. Yan decided 31 December to skip DDCO and prep CP; sheet kept for reference.",
+    file: "files/DDCO_Logisim_Lab_Eve_Sheet_31Dec.md",
+    view: null
+  },
+  {
+    title: "CP Lab Eve Pack (31 Dec 2026)",
+    cat: "References",
+    desc: "Competitive Programming lab pack from Yan's list photos: 18 full C programs, 4a-12b (1-3 not in photos), each compile-tested and run with sample input/output, tonight's order and viva one-liners.",
+    file: "files/CP_Lab_Eve_Pack_31Dec.md",
+    view: null
+  },
+  {
+    title: "CP Lab Coding Handbook (PDF, 31 Dec 2026)",
+    cat: "References",
+    desc: "Coding handbook after the 31 December CP sessions: the four families (two pointers, scan, stack, simulation), every program 4a-12b with idea, full code and sample run, viva traps, glossary and the checks still open. 8 pages.",
+    file: "files/CP_Lab_Coding_Handbook_2026-12-31.pdf",
+    view: "files/CP_Lab_Coding_Handbook_2026-12-31.pdf"
+  }
 ];
