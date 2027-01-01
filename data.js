@@ -19,19 +19,19 @@ var PROGRESS = {
 
   /* When this page was last synced with Yan's real lesson state,
      and from where that state was read. */
-  lastSynced: "1 January 2027",
+  lastSynced: "2 January 2027",
   syncSource: "Learning Progress Log and the AI STUDY / WhatsApp lesson threads",
 
   /* ---------- NOW: current focus (shown first on the page) ---------- */
   now: {
-    date: "31 December 2026",
-    headline: "Java lab not given, DDCO skipped by choice \u2014 CP lab eve: 18-program pack (4a-12b) built and compile-tested for 1 January",
+    date: "1 January 2027",
+    headline: "Theory grind for Second IA \u2014 both 1 January labs skipped by choice, grind plan and Discrete Maths starter delivered",
     items: [
-      "31 December: Yan did not give the Java OOPs lab and decided to skip DDCO, prepping Competitive Programming instead for Friday 1 January. The Java exception-handling checks (open since 30 December) were explicitly parked for tonight; they wait for a later session after the labs \\u2014 recap and re-ask, no pile-up. Articulation Piece 1 checks stay parked until after the theory internals.",
-      "DDCO Logisim Lab Eve Sheet delivered 31 December (standard experiment set 1-12, not record-exact \\u2014 titles 1-11 were never extracted). Now in the Library, kept for reference even though DDCO is being skipped.",
-      "CP Lab Eve Pack built 31 December evening from Yan's list photos: programs 4a-12b (1-3 not in the photos), language assumed C, all 18 full programs compile-tested and run with sample input/output. Order: all the b's first, then two-pointer, scan, stack, simulation last. Now in the Library with a CP Lab Coding Handbook PDF (8 pages) covering the day's coding.",
-      "31 December evening lesson (AI STUDY + WhatsApp): light Java exception-handling recap re-asked; Yan replied in both chats (Java lab not given, skipping DDCO, CP list sent), so no 8 PM nudge. Checks stay open.",
-      "Ahead: DDCO + Competitive Programming labs Friday 1 January (CP is the one being prepped), DSA assignments due 2 January, theory internals the week after. College study only until internals are done. NumPy check (emb[5].shape) still open; next major project stays Persona Persistence in Small Language Models, after internals."
+      "1 January: Yan skipped both the DDCO and Competitive Programming labs and chose theory focus instead. No new code was written or run that day, so no new coding handbook was due.",
+      "Second IA Grind Plan delivered 1 January: 5 January Discrete Maths + DSA, 6 January OS + DDCO, 7 January Java OOPs + Technical English (9:00-10:30 AM and 2:00-3:30 PM; seated 20 minutes before or not allowed), with a day-by-day priority order. Now in the Library.",
+      "Discrete Maths Second IA Starter Sheet delivered 1 January: standard core topics (logic, relations/functions, counting, inclusion-exclusion, recurrences, graph theory) with worked examples and 10 checks with an answer key. The exact module list is still unverified \u2014 a syllabus photo was requested to trim it. Now in the Library.",
+      "1 January evening lesson (AI STUDY + WhatsApp): Java exception-handling recap (try/throw/catch), framed as direct Java Second IA material for 7 January, and the same 3 checks open since 30 December re-asked. No reply by 8 PM; status stays awaiting answers, recap and re-ask next session, no advance and no pile-up. Articulation Piece 1 checks stay parked until after the theory internals.",
+      "Ahead: DSA Article Writing + Case Study due 2 January, then the Second IA papers 5-7 January. College study only until internals are done. NumPy check (emb[5].shape) still open; next major project stays Persona Persistence in Small Language Models, after internals."
     ],
     stats: [
       { value: "4", label: "papers complete" },
@@ -201,6 +201,10 @@ var PROGRESS = {
 
   /* ---------- Milestones ---------- */
   milestones: [
+    {
+      date: "1 Jan 2027",
+      text: "Theory grind begins: Yan skipped both the DDCO and Competitive Programming labs and focused on the Second IA theory papers (5 January Discrete Maths + DSA, 6 January OS + DDCO, 7 January Java OOPs + Technical English). Second IA Grind Plan and Discrete Maths Starter Sheet delivered and added to the Library (exact Discrete Maths module list still unverified). Evening Java exception-handling checks re-asked in AI STUDY and on WhatsApp, no reply by 8 PM, still awaiting answers."
+    },
     {
       date: "31 Dec 2026",
       text: "Java lab not given; Yan chose to skip DDCO and prep Competitive Programming for 1 January. DDCO Logisim Lab Eve Sheet delivered (standard set, not record-exact) and a CP Lab Eve Pack built from his list photos: 18 full C programs, 4a-12b, compile-tested with sample input/output, plus an 8-page CP Lab Coding Handbook PDF \u2014 all in the Library. Evening exception-handling checks parked by Yan for tonight; no 8 PM nudge."
@@ -467,5 +471,20 @@ var LIBRARY = [
     desc: "Coding handbook after the 31 December CP sessions: the four families (two pointers, scan, stack, simulation), every program 4a-12b with idea, full code and sample run, viva traps, glossary and the checks still open. 8 pages.",
     file: "files/CP_Lab_Coding_Handbook_2026-12-31.pdf",
     view: "files/CP_Lab_Coding_Handbook_2026-12-31.pdf"
+  }
+  ,
+  {
+    title: "Second IA Grind Plan (1 Jan 2027)",
+    cat: "Plans",
+    desc: "Day-by-day theory grind for the Second IA papers 5-7 January 2027: paper schedule, priority order by marks per hour, per-subject drill format and open items (Discrete Maths and Technical English materials not yet inventoried).",
+    file: "files/Second_IA_Grind_Plan_2027-01-01.md",
+    view: null
+  },
+  {
+    title: "Discrete Maths Second IA Starter Sheet (1 Jan 2027)",
+    cat: "References",
+    desc: "Starter sheet for the 5 January Discrete Maths paper: standard core topics (logic, relations/functions, counting, inclusion-exclusion, recurrences, graph theory), worked examples, and 10 checks with an answer key. Exact module list still unverified; syllabus photo requested to trim it.",
+    file: "files/Discrete_Maths_Second_IA_Starter_2027-01-01.md",
+    view: null
   }
 ];
